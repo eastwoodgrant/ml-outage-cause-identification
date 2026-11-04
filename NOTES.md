@@ -508,3 +508,39 @@ unsupervised approaches for identifying causes from IODA measurements** specific
   (geographic and temporal overlap, for shared points of failure)
 
 Lit review doc (`Literature Review.docx`) is not yet in this repo.
+
+## Pipeline: 2022+ event population and KIO labels (built 2026-11-04)
+
+Run from the repo root with `.venv/bin/python scripts/<n>.py`, in order. IODA responses are
+cached in `data/cache/ioda/` (gitignored), so reruns don't hit the API.
+
+| Script | Output | What it does |
+| --- | --- | --- |
+| `src/ioda_client.py` | — | IODA v2 client: retries with backoff, on-disk JSON cache, `outage_events`, `raw_signals` |
+| `01_pull_events.py` | `data/interim/ioda_events_raw.csv` | Automated country-level `/outages/events`, 2022-01-18 → 2025-12-31, by month (a window that keeps failing is bisected) |
+| `02_clean_kio.py` | `data/processed/kio_2022_2025.csv` | KIO 2022–25 deduped across yearly files, ISO-2 codes, `full_network` / `nationwide` flags |
+| `03_build_episodes.py` | `data/processed/episodes.csv` | Merge per-signal events into country episodes (gap ≤ 1 h, network signals only, no sarima), count signals, flag gtr overlap, KIO match using the DU rule |
+
+**Results (first run):**
+- 50,587 raw events → **22,700 episodes** (240 countries). **1,200 are `documented_like`**
+  (≥2 network signals, which is IODA's documentation bar). Combos: BGP+AP 1,096, BGP+IBR 67,
+  all three 25, AP+IBR 12.
+- KIO matches among `documented_like`: **168 episodes** (146 nationwide). Iraq 91 (daily exam
+  shutdowns) and Syria 42 dominate, so **group by KIO record or country when splitting and
+  validating**, or Iraq exams will swamp everything.
+- KIO full-network **nationwide** records matched by at least one episode: **27/89 (30%)**. That's
+  in line with the 19–26% country-level match rate in Gaps in the Record. Subnational: 16/731
+  (expected, since these need `region`-level episodes).
+- **Long-duration artifacts:** 316 `documented_like` episodes last more than 72 h (the longest
+  run ~1,800 h). Several small territories (ST, LI, GI) start at the same minute
+  (2024-09-24 17:29) and last about 67 days, which looks like a measurement-side issue rather
+  than real outages. **First clustering population = `documented_like` & `duration_h ≤ 72`: 884
+  episodes, 150 KIO-matched.**
+- Data gap: `/outages/events` returns HTTP 500 for **2023-09-18 19:30 → 2023-09-22 13:30 UTC**,
+  even one day at a time.
+- KIO dedup gives 89 nationwide full-network records, not the 97 counted earlier from the raw
+  yearly files.
+
+**Next:** pull raw BGP/AP/IBR (+gtr) for each episode with a pre-event baseline window and
+compute the clustering features (relative drop per signal, onset/recovery slope, cross-signal
+agreement/lag, baseline variability, local start hour/minute, 24 h recurrence).
