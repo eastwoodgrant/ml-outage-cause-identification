@@ -131,9 +131,9 @@ Supporting:
 | Oct 8 | Directed group work: RQs, methodology, data needs | done |
 | Oct 15 | Presentation (Progress Report) + feedback | done |
 | Oct 22 | Directed group work: scope revision, data source review | done |
-| **Oct 29** | **Presentation + feedback** | **today** |
-| Nov 5 | Directed group work | |
-| Nov 12 | Presentation + feedback | |
+| Oct 29 | Presentation + feedback | done |
+| Nov 5 | Directed group work | done |
+| Nov 12 | Presentation + feedback | done |
 | Nov 19 | Directed group work | |
 | Nov 26 | No class | |
 | Dec 3 | **Final presentations** | |
@@ -544,3 +544,51 @@ cached in `data/cache/ioda/` (gitignored), so reruns don't hit the API.
 **Next:** pull raw BGP/AP/IBR (+gtr) for each episode with a pre-event baseline window and
 compute the clustering features (relative drop per signal, onset/recovery slope, cross-signal
 agreement/lag, baseline variability, local start hour/minute, 24 h recurrence).
+
+## First clustering results on documented outages (2026-11-16)
+
+Michael's `dataset_tests` branch was merged into `integrate-clustering`. It holds 4,915
+documented 2022+ observations with BGP/AP shape features
+(`data/processed/IODA-outage-features.csv`). Two new scripts build on it:
+
+| Script | Output | What it does |
+| --- | --- | --- |
+| `04_label_observations.py` | `data/processed/observations_labeled.csv` | Joins the documented cause from the source CSV (`source_record`), matches KIO, adds local start hour + 24 h recurrence |
+| `05_cluster.py` | `data/processed/clusters.csv`, `results/clustering_report.md`, `results/figures/` | Ward k-sweep, internal metrics, bootstrap stability, average/complete/K-means comparison, ARI/AMI against shutdown labels with a permutation test |
+
+**Labels.** Only 253/4,915 observations have a documented cause. The DU country-level KIO
+rule **over-matches** on this population: 328 of 505 matches came from *subnational* KIO
+records (an Indian district, a Ukrainian oblast) or records running for months, applied to
+whole-country or ASN outages. `label_shutdown` (strict) therefore requires a documented
+Government-Ordered/Exams cause **or** a match to a *nationwide* KIO record of ≤ 30 days:
+**202 shutdowns / 66 non-shutdown outages**. `label_shutdown_loose` keeps the original rule
+(494 / 66) for sensitivity. Iran (75), Iraq (47) and Syria (43) are 80% of strict positives.
+
+**Population:** duration ≤ 72 h and all features present → **4,180** (asn 2,770 / region 839 /
+country 571); 230 have strict labels (185 shutdown / 45 outage).
+
+**Results (k = 3 for both sets, best silhouette in 3..8):**
+- **`shape` set (11 BGP/AP features):** Ward gives a **severity gradient**: (1) AP-only partial
+  drop, no BGP drop; (2) partial joint BGP+AP drop; (3) total blackout (both signals ~100%
+  down, overlap 1). The labeled shutdown share goes 70% → 84% → 94% across them, and
+  documented non-shutdown outages sit mostly in (1) (30 of 48). Silhouette 0.28,
+  stability ARI 0.76. External AMI 0.033 (permutation p = 0.006): significant but weak.
+- **`timing` set (+ local hour, recur_24h, log duration):** produces a small
+  **daily-recurring, ~06:00-local cluster (n = 161) in which 65/65 labeled cases are
+  shutdowns**, 55 of the KIO matches being "exam cheating". It's the exam-shutdown
+  signature from the literature. AMI 0.098 (p = 0.002), but stability is lower (0.54).
+- Average and complete linkage are degenerate (one cluster holds 96–99.7%, outlier-driven).
+  K-means agrees with Ward fairly well (ARI 0.68 on `shape`).
+
+**Caveats to state in the presentation:**
+- The labeled set is 80% shutdowns, so compare cluster shutdown rates with that base rate.
+  ARI is ~0 because the clusters don't split along the label; AMI is the better summary here.
+- The recurring cluster rests on 5 countries (IQ 26, SY 27, IR 9 of its shutdowns). Without
+  IQ/SY/IR it holds only 3 labeled cases. Validate grouped by country.
+- `recur_24h` is binary and rare, so after standardizing it dominates Ward distances.
+  Try down-weighting it or a Gower distance before over-interpreting it.
+- 63% of the clustered rows are ASN-level. Scope isn't a feature; check within-scope runs.
+
+**Next:** within-scope runs (country only); down-weight binary features; country-grouped
+external validation; add IBR presence as an optional feature; ask Michael to commit
+`outputs/build_ioda_features.py` (his feature CSV can't be rebuilt from the repo without it).
