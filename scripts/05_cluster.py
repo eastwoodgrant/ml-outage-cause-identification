@@ -12,7 +12,8 @@ Feature sets (labels are never inputs):
 
 Population: observations with every feature present and duration <= 72 h.
 
-Usage: .venv/bin/python scripts/05_cluster.py [--k K]   (default: best silhouette, k in 3..8)
+Usage: .venv/bin/python scripts/05_cluster.py [--k K]   (default: best silhouette per run, k in 3..8)
+Runs: each feature set on all scopes (`_all`) and on country scope only (`_country`).
 """
 import argparse
 from pathlib import Path
@@ -44,6 +45,8 @@ SHAPE = [
 ]
 TIMING = SHAPE + ["hour_sin", "hour_cos", "recur_24h", "duration_log"]
 FEATURE_SETS = {"shape": SHAPE, "timing": TIMING}
+BINARY = ["recur_24h"]
+TOP_SHUTDOWN_COUNTRIES = ["IR", "IQ", "SY"]
 
 
 def engineer(df: pd.DataFrame) -> pd.DataFrame:
@@ -151,8 +154,44 @@ def fmt(df: pd.DataFrame, digits=2) -> str:
     return "\n".join(lines)
 
 
+def scale(data: pd.DataFrame, feats) -> np.ndarray:
+    """z-score continuous features; keep binary features as 0/1.
+
+    A rare binary feature z-scores to a large value (recur_24h: ~4.9 for the 1s), which let
+    it dominate Ward distances on its own. Left as 0/1 it counts at most one unit.
+    """
+    X = data[feats].to_numpy(float).copy()
+    cont = [i for i, f in enumerate(feats) if f not in BINARY]
+    X[:, cont] = StandardScaler().fit_transform(X[:, cont])
+    return X
+
+
+def grouped_external(data, clusters, label_col="label_shutdown", n_boot=500) -> dict:
+    """Country-grouped checks: bootstrap over countries, and AMI without the top 3 countries."""
+    lab = data[label_col].notna().to_numpy()
+    d = pd.DataFrame({"cc": data.loc[lab, "country_code"].to_numpy(),
+                      "y": data.loc[lab, label_col].astype(bool).to_numpy(),
+                      "c": clusters[lab]})
+    groups = {cc: g for cc, g in d.groupby("cc")}
+    keys = list(groups)
+    rng = np.random.default_rng(SEED)
+    boots = []
+    for _ in range(n_boot):
+        s = pd.concat([groups[keys[i]] for i in rng.integers(0, len(keys), len(keys))])
+        if s["y"].nunique() == 2:
+            boots.append(adjusted_mutual_info_score(s["y"], s["c"]))
+    rest = d[~d["cc"].isin(TOP_SHUTDOWN_COUNTRIES)]
+    return {
+        "labeled_countries": len(keys),
+        "ami_ci_lo": float(np.percentile(boots, 2.5)),
+        "ami_ci_hi": float(np.percentile(boots, 97.5)),
+        "ami_excl_top3": adjusted_mutual_info_score(rest["y"], rest["c"]) if rest["y"].nunique() == 2 else np.nan,
+        "n_excl_top3": len(rest),
+    }
+
+
 def run(name, feats, data, k_override, report):
-    X = StandardScaler().fit_transform(data[feats].to_numpy(float))
+    X = scale(data, feats)
     Z = linkage(X, method="ward")
 
     rows = []
@@ -183,6 +222,10 @@ def run(name, feats, data, k_override, report):
     stab = stability(X, k)
     table = cluster_table(data, ward, feats)
     ext = external(data, ward, "label_shutdown")
+    grp = grouped_external(data, ward)
+    summary = {"run": name, "n": len(X), "k": k, "silhouette": sweep.loc[k, "silhouette"],
+               "stability": stab, "n_labeled": ext["n_labeled"], "ami": ext["ami"],
+               "ami_perm_p": ext["ami_perm_p"], **grp}
 
     # Figures
     fig, ax = plt.subplots(figsize=(10, 4))
@@ -198,14 +241,14 @@ def run(name, feats, data, k_override, report):
     im = ax.imshow(prof.to_numpy(), cmap="RdBu_r", vmin=-2, vmax=2, aspect="auto")
     ax.set_xticks(range(len(feats)), feats, rotation=60, ha="right")
     ax.set_yticks(range(k), [f"C{c} (n={(ward == c).sum()})" for c in prof.index])
-    fig.colorbar(im, ax=ax, label="mean z-score")
-    ax.set_title(f"Cluster profiles ({name} features)")
+    fig.colorbar(im, ax=ax, label="mean z-score (binary: share of 1s)")
+    ax.set_title(f"Cluster profiles ({name})")
     fig.tight_layout()
     fig.savefig(FIGS / f"profiles_{name}.png", dpi=150)
     plt.close(fig)
 
     report += [
-        f"## Feature set: `{name}` ({len(feats)} features, n = {len(X)})\n",
+        f"## Run: `{name}` ({len(feats)} features, n = {len(X)})\n",
         f"Features: {', '.join(f'`{f}`' for f in feats)}\n",
         "### Ward k sweep (internal validation)\n",
         "Silhouette and Calinski-Harabasz: higher is better. Davies-Bouldin and BetaCV: lower is better.\n",
@@ -218,14 +261,16 @@ def run(name, feats, data, k_override, report):
         fmt(comp, 3) + "\n",
         "### Ward clusters\n",
         f"External (strict labels, n = {ext['n_labeled']}): ARI {ext['ari']:.3f}, AMI {ext['ami']:.3f}, "
-        f"permutation p = {ext['ami_perm_p']:.3f}.\n",
+        f"permutation p = {ext['ami_perm_p']:.3f}. Country-bootstrap 95% CI for AMI "
+        f"({grp['labeled_countries']} labeled countries): [{grp['ami_ci_lo']:.3f}, {grp['ami_ci_hi']:.3f}]. "
+        f"AMI without {'/'.join(TOP_SHUTDOWN_COUNTRIES)} (n = {grp['n_excl_top3']}): {grp['ami_excl_top3']:.3f}.\n",
         fmt(table) + "\n",
         f"![dendrogram](figures/dendrogram_{name}.png)\n",
         f"![profiles](figures/profiles_{name}.png)\n",
         "Documented cause group by cluster:\n",
         fmt(pd.crosstab(pd.Series(ward, name="cluster"), data["doc_cause_group"])) + "\n",
     ]
-    return ward, k
+    return ward, summary
 
 
 def main():
@@ -248,13 +293,30 @@ def main():
         f"- Strict shutdown labels: {data['label_shutdown'].value_counts().to_dict()}; "
         f"loose: {data['label_shutdown_loose'].value_counts().to_dict()}\n",
         f"- Documented cause group: {data['doc_cause_group'].value_counts().to_dict()}\n",
-        "- Both feature sets use the same rows, so their results can be compared directly.\n",
+        "- The `_all` runs use the same rows, so their results can be compared directly. "
+        "The `_country` runs keep only country-scope observations, since a country-wide drop "
+        "and one ISP's drop aren't directly comparable.\n",
+        f"- Binary features ({', '.join(BINARY)}) are left as 0/1; the rest are z-scored.\n",
     ]
     out = data[["event_id", "scope", "country_code", "start_utc", "label_shutdown",
                 "label_shutdown_loose", "doc_cause_group"]].copy()
-    for name, feats in FEATURE_SETS.items():
-        out[f"cluster_{name}"], _ = run(name, feats, data, args.k, report)
-        print(f"{name}: done")
+    details, summaries = [], []
+    for fs_name, feats in FEATURE_SETS.items():
+        for pop in ["all", "country"]:
+            name = f"{fs_name}_{pop}"
+            sub = data if pop == "all" else data[data["scope"] == "country"]
+            clusters, summary = run(name, feats, sub.reset_index(drop=True), args.k, details)
+            out.loc[sub.index, f"cluster_{name}"] = clusters
+            summaries.append(summary)
+            print(f"{name}: done")
+
+    report += [
+        "## Summary\n",
+        "`ami` is against strict shutdown labels; `ami_ci_*` is a 95% bootstrap interval that "
+        "resamples countries; `ami_excl_top3` drops "
+        f"{'/'.join(TOP_SHUTDOWN_COUNTRIES)}, which supply most shutdown labels.\n",
+        fmt(pd.DataFrame(summaries).set_index("run"), 3) + "\n",
+    ] + details
 
     out.to_csv(ROOT / "data" / "processed" / "clusters.csv", index=False)
     (RESULTS / "clustering_report.md").write_text("\n".join(report))

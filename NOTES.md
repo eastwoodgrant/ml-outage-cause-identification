@@ -567,28 +567,60 @@ Government-Ordered/Exams cause **or** a match to a *nationwide* KIO record of �
 **Population:** duration ≤ 72 h and all features present → **4,180** (asn 2,770 / region 839 /
 country 571); 230 have strict labels (185 shutdown / 45 outage).
 
-**Results (k = 3 for both sets, best silhouette in 3..8):**
-- **`shape` set (11 BGP/AP features):** Ward gives a **severity gradient**: (1) AP-only partial
-  drop, no BGP drop; (2) partial joint BGP+AP drop; (3) total blackout (both signals ~100%
-  down, overlap 1). The labeled shutdown share goes 70% → 84% → 94% across them, and
-  documented non-shutdown outages sit mostly in (1) (30 of 48). Silhouette 0.28,
-  stability ARI 0.76. External AMI 0.033 (permutation p = 0.006): significant but weak.
-- **`timing` set (+ local hour, recur_24h, log duration):** produces a small
-  **daily-recurring, ~06:00-local cluster (n = 161) in which 65/65 labeled cases are
-  shutdowns**, 55 of the KIO matches being "exam cheating". It's the exam-shutdown
-  signature from the literature. AMI 0.098 (p = 0.002), but stability is lower (0.54).
+**Runs** (`results/clustering_report.md` has the summary table): each feature set on all
+scopes (`_all`, n = 4,180, 230 labeled) and on country scope only (`_country`, n = 571, 132
+labeled, 30 countries). `recur_24h` stays 0/1 and everything else is z-scored. External
+validation adds a 95% bootstrap CI that **resamples countries**, plus AMI without IR/IQ/SY.
+
+| run | k | silhouette | stability | AMI | AMI 95% CI (by country) | AMI w/o IR/IQ/SY |
+| --- | --- | --- | --- | --- | --- | --- |
+| shape_all | 3 | 0.28 | 0.76 | 0.033 | [−0.007, 0.298] | 0.005 |
+| timing_all | 3 | 0.18 | 0.71 | 0.068 | [−0.004, 0.397] | 0.020 |
+| **shape_country** | 5 | **0.42** | **0.87** | **0.178** | **[0.049, 0.524]** | 0.098 |
+| timing_country | 5 | 0.26 | 0.79 | 0.160 | [0.021, 0.496] | 0.075 |
+
+- **All scopes mixed:** Ward gives a **severity gradient**: (1) AP-only partial drop, no BGP
+  drop; (2) partial joint BGP+AP drop; (3) total blackout. The labeled shutdown share is
+  70% → 84% → 94% (shape) and documented outages sit mostly in (1). But **the AMI CI
+  includes 0 once countries are resampled**, so on its own this isn't evidence that the
+  clusters track cause.
+- **Correction:** the first run (z-scored `recur_24h`) showed a "daily-recurring 06:00
+  cluster, 65/65 shutdowns". With the binary kept 0/1 **that cluster disappears**, and
+  `timing_all` gives the same severity gradient. It was a scaling artifact, so don't present it.
+- **Country scope only is the strongest result** (shape_country, k = 5). The clusters are
+  **country-specific shutdown styles**:
+  - total blackout, both signals ~96% down → all 37 labeled shutdowns are **Syria** (exams)
+  - partial drop (BGP ~29%, AP ~59%, overlap ~1) at ~06:00 local, 2 h → **Iraq** exams (38) + KM, TD, TJ
+  - almost no BGP/AP drop → **Iran** shutdowns (12): mobile or throttling, invisible to
+    network signals (consistent with Gaps in the Record)
+  - AP-only partial drop, no BGP → **19 of 26 labeled are ordinary outages** (the non-shutdown signature)
+  - a 5-observation cluster with incomplete recovery (probably artifacts)
+  So part of the AMI is cluster ≈ country. That's itself a finding: there isn't one shutdown
+  signature, there are a few national *styles*.
 - Average and complete linkage are degenerate (one cluster holds 96–99.7%, outlier-driven).
-  K-means agrees with Ward fairly well (ARI 0.68 on `shape`).
+  K-means agrees with Ward fairly well (ARI 0.68 on `shape_all`).
+
+**Supervised baseline** (`scripts/06_supervised_baseline.py` → `results/supervised_report.md`):
+logistic regression and random forest on the `timing` features, strict labels.
+
+| population | CV | logistic AUC | RF AUC |
+| --- | --- | --- | --- |
+| all scopes (230) | leave-one-country-out | 0.74 | 0.63 |
+| all scopes | random 5-fold (leaky) | 0.87 | 0.90 |
+| country (132) | leave-one-country-out | 0.61 | 0.83 |
+| country | random 5-fold (leaky) | 0.84 | 0.96 |
+
+Random folds inflate the AUC by 0.1–0.2 because the model learns each country's style, so
+report LOCO only. The strongest single features (country scope, in-sample AUC): morning start
+(`hour_sin` 0.83), `recur_24h` 0.82, BGP/AP overlap 0.80, BGP persistence 0.78, AP drop 0.78.
 
 **Caveats to state in the presentation:**
-- The labeled set is 80% shutdowns, so compare cluster shutdown rates with that base rate.
-  ARI is ~0 because the clusters don't split along the label; AMI is the better summary here.
-- The recurring cluster rests on 5 countries (IQ 26, SY 27, IR 9 of its shutdowns). Without
-  IQ/SY/IR it holds only 3 labeled cases. Validate grouped by country.
-- `recur_24h` is binary and rare, so after standardizing it dominates Ward distances.
-  Try down-weighting it or a Gower distance before over-interpreting it.
-- 63% of the clustered rows are ASN-level. Scope isn't a feature; check within-scope runs.
+- The labeled set is ~80% shutdowns (selection: documented + KIO), so compare cluster
+  shutdown rates with that base rate. AMI is the better summary than ARI here.
+- IR/IQ/SY supply ~80% of shutdown labels. Always validate grouped by country.
+- Only 45–66 non-shutdown outages are labeled, so negatives are the binding constraint.
+- 66% of clustered rows are ASN-level, and mixing scopes washes the signal out.
 
-**Next:** within-scope runs (country only); down-weight binary features; country-grouped
-external validation; add IBR presence as an optional feature; ask Michael to commit
-`outputs/build_ioda_features.py` (his feature CSV can't be rebuilt from the repo without it).
+**Next:** ask Michael to commit `outputs/build_ioda_features.py` (his feature CSV can't be
+rebuilt from the repo without it); more non-shutdown labels (2022+ IODA reports, Cloudflare
+Radar); IBR drop features from his raw payloads; region-scope run; final slides.
