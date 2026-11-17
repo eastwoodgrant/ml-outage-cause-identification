@@ -57,6 +57,19 @@ def cause_group(cause) -> str:
     return "outage"
 
 
+def shutdown_label(df: pd.DataFrame, kio_pos: pd.Series) -> pd.Series:
+    """True / False / None shutdown label from the documented cause group and a KIO tier.
+
+    Documentation wins when it disagrees with KIO: a documented non-shutdown or conflict
+    cause is not overridden by a KIO match. A negative needs a documented non-shutdown cause
+    and no KIO match of any tier.
+    """
+    doc = df["doc_cause_group"]
+    pos = (doc == "shutdown") | (kio_pos.to_numpy() & ~doc.isin(["outage", "conflict"]))
+    neg = (doc == "outage") & ~df["kio_match"]
+    return pd.Series(np.where(pos, True, np.where(neg, False, None)), index=df.index, dtype="object")
+
+
 def local_time(df: pd.DataFrame) -> pd.DataFrame:
     hours, ambiguous = [], []
     for cc, ts in zip(df["country_code"], df["start_utc"]):
@@ -110,17 +123,8 @@ def main():
     # nationwide record lasting <= 30 days (a missing end counts as short).
     df["kio_strong"] = df["kio_match"] & df["kio_nationwide"] & ~(df["kio_record_days"] > 30)
 
-    doc = df["doc_cause_group"]
-
-    def label(kio_pos):
-        # Documentation wins when it disagrees with KIO: a documented non-shutdown or
-        # conflict cause is not overridden by a KIO match.
-        pos = (doc == "shutdown") | (kio_pos & ~doc.isin(["outage", "conflict"]))
-        neg = (doc == "outage") & ~df["kio_match"]
-        return pd.Series(np.where(pos, True, np.where(neg, False, None)), index=df.index, dtype="object")
-
-    df["label_shutdown"] = label(df["kio_strong"])        # main validation label
-    df["label_shutdown_loose"] = label(df["kio_match"])   # sensitivity check
+    df["label_shutdown"] = shutdown_label(df, df["kio_strong"])        # main validation label
+    df["label_shutdown_loose"] = shutdown_label(df, df["kio_match"])   # sensitivity check
 
     df = recurrence(local_time(df))
     df["duration_h"] = (df["end_utc"] - df["start_utc"]).dt.total_seconds() / 3600
