@@ -568,16 +568,23 @@ Government-Ordered/Exams cause **or** a match to a *nationwide* KIO record of �
 country 571); 230 have strict labels (185 shutdown / 45 outage).
 
 **Runs** (`results/clustering_report.md` has the summary table): each feature set on all
-scopes (`_all`, n = 4,180, 230 labeled) and on country scope only (`_country`, n = 571, 132
-labeled, 30 countries). `recur_24h` stays 0/1 and everything else is z-scored. External
-validation adds a 95% bootstrap CI that **resamples countries**, plus AMI without IR/IQ/SY.
+scopes (`_all`, n = 4,083, 219 labeled) and on country scope only (`_country`, n = 546, 123
+labeled, 28 countries). `recur_24h` stays 0/1 and everything else is z-scored. **115 records
+that overlap an earlier record on the same entity are dropped as duplicates** (e.g. two
+records for the same Syrian exam shutdown, 5 minutes apart). External validation adds a 95%
+bootstrap CI that **resamples countries**, plus AMI without IR/IQ/SY.
 
 | run | k | silhouette | stability | AMI | AMI 95% CI (by country) | AMI w/o IR/IQ/SY |
 | --- | --- | --- | --- | --- | --- | --- |
-| shape_all | 3 | 0.28 | 0.76 | 0.033 | [−0.007, 0.298] | 0.005 |
-| timing_all | 3 | 0.18 | 0.71 | 0.068 | [−0.004, 0.397] | 0.020 |
-| **shape_country** | 5 | **0.42** | **0.87** | **0.178** | **[0.049, 0.524]** | 0.098 |
-| timing_country | 5 | 0.26 | 0.79 | 0.160 | [0.021, 0.496] | 0.075 |
+| shape_all | 8 | 0.29 | 0.67 | 0.070 | [0.019, 0.337] | 0.123 |
+| timing_all | 5 | 0.21 | 0.77 | 0.029 | [−0.003, 0.293] | 0.031 |
+| **shape_country** | 5 | **0.39** | 0.65 | **0.130** | **[0.018, 0.528]** | 0.106 |
+| timing_country | 3 | 0.25 | 0.82 | 0.134 | [0.033, 0.435] | 0.073 |
+
+**k-sensitivity (the robust result):** the silhouette-chosen k is fragile (dropping the 2%
+duplicates moved shape_all from k = 3 to 8), so AMI and stability are also reported for every
+k in 3..8. **Country-scope AMI is 0.12–0.19 for every k; all-scope is 0.03–0.07.** Present it
+that way, not as a single k.
 
 - **All scopes mixed:** Ward gives a **severity gradient**: (1) AP-only partial drop, no BGP
   drop; (2) partial joint BGP+AP drop; (3) total blackout. The labeled shutdown share is
@@ -605,10 +612,10 @@ logistic regression and random forest on the `timing` features, strict labels.
 
 | population | CV | logistic AUC | RF AUC |
 | --- | --- | --- | --- |
-| all scopes (230) | leave-one-country-out | 0.74 | 0.63 |
-| all scopes | random 5-fold (leaky) | 0.87 | 0.90 |
-| country (132) | leave-one-country-out | 0.61 | 0.83 |
-| country | random 5-fold (leaky) | 0.84 | 0.96 |
+| all scopes (219) | leave-one-country-out | 0.72 | 0.61 |
+| all scopes | random 5-fold (leaky) | 0.86 | 0.89 |
+| country (123) | leave-one-country-out | 0.60 | 0.82 |
+| country | random 5-fold (leaky) | 0.85 | 0.95 |
 
 Random folds inflate the AUC by 0.1–0.2 because the model learns each country's style, so
 report LOCO only. The strongest single features (country scope, in-sample AUC): morning start
@@ -620,6 +627,10 @@ report LOCO only. The strongest single features (country scope, in-sample AUC): 
 - IR/IQ/SY supply ~80% of shutdown labels. Always validate grouped by country.
 - Only 45–66 non-shutdown outages are labeled, so negatives are the binding constraint.
 - 66% of clustered rows are ASN-level, and mixing scopes washes the signal out.
+- Cluster example traces: `scripts/07_plot_cluster_examples.py` →
+  `results/figures/cluster_examples_shape_country_{typical,labeled}.png`. The most typical
+  members of the partial-cut cluster (TD 2024-05-13, NE 2023-05-19, SD 2023-06-20) are
+  **unlabeled but look exactly like shutdowns**: candidates to check against news/KIO.
 
 **Next:** ask Michael to commit `outputs/build_ioda_features.py` (his feature CSV can't be
 rebuilt from the repo without it); more non-shutdown labels (2022+ IODA reports, Cloudflare
