@@ -10,10 +10,10 @@ Features (same as `timing only` in 06): `hour_sin`, `hour_cos`, `recur_24h`, `du
 
 |  | du_n | du_loco_auc | du_ci_lo | du_ci_hi | transfer_n | transfer_auc_2022plus |
 |---|---|---|---|---|---|---|
-| ('all', 'logistic') | 219 (149/70, 50 countries) | 0.895 | 0.598 | 0.958 | 219 (176/43) | 0.720 |
-| ('all', 'random_forest') | 219 (149/70, 50 countries) | 0.829 | 0.636 | 0.942 | 219 (176/43) | 0.663 |
-| ('country', 'logistic') | 194 (149/45, 41 countries) | 0.890 | 0.611 | 0.959 | 123 (95/28) | 0.880 |
-| ('country', 'random_forest') | 194 (149/45, 41 countries) | 0.838 | 0.654 | 0.946 | 123 (95/28) | 0.877 |
+| ('all', 'logistic') | 219 (149/70, 50 countries) | 0.895 | 0.598 | 0.958 | 222 (176/46) | 0.727 |
+| ('all', 'random_forest') | 219 (149/70, 50 countries) | 0.829 | 0.636 | 0.942 | 222 (176/46) | 0.668 |
+| ('country', 'logistic') | 194 (149/45, 41 countries) | 0.890 | 0.611 | 0.959 | 126 (95/31) | 0.885 |
+| ('country', 'random_forest') | 194 (149/45, 41 countries) | 0.838 | 0.654 | 0.946 | 126 (95/31) | 0.881 |
 
 ## Do the timing signatures hold across eras?
 
@@ -21,7 +21,7 @@ Features (same as `timing only` in 06): `hour_sin`, `hour_cos`, `recur_24h`, `du
 |---|---|---|---|---|
 | ('2018-21 (DU)', 'outage') | 70 | 5 | 0.11 | 0.00 |
 | ('2018-21 (DU)', 'shutdown') | 149 | 5.50 | 0.43 | 0.56 |
-| ('2022+ (documented)', 'outage') | 43 | 4 | 0.16 | 0.00 |
+| ('2022+ (documented)', 'outage') | 46 | 4.17 | 0.15 | 0.00 |
 | ('2022+ (documented)', 'shutdown') | 176 | 3 | 0.47 | 0.34 |
 
 Logistic coefficients on standardized features (all scopes, trained on 2018-21):

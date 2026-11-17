@@ -6,94 +6,94 @@ Target: strict `label_shutdown`. Features: the `timing` set from `05_cluster.py`
 
 Leave-one-country-out (LOCO) is the honest estimate: the model never sees the test country. Random 5-fold is shown only to show how much country leakage inflates it.
 
-## Population: `all` scope (n = 219: 176 shutdown / 43 outage, 37 countries)
+## Population: `all` scope (n = 222: 176 shutdown / 46 outage, 38 countries)
 
 |  | roc_auc | balanced_accuracy |
 |---|---|---|
-| ('leave_one_country_out', 'logistic') | 0.719 | 0.622 |
-| ('leave_one_country_out', 'random_forest') | 0.610 | 0.551 |
-| ('random_5fold (leaky)', 'logistic') | 0.858 | 0.747 |
-| ('random_5fold (leaky)', 'random_forest') | 0.894 | 0.742 |
+| ('leave_one_country_out', 'logistic') | 0.731 | 0.621 |
+| ('leave_one_country_out', 'random_forest') | 0.638 | 0.581 |
+| ('random_5fold (leaky)', 'logistic') | 0.860 | 0.756 |
+| ('random_5fold (leaky)', 'random_forest') | 0.905 | 0.757 |
 
 **Feature ablation** (leave-one-country-out AUC; 95% CI resamples countries). Does the network-signal shape add anything over timing alone?
 
 |  | loco_auc | ci_lo | ci_hi |
 |---|---|---|---|
-| ('timing only (4)', 'logistic') | 0.760 | 0.579 | 0.900 |
-| ('timing only (4)', 'random_forest') | 0.677 | 0.466 | 0.875 |
-| ('signal shape only (11)', 'logistic') | 0.638 | 0.503 | 0.785 |
-| ('signal shape only (11)', 'random_forest') | 0.490 | 0.298 | 0.783 |
-| ('timing + shape (15)', 'logistic') | 0.719 | 0.515 | 0.917 |
-| ('timing + shape (15)', 'random_forest') | 0.610 | 0.369 | 0.889 |
+| ('timing only (4)', 'logistic') | 0.775 | 0.585 | 0.915 |
+| ('timing only (4)', 'random_forest') | 0.708 | 0.507 | 0.893 |
+| ('signal shape only (11)', 'logistic') | 0.656 | 0.507 | 0.810 |
+| ('signal shape only (11)', 'random_forest') | 0.542 | 0.324 | 0.833 |
+| ('timing + shape (15)', 'logistic') | 0.731 | 0.520 | 0.931 |
+| ('timing + shape (15)', 'random_forest') | 0.638 | 0.412 | 0.898 |
 
 Random-forest permutation importance (ROC AUC drop, fit on all labeled rows; descriptive, not a held-out estimate):
 
 | feature | importance_mean | importance_sd |
 |---|---|---|
-| duration_log | 0.013 | 0.003 |
-| hour_sin | 0.007 | 0.002 |
+| duration_log | 0.015 | 0.004 |
+| hour_sin | 0.009 | 0.002 |
+| ap_drop | 0.006 | 0.003 |
 | recur_24h | 0.006 | 0.003 |
-| ap_drop | 0.004 | 0.003 |
-| hour_cos | 0.004 | 0.001 |
-| ap_drop_persistence_fraction | 0.004 | 0.002 |
-| ap_recovery | 0.003 | 0.001 |
-| ap_deepest | 0.002 | 0.001 |
+| ap_deepest | 0.004 | 0.002 |
+| ap_drop_persistence_fraction | 0.004 | 0.001 |
+| ap_recovery | 0.004 | 0.001 |
+| hour_cos | 0.003 | 0.001 |
 
 Single-feature AUC (in-sample). `hour_sin` peaks at 06:00 local, so "higher = shutdown" means early-morning starts:
 
 | feature | auc_abs | direction |
 |---|---|---|
-| ap_drop | 0.740 | higher = shutdown |
-| hour_sin | 0.725 | higher = shutdown |
-| ap_deepest | 0.718 | higher = shutdown |
-| ap_drop_persistence_fraction | 0.680 | higher = shutdown |
+| ap_drop | 0.742 | higher = shutdown |
+| hour_sin | 0.731 | higher = shutdown |
+| ap_deepest | 0.724 | higher = shutdown |
+| bgp_drop_persistence_fraction | 0.677 | higher = shutdown |
+| overlap | 0.676 | higher = shutdown |
 | recur_24h | 0.670 | higher = shutdown |
-| bgp_drop_persistence_fraction | 0.668 | higher = shutdown |
-| overlap | 0.666 | higher = shutdown |
-| duration_log | 0.647 | lower = shutdown |
+| ap_drop_persistence_fraction | 0.667 | higher = shutdown |
+| duration_log | 0.661 | lower = shutdown |
 
-## Population: `country` scope (n = 123: 95 shutdown / 28 outage, 28 countries)
+## Population: `country` scope (n = 126: 95 shutdown / 31 outage, 29 countries)
 
 |  | roc_auc | balanced_accuracy |
 |---|---|---|
-| ('leave_one_country_out', 'logistic') | 0.600 | 0.556 |
-| ('leave_one_country_out', 'random_forest') | 0.821 | 0.767 |
-| ('random_5fold (leaky)', 'logistic') | 0.850 | 0.801 |
-| ('random_5fold (leaky)', 'random_forest') | 0.952 | 0.833 |
+| ('leave_one_country_out', 'logistic') | 0.633 | 0.593 |
+| ('leave_one_country_out', 'random_forest') | 0.824 | 0.798 |
+| ('random_5fold (leaky)', 'logistic') | 0.908 | 0.819 |
+| ('random_5fold (leaky)', 'random_forest') | 0.956 | 0.845 |
 
 **Feature ablation** (leave-one-country-out AUC; 95% CI resamples countries). Does the network-signal shape add anything over timing alone?
 
 |  | loco_auc | ci_lo | ci_hi |
 |---|---|---|---|
-| ('timing only (4)', 'logistic') | 0.871 | 0.567 | 0.951 |
-| ('timing only (4)', 'random_forest') | 0.889 | 0.730 | 0.970 |
-| ('signal shape only (11)', 'logistic') | 0.392 | 0.097 | 0.703 |
-| ('signal shape only (11)', 'random_forest') | 0.591 | 0.267 | 0.795 |
-| ('timing + shape (15)', 'logistic') | 0.600 | 0.212 | 0.803 |
-| ('timing + shape (15)', 'random_forest') | 0.821 | 0.312 | 0.970 |
+| ('timing only (4)', 'logistic') | 0.872 | 0.556 | 0.947 |
+| ('timing only (4)', 'random_forest') | 0.901 | 0.754 | 0.977 |
+| ('signal shape only (11)', 'logistic') | 0.413 | 0.109 | 0.748 |
+| ('signal shape only (11)', 'random_forest') | 0.620 | 0.177 | 0.810 |
+| ('timing + shape (15)', 'logistic') | 0.633 | 0.176 | 0.857 |
+| ('timing + shape (15)', 'random_forest') | 0.824 | 0.259 | 0.971 |
 
 Random-forest permutation importance (ROC AUC drop, fit on all labeled rows; descriptive, not a held-out estimate):
 
 | feature | importance_mean | importance_sd |
 |---|---|---|
 | hour_sin | 0.017 | 0.004 |
-| recur_24h | 0.008 | 0.004 |
+| recur_24h | 0.007 | 0.003 |
 | hour_cos | 0.003 | 0.001 |
-| bgp_recovery | 0.002 | 0.001 |
-| duration_log | 0.002 | 0.001 |
+| bgp_recovery | 0.002 | 0.000 |
+| bgp_longest_log | 0.002 | 0.001 |
+| duration_log | 0.001 | 0.000 |
 | ap_drop_persistence_fraction | 0.001 | 0.001 |
-| bgp_longest_log | 0.001 | 0.001 |
-| ap_deepest | 0.001 | 0.001 |
+| ap_longest_log | 0.001 | 0.001 |
 
 Single-feature AUC (in-sample). `hour_sin` peaks at 06:00 local, so "higher = shutdown" means early-morning starts:
 
 | feature | auc_abs | direction |
 |---|---|---|
+| hour_sin | 0.816 | higher = shutdown |
 | recur_24h | 0.816 | higher = shutdown |
-| hour_sin | 0.814 | higher = shutdown |
-| overlap | 0.789 | higher = shutdown |
-| ap_drop | 0.778 | higher = shutdown |
-| bgp_drop_persistence_fraction | 0.776 | higher = shutdown |
-| bgp_drop | 0.736 | higher = shutdown |
-| ap_drop_persistence_fraction | 0.727 | higher = shutdown |
-| bgp_longest_log | 0.723 | higher = shutdown |
+| overlap | 0.801 | higher = shutdown |
+| bgp_drop_persistence_fraction | 0.789 | higher = shutdown |
+| ap_drop | 0.781 | higher = shutdown |
+| bgp_drop | 0.753 | higher = shutdown |
+| bgp_longest_log | 0.742 | higher = shutdown |
+| bgp_deepest | 0.735 | higher = shutdown |
