@@ -47,8 +47,7 @@ cause labels are scarce and imbalanced. The supervised model is kept as a compar
 - **176 shutdowns / 46 ordinary outages** labeled after filtering; the rest are unlabeled
 - Constraint: the public IODA API serves these signals only **from Jan 2022 on**
 
-**Visual (from data):** a funnel: 7,183 records → 4,915 observations with features → 4,098
-clustered (≤ 72 h, deduplicated, complete features) → 222 labeled (176 shutdown / 46 outage).
+**Visual (from repo):** `results/figures/slides/funnel.png` (7,183 → 4,915 → 4,098 → 222).
 
 **Speaker notes:** Labels are kept for validation only and are never used as clustering
 features. We dropped 115 records that duplicate an earlier record of the same incident.
@@ -98,8 +97,9 @@ small ISP are comparable. Shape features were computed by Michael's collection p
 **Speaker notes:** The country-bootstrap CI is the important addition. Without it, a few
 countries with many labeled events make weak results look significant.
 
-**[TBD]** Michael's complete-linkage-per-scope notebooks use a different protocol. Decide
-whether to present one approach or both with one shared validation rule.
+**[TBD]** Present Ward only, or both methods? `results/protocol_comparison.md` puts them on the
+same rows and protocol: they agree on the main finding, and Ward is more stable (0.60–0.81 vs.
+0.42–0.49). Suggestion: Ward as the main method, complete linkage as a robustness check.
 
 ---
 
@@ -110,11 +110,14 @@ whether to present one approach or both with one shared validation rule.
 - **Country-level outages only: AMI 0.14–0.20** for every k from 3 to 8
 - A country-wide drop and one ISP's drop aren't the same kind of event
 
-**Visual (from data):** line chart of AMI vs. k (3–8), two lines. Country scope: 0.146,
-0.146, 0.146, 0.138, 0.175, 0.195. All scopes (shape): 0.037, 0.034, 0.034, 0.041, 0.046, 0.046.
+**Visual (from repo):** `results/figures/slides/ami_by_k.png`.
 
 **Speaker notes:** We report the whole k range on purpose. The silhouette-best k moved when we
 removed 2% duplicate records, but the gap between country scope and all scopes held at every k.
+Michael's complete-linkage method on the same rows agrees (country AMI 0.18–0.31 at every k;
+region and ASN weak). Be upfront that the country signal leans on a few countries: when we
+resample countries the interval's lower bound is near zero, and without Iran / Iraq / Syria
+AMI is ~0.07.
 
 ---
 
@@ -161,6 +164,9 @@ SO 2024-08-19 cable cut, MW 2022-04-18 technical) next to the Syria and Iraq row
 - Signal shape is **country-specific**, so it doesn't transfer to an unseen country
 - Random folds inflate AUC by up to 0.3: the model memorizes national styles
 
+**Visual (from repo):** `results/figures/slides/ablation_auc.png` (random forest, with
+country-resampled CIs). Use the chart *or* the table, not both.
+
 **Speaker notes:** Best of logistic regression and random forest per cell (full table in
 `results/supervised_report.md`). The country-scope timing CI is [0.75, 0.98] from resampling
 countries. With only 46 labeled ordinary outages, intervals are wide.
@@ -174,8 +180,7 @@ countries. With only 46 labeled ordinary outages, intervals are wide.
 - 43–47% of shutdowns start **04:00–08:00 local**, vs. 11–15% of ordinary outages
 - 34–56% of shutdowns **recur at 24 h**, vs. 0% of ordinary outages
 
-**Visual (from data):** grouped bars, start 04:00–08:00 share: 2018–21 shutdown 43%, outage 11%;
-2022+ shutdown 47%, outage 15%. Second panel, 24 h recurrence: 56% / 0% / 34% / 0%.
+**Visual (from repo):** `results/figures/slides/timing_by_era.png`.
 
 **Speaker notes:** This replicates the timing findings of *Destination Unreachable* and *Gaps
 in the Record* on a new population, and shows the pattern is stable across the 2022 change
@@ -185,6 +190,8 @@ in IODA's measurement setup.
 
 ## Slide 12: Limitations
 
+- **Few countries carry the country-level result:** without Iran / Iraq / Syria, cluster–label
+  agreement drops to AMI ~0.07
 - **Selection:** documented IODA outages + #KeepItOn, not all outages; ~79% of labels are shutdowns
 - **Few negatives:** 46 labeled ordinary outages (2022+), so intervals are wide
 - **Country concentration:** Iran / Iraq / Syria dominate shutdown labels

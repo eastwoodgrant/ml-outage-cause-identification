@@ -30,9 +30,14 @@ Run from the repo root, in order. IODA API responses are cached in `data/cache/`
 | Documented-outage features | Michael's `tools/` pipeline (see `docs/signal-collection.md`, `docs/outage-feature-dataset.md`) | `data/processed/IODA-outage-features.csv` |
 | Labels + timing features | `.venv/bin/python scripts/04_label_observations.py` | `data/processed/observations_labeled.csv` |
 | Clustering + validation | `.venv/bin/python scripts/05_cluster.py` | `results/clustering_report.md`, `results/figures/`, `data/processed/clusters.csv` |
-| Supervised baseline | `.venv/bin/python scripts/06_supervised_baseline.py` | `results/supervised_report.md` |
+| Supervised baseline + feature ablation | `.venv/bin/python scripts/06_supervised_baseline.py` | `results/supervised_report.md` |
+| Signal traces per cluster | `.venv/bin/python scripts/07_plot_cluster_examples.py` | `results/figures/cluster_examples_shape_country_*.png` (calls the IODA API; cached) |
+| 2018–21 timing baseline + transfer | `.venv/bin/python scripts/08_du_timing_baseline.py` | `results/timing_baseline_report.md` |
+| Ward vs. complete linkage, one protocol | `.venv/bin/python scripts/09_compare_protocols.py` | `results/protocol_comparison.md` |
+| Slide figures | `.venv/bin/python scripts/10_presentation_figures.py` | `results/figures/slides/*.png` |
 
-Steps 04–06 only need the committed CSVs, so they run offline in about a minute.
+Steps 04–06 and 08–10 only need the committed CSVs, so they run offline in a few minutes.
+Run 08 before 10.
 
 ## Tests
 

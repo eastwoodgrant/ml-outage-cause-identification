@@ -611,6 +611,21 @@ produced a "daily-recurring cluster" that was a **scaling artifact**, so don't p
   and 0.61 (region, k = 7, 41 labeled). Those are selected at high k on few labels and not
   grouped by country, so they're likely optimistic. **Agree on one validation protocol before
   the final slides.**
+- **Shared-protocol comparison** (`scripts/09_compare_protocols.py` →
+  `results/protocol_comparison.md`): Michael's complete-linkage/7-feature method and Ward/11
+  run per scope on the **same rows** (482 country / 802 region / 2,696 asn), with k chosen
+  without labels and the same country-grouped validation.
+  - **Both methods agree that only country scope has structure:** AMI 0.18–0.31 at every k
+    (complete7 k = 2: 0.309; ward11 k = 4: 0.197). Region and ASN: 0.06–0.14 at the chosen
+    k, CIs include 0, and only 61 / 29 labels.
+  - **Honest caveat:** on this population the country-bootstrap CI lower bound is just below
+    0 for both (−0.013 / −0.007), and AMI without IR/IQ/SY is ~0.07. The country signal is
+    real in-sample (permutation p = 0.002) but **driven by a handful of national styles**.
+    Say so on the slides.
+  - Ward is more stable (bootstrap ARI 0.60–0.81 vs. 0.42–0.49 for complete). complete7's
+    k = 2 country split is essentially "big drop vs. small drop" (245 / 237).
+  - Michael's k rule is label-free, so it's fine. Only his exploratory high-k AMI table in the
+    cause-validation notebook is optimistic.
 - **Candidate unlabeled shutdowns:** the typical members of the partial-cut cluster include
   TD 2024-05-13 (03:00 local), NE 2023-05-16 and 2023-05-19 (03:00–04:00 local, same shape
   3 days apart) and SD 2023-06-20. **None has a KIO record within ±30 days**, and SD falls
@@ -657,7 +672,7 @@ the test country. 95% CIs resample countries.
 
 - Michael: commit `outputs/build_ioda_features.py`. The raw bulk payloads can go on Drive if
   they're too big for git. Without them the feature CSV can't be rebuilt.
-- Agree on a validation protocol (k chosen without labels, country-grouped) across both
-  clustering approaches.
+- Agree on a validation protocol across both clustering approaches. `09_compare_protocols.py`
+  implements one (label-free k, same rows, country-grouped CI), so start from its numbers.
 - More non-shutdown labels (2022+ IODA reports, Cloudflare Radar, which needs an API token).
 - IBR drop features from Michael's raw payloads; region-scope run.

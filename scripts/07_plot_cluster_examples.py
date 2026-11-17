@@ -27,7 +27,7 @@ import ioda_client  # noqa: E402
 RUN = "shape_country"
 PER_CLUSTER = 3
 PAD = pd.Timedelta(hours=12)
-SIGNALS = {"bgp": ("BGP", "tab:blue"), "ping-slash24": ("Active Probing", "tab:orange")}
+SIGNALS = {"bgp": ("BGP", "#2a78d6"), "ping-slash24": ("Active Probing", "#eb6834")}  # validated palette, as in 10
 
 
 def _cluster_module():
