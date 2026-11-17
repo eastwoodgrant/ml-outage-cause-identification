@@ -22,6 +22,10 @@ Timing features (candidate clustering inputs):
   recur_24h         another observation on the same entity starts 24 h (+/- 1 h) earlier or later
   n_same_entity_7d  other observations on the same entity starting within +/- 7 days
 
+Data quality:
+  overlaps_earlier_record  starts before an earlier record on the same entity ended
+                           (likely a duplicate record of one incident; 05 drops these)
+
 Start minute is not used: IODA start times sit on a 5/10-minute grid, so minute mostly
 reflects the grid rather than a human-chosen round time.
 """
@@ -97,6 +101,17 @@ def recurrence(df: pd.DataFrame) -> pd.DataFrame:
     return df.assign(recur_24h=recur, n_same_entity_7d=n7)
 
 
+def flag_overlaps(df: pd.DataFrame) -> pd.Series:
+    """True when a record starts before an earlier record on the same entity has ended.
+
+    The documentation sometimes holds two records for one incident (e.g. starts 5 minutes
+    apart). The earliest record is kept; later overlapping ones are flagged.
+    """
+    d = df.sort_values(["scope", "ioda_entity_code", "start_utc"])
+    prev_end = d.groupby(["scope", "ioda_entity_code"])["end_utc"].transform(lambda s: s.cummax().shift())
+    return (d["start_utc"] < prev_end).reindex(df.index)
+
+
 def main():
     feats = pd.read_csv(ROOT / "data" / "processed" / "IODA-outage-features.csv",
                         parse_dates=["start_utc", "end_utc"])
@@ -127,6 +142,7 @@ def main():
     df["label_shutdown_loose"] = shutdown_label(df, df["kio_match"])   # sensitivity check
 
     df = recurrence(local_time(df))
+    df["overlaps_earlier_record"] = flag_overlaps(df)
     df["duration_h"] = (df["end_utc"] - df["start_utc"]).dt.total_seconds() / 3600
 
     out = ROOT / "data" / "processed" / "observations_labeled.csv"
@@ -141,7 +157,8 @@ def main():
     lab = df[df["label_shutdown"].notna()]
     print("labeled by scope:\n", pd.crosstab(lab["scope"], lab["label_shutdown"]))
     print("shutdown countries:", lab.loc[lab["label_shutdown"] == True, "country_code"].value_counts().head(10).to_dict())
-    print("recur_24h:", int(df["recur_24h"].sum()), "| tz_ambiguous:", int(df["tz_ambiguous"].sum()))
+    print("recur_24h:", int(df["recur_24h"].sum()), "| tz_ambiguous:", int(df["tz_ambiguous"].sum()),
+          "| overlaps_earlier_record:", int(df["overlaps_earlier_record"].sum()))
 
 
 if __name__ == "__main__":

@@ -68,6 +68,29 @@ class RecurrenceTests(unittest.TestCase):
         self.assertEqual(out["n_same_entity_7d"].tolist(), [1, 1, 0])
 
 
+class OverlapTests(unittest.TestCase):
+    def test_later_overlapping_record_is_flagged(self):
+        df = pd.DataFrame({
+            "scope": ["country"] * 4,
+            "ioda_entity_code": ["SY", "SY", "SY", "IQ"],
+            "start_utc": [ts("2024-06-05 03:00"), ts("2024-06-05 02:55"), ts("2024-06-06 03:00"),
+                          ts("2024-06-05 03:00")],
+            "end_utc": [ts("2024-06-05 05:45"), ts("2024-06-05 05:45"), ts("2024-06-06 05:00"),
+                        ts("2024-06-05 05:00")],
+        })
+        # The 02:55 record is earliest, so the 03:00 one is the duplicate; the next day and
+        # the other country are not.
+        self.assertEqual(m.flag_overlaps(df).tolist(), [True, False, False, False])
+
+    def test_nested_record_after_long_one(self):
+        df = pd.DataFrame({
+            "scope": ["asn"] * 3, "ioda_entity_code": ["1"] * 3,
+            "start_utc": [ts("2024-01-01 00:00"), ts("2024-01-01 01:00"), ts("2024-01-01 05:00")],
+            "end_utc": [ts("2024-01-01 10:00"), ts("2024-01-01 02:00"), ts("2024-01-01 06:00")],
+        })
+        self.assertEqual(m.flag_overlaps(df).tolist(), [False, True, True])
+
+
 class LabelTests(unittest.TestCase):
     def labels(self, doc, kio_match, kio_pos):
         df = pd.DataFrame({"doc_cause_group": doc, "kio_match": kio_match})
