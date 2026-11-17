@@ -52,6 +52,34 @@ def evaluate(X, y, groups) -> pd.DataFrame:
     return pd.DataFrame(rows).set_index(["cv", "model"])
 
 
+TIMING_ONLY = ["hour_sin", "hour_cos", "recur_24h", "duration_log"]
+
+
+def loco_auc_ci(model, X, y, groups, n_boot=1000) -> tuple:
+    """Pooled leave-one-country-out AUC with a 95% CI from resampling countries."""
+    p = cross_val_predict(model, X, y, cv=LeaveOneGroupOut(), groups=groups, method="predict_proba")[:, 1]
+    rng = np.random.default_rng(SEED)
+    keys = np.unique(groups)
+    idx_by = {k: np.flatnonzero(groups == k) for k in keys}
+    boots = []
+    for _ in range(n_boot):
+        idx = np.concatenate([idx_by[k] for k in rng.choice(keys, len(keys))])
+        if len(np.unique(y[idx])) == 2:
+            boots.append(roc_auc_score(y[idx], p[idx]))
+    return roc_auc_score(y, p), np.percentile(boots, 2.5), np.percentile(boots, 97.5)
+
+
+def ablation(d, y, groups, feature_sets) -> pd.DataFrame:
+    rows = []
+    for fs_name, feats in feature_sets.items():
+        X = d[feats].to_numpy(float)
+        for m_name, model in models().items():
+            auc, lo, hi = loco_auc_ci(model, X, y, groups)
+            rows.append({"features": f"{fs_name} ({len(feats)})", "model": m_name,
+                         "loco_auc": auc, "ci_lo": lo, "ci_hi": hi})
+    return pd.DataFrame(rows).set_index(["features", "model"])
+
+
 def single_feature_auc(data, feats, y) -> pd.DataFrame:
     """AUC of each raw feature alone, sign-free (in-sample, no CV)."""
     rows = []
@@ -89,10 +117,15 @@ def main():
         imp = pd.DataFrame({"importance_mean": imp.importances_mean, "importance_sd": imp.importances_std},
                            index=pd.Index(feats, name="feature")).sort_values("importance_mean", ascending=False)
 
+        abl = ablation(d, y, groups, {"timing only": TIMING_ONLY, "signal shape only": cl.SHAPE,
+                                      "timing + shape": feats})
         report += [
             f"## Population: `{pop}` scope (n = {len(d)}: {int(y.sum())} shutdown / {int((~y).sum())} "
             f"outage, {len(set(groups))} countries)\n",
             cl.fmt(res, 3) + "\n",
+            "**Feature ablation** (leave-one-country-out AUC; 95% CI resamples countries). "
+            "Does the network-signal shape add anything over timing alone?\n",
+            cl.fmt(abl, 3) + "\n",
             "Random-forest permutation importance (ROC AUC drop, fit on all labeled rows; "
             "descriptive, not a held-out estimate):\n",
             cl.fmt(imp.head(8), 3) + "\n",
@@ -100,7 +133,7 @@ def main():
             "\"higher = shutdown\" means early-morning starts:\n",
             cl.fmt(single_feature_auc(d, feats, y).head(8), 3) + "\n",
         ]
-        print(pop, "\n", res.round(3))
+        print(pop, "\n", res.round(3), "\n", abl.round(3))
 
     (ROOT / "results" / "supervised_report.md").write_text("\n".join(report))
     print("wrote results/supervised_report.md")

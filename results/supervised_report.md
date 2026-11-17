@@ -15,6 +15,17 @@ Leave-one-country-out (LOCO) is the honest estimate: the model never sees the te
 | ('random_5fold (leaky)', 'logistic') | 0.858 | 0.747 |
 | ('random_5fold (leaky)', 'random_forest') | 0.894 | 0.742 |
 
+**Feature ablation** (leave-one-country-out AUC; 95% CI resamples countries). Does the network-signal shape add anything over timing alone?
+
+|  | loco_auc | ci_lo | ci_hi |
+|---|---|---|---|
+| ('timing only (4)', 'logistic') | 0.760 | 0.579 | 0.900 |
+| ('timing only (4)', 'random_forest') | 0.677 | 0.466 | 0.875 |
+| ('signal shape only (11)', 'logistic') | 0.638 | 0.503 | 0.785 |
+| ('signal shape only (11)', 'random_forest') | 0.490 | 0.298 | 0.783 |
+| ('timing + shape (15)', 'logistic') | 0.719 | 0.515 | 0.917 |
+| ('timing + shape (15)', 'random_forest') | 0.610 | 0.369 | 0.889 |
+
 Random-forest permutation importance (ROC AUC drop, fit on all labeled rows; descriptive, not a held-out estimate):
 
 | feature | importance_mean | importance_sd |
@@ -49,6 +60,17 @@ Single-feature AUC (in-sample). `hour_sin` peaks at 06:00 local, so "higher = sh
 | ('leave_one_country_out', 'random_forest') | 0.821 | 0.767 |
 | ('random_5fold (leaky)', 'logistic') | 0.850 | 0.801 |
 | ('random_5fold (leaky)', 'random_forest') | 0.952 | 0.833 |
+
+**Feature ablation** (leave-one-country-out AUC; 95% CI resamples countries). Does the network-signal shape add anything over timing alone?
+
+|  | loco_auc | ci_lo | ci_hi |
+|---|---|---|---|
+| ('timing only (4)', 'logistic') | 0.871 | 0.567 | 0.951 |
+| ('timing only (4)', 'random_forest') | 0.889 | 0.730 | 0.970 |
+| ('signal shape only (11)', 'logistic') | 0.392 | 0.097 | 0.703 |
+| ('signal shape only (11)', 'random_forest') | 0.591 | 0.267 | 0.795 |
+| ('timing + shape (15)', 'logistic') | 0.600 | 0.212 | 0.803 |
+| ('timing + shape (15)', 'random_forest') | 0.821 | 0.312 | 0.970 |
 
 Random-forest permutation importance (ROC AUC drop, fit on all labeled rows; descriptive, not a held-out estimate):
 
