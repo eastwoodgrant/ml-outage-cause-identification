@@ -545,93 +545,119 @@ cached in `data/cache/ioda/` (gitignored), so reruns don't hit the API.
 compute the clustering features (relative drop per signal, onset/recovery slope, cross-signal
 agreement/lag, baseline variability, local start hour/minute, 24 h recurrence).
 
-## First clustering results on documented outages (2026-11-16)
+## Results on documented outages (updated 2026-11-17)
 
-Michael's `dataset_tests` branch was merged into `integrate-clustering`. It holds 4,915
-documented 2022+ observations with BGP/AP shape features
-(`data/processed/IODA-outage-features.csv`). Two new scripts build on it:
+Michael's work (`dataset_tests`, then his 2026-11-17 pushes to `main`) is merged. His
+`IODA-outage-features.csv` (4,915 documented 2022+ observations, BGP/AP shape features) is
+the input. On 2026-11-17 he recomputed the features of 43 records against their documented
+UTC windows, and all outputs below were regenerated from that version.
 
 | Script | Output | What it does |
 | --- | --- | --- |
-| `04_label_observations.py` | `data/processed/observations_labeled.csv` | Joins the documented cause from the source CSV (`source_record`), matches KIO, adds local start hour + 24 h recurrence |
-| `05_cluster.py` | `data/processed/clusters.csv`, `results/clustering_report.md`, `results/figures/` | Ward k-sweep, internal metrics, bootstrap stability, average/complete/K-means comparison, ARI/AMI against shutdown labels with a permutation test |
+| `04_label_observations.py` | `data/processed/observations_labeled.csv` | Documented cause (via `source_record`), KIO match, local start hour, 24 h recurrence, duplicate flag |
+| `05_cluster.py` | `results/clustering_report.md`, `results/figures/`, `data/processed/clusters.csv` | Ward k-sweep with per-k stability/AMI, linkage + K-means comparison, AMI with permutation p and country-bootstrap CI |
+| `06_supervised_baseline.py` | `results/supervised_report.md` | Logistic / RF shutdown-vs-not, leave-one-country-out (LOCO), feature ablation |
+| `07_plot_cluster_examples.py` | `results/figures/cluster_examples_shape_country_{typical,labeled}.png` | Real BGP/AP traces nearest each country-scope cluster centroid (uses the IODA API, cached) |
+| `08_du_timing_baseline.py` | `results/timing_baseline_report.md` | Timing-only model on Destination Unreachable 2018-21 and transfer to 2022+ |
 
-**Labels.** Only 253/4,915 observations have a documented cause. The DU country-level KIO
-rule **over-matches** on this population: 328 of 505 matches came from *subnational* KIO
-records (an Indian district, a Ukrainian oblast) or records running for months, applied to
-whole-country or ASN outages. `label_shutdown` (strict) therefore requires a documented
-Government-Ordered/Exams cause **or** a match to a *nationwide* KIO record of ≤ 30 days:
-**202 shutdowns / 66 non-shutdown outages**. `label_shutdown_loose` keeps the original rule
-(494 / 66) for sensitivity. Iran (75), Iraq (47) and Syria (43) are 80% of strict positives.
+### Labels and population
 
-**Population:** duration ≤ 72 h and all features present → **4,180** (asn 2,770 / region 839 /
-country 571); 230 have strict labels (185 shutdown / 45 outage).
+- Only 253/4,915 observations have a documented cause. The DU country-level KIO rule
+  **over-matches** here: 350 of 515 matches came from *subnational* KIO records (338: an
+  Indian district, a Ukrainian oblast) or nationwide records running > 30 days (12), applied
+  to whole-country or ASN outages. The strict `label_shutdown` therefore requires a documented
+  Government-Ordered/Exams cause **or** a match to a *nationwide* KIO record of ≤ 30 days
+  (202 shutdown / 66 outage). `label_shutdown_loose` keeps the original rule for sensitivity.
+- Documentation wins over KIO: a documented outage/conflict cause is never relabeled a shutdown.
+- **115 records overlap an earlier record on the same entity** (e.g. two records for one
+  Syrian exam shutdown, 5 min apart) and are dropped as duplicates.
+- Population: duration ≤ 72 h, not a duplicate, all features present → **4,098**
+  (asn 2,715 / region 831 / country 552). Strict labels: **176 shutdown / 46 outage**.
+  IR/IQ/SY supply ~80% of the shutdown labels.
 
-**Runs** (`results/clustering_report.md` has the summary table): each feature set on all
-scopes (`_all`, n = 4,083, 219 labeled) and on country scope only (`_country`, n = 546, 123
-labeled, 28 countries). `recur_24h` stays 0/1 and everything else is z-scored. **115 records
-that overlap an earlier record on the same entity are dropped as duplicates** (e.g. two
-records for the same Syrian exam shutdown, 5 minutes apart). External validation adds a 95%
-bootstrap CI that **resamples countries**, plus AMI without IR/IQ/SY.
+### Clustering (unsupervised)
 
-| run | k | silhouette | stability | AMI | AMI 95% CI (by country) | AMI w/o IR/IQ/SY |
+`recur_24h` stays 0/1 and everything else is z-scored. (Z-scoring the rare binary first
+produced a "daily-recurring cluster" that was a **scaling artifact**, so don't present it.)
+
+| run | n | k | silhouette | stability | AMI | AMI 95% CI (by country) |
 | --- | --- | --- | --- | --- | --- | --- |
-| shape_all | 8 | 0.29 | 0.67 | 0.070 | [0.019, 0.337] | 0.123 |
-| timing_all | 5 | 0.21 | 0.77 | 0.029 | [−0.003, 0.293] | 0.031 |
-| **shape_country** | 5 | **0.39** | 0.65 | **0.130** | **[0.018, 0.528]** | 0.106 |
-| timing_country | 3 | 0.25 | 0.82 | 0.134 | [0.033, 0.435] | 0.073 |
+| shape_all | 4,098 | 8 | 0.29 | 0.60 | 0.046 | [0.020, 0.296] |
+| timing_all | 4,098 | 6 | 0.19 | 0.65 | 0.030 | [0.006, 0.288] |
+| **shape_country** | 552 | 5 | **0.39** | 0.66 | **0.146** | **[0.028, 0.532]** |
+| timing_country | 552 | 3 | 0.25 | 0.82 | 0.156 | [0.036, 0.458] |
 
-**k-sensitivity (the robust result):** the silhouette-chosen k is fragile (dropping the 2%
-duplicates moved shape_all from k = 3 to 8), so AMI and stability are also reported for every
-k in 3..8. **Country-scope AMI is 0.12–0.19 for every k; all-scope is 0.03–0.07.** Present it
-that way, not as a single k.
+- **The robust statement is across k, not at one k.** The silhouette-chosen k is fragile
+  (dropping 2% duplicates moved shape_all from k = 3 to 8). **Country-scope AMI is
+  0.14–0.20 for every k in 3..8; all-scope stays at 0.02–0.05.** Mixing country, region and
+  ASN observations washes the signal out.
+- **Country-scope clusters (shape_country, k = 5) are national shutdown styles** (labeled
+  base rate 75% shutdown):
 
-- **All scopes mixed:** Ward gives a **severity gradient**: (1) AP-only partial drop, no BGP
-  drop; (2) partial joint BGP+AP drop; (3) total blackout. The labeled shutdown share is
-  70% → 84% → 94% (shape) and documented outages sit mostly in (1). But **the AMI CI
-  includes 0 once countries are resampled**, so on its own this isn't evidence that the
-  clusters track cause.
-- **Correction:** the first run (z-scored `recur_24h`) showed a "daily-recurring 06:00
-  cluster, 65/65 shutdowns". With the binary kept 0/1 **that cluster disappears**, and
-  `timing_all` gives the same severity gradient. It was a scaling artifact, so don't present it.
-- **Country scope only is the strongest result** (shape_country, k = 5). The clusters are
-  **country-specific shutdown styles**:
-  - total blackout, both signals ~96% down → all 37 labeled shutdowns are **Syria** (exams)
-  - partial drop (BGP ~29%, AP ~59%, overlap ~1) at ~06:00 local, 2 h → **Iraq** exams (38) + KM, TD, TJ
-  - almost no BGP/AP drop → **Iran** shutdowns (12): mobile or throttling, invisible to
-    network signals (consistent with Gaps in the Record)
-  - AP-only partial drop, no BGP → **19 of 26 labeled are ordinary outages** (the non-shutdown signature)
-  - a 5-observation cluster with incomplete recovery (probably artifacts)
-  So part of the AMI is cluster ≈ country. That's itself a finding: there isn't one shutdown
-  signature, there are a few national *styles*.
-- Average and complete linkage are degenerate (one cluster holds 96–99.7%, outlier-driven).
-  K-means agrees with Ward fairly well (ARI 0.68 on `shape_all`).
+  | Signature | n | labeled shutdown / outage | Who |
+  | --- | --- | --- | --- |
+  | Total blackout: BGP and AP ~96% down, AP recovers more slowly than BGP | 40 | 32 / 0 | all Syria (exams) |
+  | Partial step cut: BGP ~30%, AP ~59% down together, abrupt start/end, ~06:00 local | 144 | 44 / 9 | Iraq (exams), Comoros, Chad, Tajikistan |
+  | Barely visible: < 10% drop in both signals | 130 | 12 / 10 | Iran (mobile/throttling) + cable cuts |
+  | AP-only partial dip, no BGP drop | 233 | 7 / 12 | mostly ordinary outages (cable cuts, technical) |
+  | Drop that outlasts the documented window | 5 | 0 / 0 | likely mis-documented end times |
 
-**Supervised baseline** (`scripts/06_supervised_baseline.py` → `results/supervised_report.md`):
-logistic regression and random forest on the `timing` features, strict labels.
+  Part of the AMI is cluster ≈ country. That's itself the finding: there isn't one shutdown
+  signature, there are a few national *styles*, and Iran's shutdowns are nearly invisible
+  to BGP/AP (consistent with Gaps in the Record).
+- Average and complete linkage on all scopes are degenerate (one cluster holds 96–99.7%).
+  Michael's notebooks use complete linkage **per scope** with 7 features and get usable
+  trees. His cause-validation notebook reports AMI up to 0.48 (country, k = 14, 79 labeled)
+  and 0.61 (region, k = 7, 41 labeled). Those are selected at high k on few labels and not
+  grouped by country, so they're likely optimistic. **Agree on one validation protocol before
+  the final slides.**
+- **Candidate unlabeled shutdowns:** the typical members of the partial-cut cluster include
+  TD 2024-05-13 (03:00 local), NE 2023-05-16 and 2023-05-19 (03:00–04:00 local, same shape
+  3 days apart) and SD 2023-06-20. **None has a KIO record within ±30 days**, and SD falls
+  during the war. They're unconfirmed, so present them as "worth checking", not as discoveries.
 
-| population | CV | logistic AUC | RF AUC |
-| --- | --- | --- | --- |
-| all scopes (219) | leave-one-country-out | 0.72 | 0.61 |
-| all scopes | random 5-fold (leaky) | 0.86 | 0.89 |
-| country (123) | leave-one-country-out | 0.60 | 0.82 |
-| country | random 5-fold (leaky) | 0.85 | 0.95 |
+### Supervised (secondary)
 
-Random folds inflate the AUC by 0.1–0.2 because the model learns each country's style, so
-report LOCO only. The strongest single features (country scope, in-sample AUC): morning start
-(`hour_sin` 0.83), `recur_24h` 0.82, BGP/AP overlap 0.80, BGP persistence 0.78, AP drop 0.78.
+Strict labels, 222 labeled (country scope: 126, 29 countries). LOCO = the model never sees
+the test country. 95% CIs resample countries.
 
-**Caveats to state in the presentation:**
-- The labeled set is ~80% shutdowns (selection: documented + KIO), so compare cluster
-  shutdown rates with that base rate. AMI is the better summary than ARI here.
-- IR/IQ/SY supply ~80% of shutdown labels. Always validate grouped by country.
-- Only 45–66 non-shutdown outages are labeled, so negatives are the binding constraint.
-- 66% of clustered rows are ASN-level, and mixing scopes washes the signal out.
-- Cluster example traces: `scripts/07_plot_cluster_examples.py` →
-  `results/figures/cluster_examples_shape_country_{typical,labeled}.png`. The most typical
-  members of the partial-cut cluster (TD 2024-05-13, NE 2023-05-19, SD 2023-06-20) are
-  **unlabeled but look exactly like shutdowns**: candidates to check against news/KIO.
+| features | all scopes, logistic | all scopes, RF | country, logistic | country, RF |
+| --- | --- | --- | --- | --- |
+| **timing only** (hour sin/cos, recur_24h, log duration) | **0.78** | 0.71 | **0.87** | **0.90** [0.75, 0.98] |
+| signal shape only (11) | 0.66 | 0.54 | 0.41 | 0.62 |
+| timing + shape (15) | 0.73 | 0.64 | 0.63 | 0.82 |
+| (timing + shape, random 5-fold, leaky) | 0.86 | 0.91 | 0.91 | 0.96 |
 
-**Next:** ask Michael to commit `outputs/build_ioda_features.py` (his feature CSV can't be
-rebuilt from the repo without it); more non-shutdown labels (2022+ IODA reports, Cloudflare
-Radar); IBR drop features from his raw payloads; region-scope run; final slides.
+- **Across countries, timing beats signal shape, and adding shape doesn't help.** Shape is
+  country-specific (see the clusters), so it doesn't transfer to a country the model hasn't seen.
+  Random folds inflate AUC by 0.1–0.3 because the model learns each country's style.
+- **The timing signature holds across eras.** A timing-only logistic model trained on
+  Destination Unreachable 2018-21 (219 labeled, 149/70, 50 countries; LOCO AUC 0.90) scores
+  **AUC 0.89 on 2022+ country-scope labels** (0.73 on all scopes) with no 2022+ training data.
+
+  | era | label | n | median duration (h) | starts 04:00–08:00 local | recurs at 24 h |
+  | --- | --- | --- | --- | --- | --- |
+  | 2018-21 | outage | 70 | 5.0 | 11% | 0% |
+  | 2018-21 | shutdown | 149 | 5.5 | 43% | 56% |
+  | 2022+ | outage | 46 | 4.2 | 15% | 0% |
+  | 2022+ | shutdown | 176 | 3.0 | 47% | 34% |
+
+### Caveats to state in the presentation
+
+- Selection: documented IODA outages plus KIO. The labeled set is ~75–80% shutdowns, so
+  compare cluster rates with that base rate. AMI is the better summary than ARI here.
+- IR/IQ/SY dominate shutdown labels, so always validate grouped by country.
+- Only 46 (2022+) / 70 (2018-21) non-shutdown outages are labeled, so negatives are the
+  binding constraint and the CIs are wide.
+- `recur_24h` is computed among *documented* records, so it partly reflects documentation
+  practice (exam seasons get documented day after day).
+- DU times are taken as UTC. Multi-zone countries (US, RU, BR…, 1,595 rows) use one zone.
+
+### Open items
+
+- Michael: commit `outputs/build_ioda_features.py`. The raw bulk payloads can go on Drive if
+  they're too big for git. Without them the feature CSV can't be rebuilt.
+- Agree on a validation protocol (k chosen without labels, country-grouped) across both
+  clustering approaches.
+- More non-shutdown labels (2022+ IODA reports, Cloudflare Radar, which needs an API token).
+- IBR drop features from Michael's raw payloads; region-scope run.
