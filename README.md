@@ -7,6 +7,7 @@ government-shutdown records.
 
 - **Project context, decisions and results:** [`NOTES.md`](NOTES.md)
 - **Data provenance:** [`data/README.md`](data/README.md)
+- **How our two workflows fit together:** [`docs/handoff.md`](docs/handoff.md)
 - **Latest results:** [`results/clustering_report.md`](results/clustering_report.md),
   [`results/supervised_report.md`](results/supervised_report.md)
 
