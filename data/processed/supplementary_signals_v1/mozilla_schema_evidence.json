@@ -1,0 +1,15 @@
+{
+  "ioda_ui_url": "https://ioda.inetintel.cc.gatech.edu/build/ioda.94a220b0.js",
+  "ioda_ui_sha256": "df5d33c0881b997869e2ae888b710ef0d0c52556b6ee358399b9f01785ab028a",
+  "observed_display_field": "values[i][0].agg_values.city_count",
+  "display_behavior": "Raw view consumes finite city_count numbers directly; normalized view scales by maximum.",
+  "selected_mozilla_metric": "city_count",
+  "unselected_raw_fields": [
+    "proportion_timeout",
+    "proportion_unreachable"
+  ],
+  "reason_for_quarantine": "Returned proportion fields include large integer values; API scaling is not established.",
+  "mozilla_producer_documentation": "https://wiki.mozilla.org/Mozilla_Network_Outages_Data_Project",
+  "timing_caveat": "Producer documentation describes submission-hour telemetry, not exact local failure time.",
+  "coverage_caveat": "Producer documentation describes city population and hourly active-user thresholds; zero/null is not proof of outage."
+}

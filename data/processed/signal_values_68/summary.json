@@ -1,0 +1,17 @@
+{
+  "documentation_records": 68,
+  "records_with_sample_rows": 68,
+  "request_records": 207,
+  "sample_rows": 159373,
+  "sample_states": {
+    "numeric": 143516,
+    "null": 15857
+  },
+  "notes": [
+    "One row per event, source, and returned timestamp inside the requested half-open window.",
+    "Null values have blank value cells and value_state=null; zeros remain numeric zero.",
+    "Empty responses have no sample rows; they remain visible in request_index.csv.",
+    "No resampling, interpolation, feature engineering, or UTC inference for documentation dates.",
+    "Repeated documentation records may share a cached measurement window."
+  ]
+}

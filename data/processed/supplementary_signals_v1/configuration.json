@@ -1,0 +1,26 @@
+{
+  "input_event_index_sha256": "95b176243f6bcf729ef912ffe0db78e7f9a0752fba6368615bf359ea1cf379d4",
+  "collector_sha256": "58411db8a6bb509b234bed6570f023ad43cb6977bbc93bbe2af3e828ff232b64",
+  "scope_policy": {
+    "gtr": [
+      "country"
+    ],
+    "mozilla": [
+      "country",
+      "region"
+    ],
+    "upstream-delay-penult-asns": [
+      "asn"
+    ],
+    "upstream-delay-penult-e2e-latency": [
+      "asn"
+    ]
+  },
+  "gtr_choice": "gtr default WEB_SEARCH observed in discovery; actual returned subtypes preserved",
+  "gtr_norm_not_selected": "Default BLENDED subtype in discovery; avoid treating it as the same product or an independent source",
+  "scope_fallbacks": "None: country GTR is not substituted for region/global-ASN measurements",
+  "time_windows": "Reuse original BGP request windows including existing padding and chunking",
+  "structured_sample_policy": "Preserve JSON and named numeric components; require schema review before features",
+  "imputation": "None",
+  "maxPoints": 10000
+}

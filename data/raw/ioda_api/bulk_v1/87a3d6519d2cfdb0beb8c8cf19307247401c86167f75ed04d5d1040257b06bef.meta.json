@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/CU?datasource=bgp&from=1573084800&maxPoints=10000&until=1574294400",
+  "retrieved_at_utc": "2026-11-12T02:36:53.004629+00:00",
+  "http_status": 200,
+  "sha256": "1783f36a07e09a3d2d55c8a777c87abb388896115c4eea6df89fe5fd327c016e",
+  "bytes": 445,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 12 Nov 2026 02:36:55 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

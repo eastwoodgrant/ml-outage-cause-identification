@@ -1,0 +1,68 @@
+{
+  "input_sha256": "612072a4abaf0252d83f0f906efd412e43d6d8d0c683eca56bb20af23ebd494c",
+  "records": 7183,
+  "country_resolved": 7119,
+  "country_alias_records": 1430,
+  "entities_resolved": 7086,
+  "legacy_timezone_supported_records": 1649,
+  "legacy_notes_preserved_records": 1348,
+  "legacy_input_sha256": "489acd6c295f6609d8a492720e4f59882d0ae91d0b8a993bc42d4e7d4fff6704",
+  "states": {
+    "ready_url_window": 4550,
+    "needs_metadata_review": 926,
+    "pre2022_archive_candidate": 1507,
+    "pre2022_metadata_review": 200
+  },
+  "applied_rules": {
+    "explicit_country_alias": 1430,
+    "country_and_region_exact_metadata": 715,
+    "explicit_unrecovered_end_marker": 1,
+    "additional_explicit_datetime_format": 26,
+    "country_context_url_replaced_by_documented_asn": 2,
+    "remove_matching_duplicate_year": 1,
+    "url_and_single_asn_field_agree": 7,
+    "url_and_country_region_field_agree": 2,
+    "remove_stray_hyphen_before_seconds": 1,
+    "weekday_label_disagrees_with_numeric_date": 16,
+    "remove_empty_seconds_separator": 27
+  },
+  "flag_counts": {
+    "end_before_begin": 195,
+    "end_open_ended": 40,
+    "region_name_differs_current_metadata": 187,
+    "end_missing_marker": 34,
+    "graph_window_over_7_days": 161,
+    "end_blank": 358,
+    "country_ambiguous_composite_or_subnational": 60,
+    "asn_url_conflict": 22,
+    "zero_duration": 12,
+    "country_unresolved": 1,
+    "no_absolute_url_window": 1752,
+    "entity_scope_conflict": 10,
+    "graph_and_documented_dates_far_apart": 35,
+    "country_missing": 3,
+    "unresolved_entity": 97,
+    "country_url_conflict": 2,
+    "end_unrecognized": 1,
+    "region_country_conflict_current_metadata": 8,
+    "end_clock_convention_repair_requires_review": 17,
+    "begin_clock_convention_repair_requires_review": 11,
+    "begin_blank": 1,
+    "begin_unrecognized": 2,
+    "begin_open_ended": 1
+  },
+  "timestamp_proposal_records": 162,
+  "timestamp_proposals": 276,
+  "semantic_timestamp_repairs_automatically_accepted": 0,
+  "metadata_counts": {
+    "countries": 253,
+    "regions": 4884,
+    "asns": 1841
+  },
+  "limits": [
+    "Raw documentation and prior pilot outputs unchanged.",
+    "Current entity metadata may differ from historical names/ownership/geolocation.",
+    "UTC is documented for the legacy IODA study; its applicability to every Combined row is unverified.",
+    "Positive-duration or graph-contained candidates are not sufficient proof of corrected event times."
+  ]
+}

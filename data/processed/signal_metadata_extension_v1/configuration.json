@@ -1,0 +1,12 @@
+{
+  "canonical_sha256": "fc36de567f6f4592a5411ef3c4a88730b11eeb35f4b07050e50338536fa8a275",
+  "original_manifest_sha256": "45c948e2a1e0b142bc004a7806fc25c3f898d024ce3e15dd8c80c92bee807497",
+  "selection": "ready_url_window in canonical, not ready_url_window in original; all such events",
+  "time_basis": "linked graph epochs plus 24 hours each side; not normalized wall times",
+  "sources": [
+    "bgp",
+    "ping-slash24",
+    "merit-nt"
+  ],
+  "cache_shared_with_original_pilot": true
+}

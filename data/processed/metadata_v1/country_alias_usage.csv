@@ -1,0 +1,268 @@
+source_label,country_code,canonical_name,basis,records
+,,,missing,3
+Afganistan,AF,Afghanistan,explicit_alias,1
+Afghanistan,AF,Afghanistan,normalized_exact_metadata,28
+Albania,AL,Albania,normalized_exact_metadata,10
+Algeria,DZ,Algeria,normalized_exact_metadata,11
+Andorra,AD,Andorra,normalized_exact_metadata,1
+Angentina,AR,Argentina,explicit_alias,1
+Angola,AO,Angola,normalized_exact_metadata,98
+Anguilla,AI,Anguilla,normalized_exact_metadata,4
+Antigua & Barbuda,AG,Antigua And Barbuda,explicit_alias,5
+Antigua And Barbuda,AG,Antigua And Barbuda,normalized_exact_metadata,1
+Argentina,AR,Argentina,normalized_exact_metadata,262
+Armenia,AM,Armenia,normalized_exact_metadata,42
+Aruba,AW,Aruba,normalized_exact_metadata,6
+Australia,AU,Australia,normalized_exact_metadata,15
+Austria,AT,Austria,normalized_exact_metadata,10
+Azerbaijan,AZ,Azerbaijan,normalized_exact_metadata,22
+Bahamas,BS,Bahamas,normalized_exact_metadata,3
+Bahrain,BH,Bahrain,normalized_exact_metadata,1
+Bangladesh,BD,Bangladesh,normalized_exact_metadata,44
+Barbados,BB,Barbados,normalized_exact_metadata,1
+Belarus,BY,Belarus,normalized_exact_metadata,5
+Belgium,BE,Belgium,normalized_exact_metadata,3
+Belize,BZ,Belize,normalized_exact_metadata,6
+Benin,BJ,Benin,normalized_exact_metadata,35
+Bermuda,BM,Bermuda,normalized_exact_metadata,5
+Bhutan,BT,Bhutan,normalized_exact_metadata,7
+Bolivia,BO,Bolivia,normalized_exact_metadata,35
+"Bonaire, Sint Eustatius and Saba",BQ,Bonaire/Sint Eustatius/Saba,explicit_alias,1
+"Bonaire, St Eustatius, Saba",BQ,Bonaire/Sint Eustatius/Saba,explicit_alias,1
+Bonaire/Sint Eustatius/Saba,BQ,Bonaire/Sint Eustatius/Saba,normalized_exact_metadata,2
+Bosnia,BA,Bosnia And Herzegovina,explicit_alias,1
+Bosnia & Herzegovina,BA,Bosnia And Herzegovina,explicit_alias,22
+Botswana,BW,Botswana,normalized_exact_metadata,21
+Brazil,BR,Brazil,normalized_exact_metadata,292
+Brunei Darussalam,BN,Brunei Darussalam,normalized_exact_metadata,1
+Bulgaria,BG,Bulgaria,normalized_exact_metadata,59
+Burkina Faso,BF,Burkina Faso,normalized_exact_metadata,14
+Burundi,BI,Burundi,normalized_exact_metadata,15
+Cambodia,KH,Cambodia,normalized_exact_metadata,15
+Cameroon,CM,Cameroon,normalized_exact_metadata,60
+Canada,CA,Canada,normalized_exact_metadata,81
+Cape Verde,CV,Cape Verde,normalized_exact_metadata,4
+Cayman Islands,KY,Cayman Islands,normalized_exact_metadata,5
+Cayman islands,KY,Cayman Islands,normalized_exact_metadata,1
+Central African Republic,CF,Central African Republic,normalized_exact_metadata,10
+Chad,TD,Chad,normalized_exact_metadata,61
+Chile,CL,Chile,normalized_exact_metadata,28
+China,CN,China,normalized_exact_metadata,38
+China - Hong Kong / Macau,,,ambiguous_composite_or_subnational,53
+Colombia,CO,Colombia,normalized_exact_metadata,70
+Columbia,CO,Colombia,explicit_alias,2
+Comoros,KM,Comoros,normalized_exact_metadata,6
+Congo,CG,Congo,normalized_exact_metadata,35
+"Congo, Democratic Republic of (DRC)",CD,Democratic Republic Of The Congo,explicit_alias,6
+Cook Islands,CK,Cook Islands,normalized_exact_metadata,3
+Costa Rica,CR,Costa Rica,normalized_exact_metadata,7
+Cote D Ivoire,CI,Cote D Ivoire,normalized_exact_metadata,2
+Croatia,HR,Croatia,normalized_exact_metadata,1
+Cuba,CU,Cuba,normalized_exact_metadata,9
+Curacao,CW,Curacao,normalized_exact_metadata,2
+Cyprus,CY,Cyprus,normalized_exact_metadata,8
+Czech Republic,CZ,Czech Republic,normalized_exact_metadata,6
+Democratic Republic of (DRC),CD,Democratic Republic Of The Congo,explicit_alias,11
+Denmark,DK,Denmark,normalized_exact_metadata,2
+Djibouti,DJ,Djibouti,normalized_exact_metadata,10
+Dominica,DM,Dominica,normalized_exact_metadata,1
+Dominican Republic,DO,Dominican Republic,normalized_exact_metadata,26
+Dominican republic,DO,Dominican Republic,normalized_exact_metadata,1
+EU (European Union),,,ambiguous_composite_or_subnational,1
+Ecuador,EC,Ecuador,normalized_exact_metadata,32
+Egypt,EG,Egypt,normalized_exact_metadata,28
+El Salvador,SV,El Salvador,normalized_exact_metadata,11
+El salvador,SV,El Salvador,normalized_exact_metadata,1
+Equatorial Guinea,GQ,Equatorial Guinea,normalized_exact_metadata,20
+Estonia,EE,Estonia,normalized_exact_metadata,3
+Ethiopia,ET,Ethiopia,normalized_exact_metadata,9
+European Union,,,ambiguous_composite_or_subnational,1
+Faroe Islands,FO,Faroe Islands,normalized_exact_metadata,1
+Federated States Of Micronesia,FM,Federated States Of Micronesia,normalized_exact_metadata,8
+Federated States of Micronesia,FM,Federated States Of Micronesia,normalized_exact_metadata,1
+Fiji,FJ,Fiji,normalized_exact_metadata,3
+Finland,FI,Finland,normalized_exact_metadata,6
+France,FR,France,normalized_exact_metadata,22
+French Guiana,GF,French Guiana,normalized_exact_metadata,5
+French Polynesia,PF,French Polynesia,normalized_exact_metadata,6
+Gabon,GA,Gabon,normalized_exact_metadata,15
+Gambia,GM,Gambia,normalized_exact_metadata,44
+Georgia,GE,Georgia,normalized_exact_metadata,10
+Germany,DE,Germany,normalized_exact_metadata,50
+Ghana,GH,Ghana,normalized_exact_metadata,16
+Gibraltar,GI,Gibraltar,normalized_exact_metadata,5
+Great Britain,GB,United Kingdom,explicit_alias,10
+Greece,GR,Greece,normalized_exact_metadata,6
+Greenland,GL,Greenland,normalized_exact_metadata,5
+Grenada,GD,Grenada,normalized_exact_metadata,1
+Guam,GU,Guam,normalized_exact_metadata,1
+Guatemala,GT,Guatemala,normalized_exact_metadata,7
+Guernsey,GG,Guernsey,normalized_exact_metadata,1
+Guinea,GN,Guinea,normalized_exact_metadata,19
+Guyana,GY,Guyana,normalized_exact_metadata,4
+Haiti,HT,Haiti,normalized_exact_metadata,41
+Honduras,HN,Honduras,normalized_exact_metadata,50
+Hong Kong,HK,Hong Kong,normalized_exact_metadata,12
+"Hong Kong, China",HK,Hong Kong,explicit_alias,1
+Hong kong,HK,Hong Kong,normalized_exact_metadata,2
+Hungary,HU,Hungary,normalized_exact_metadata,18
+IRAQ,IQ,Iraq,normalized_exact_metadata,1
+Iceland,IS,Iceland,normalized_exact_metadata,1
+India,IN,India,normalized_exact_metadata,214
+Indonesia,ID,Indonesia,normalized_exact_metadata,115
+Iran,IR,Iran (Islamic Republic Of),explicit_alias,659
+Iraq,IQ,Iraq,normalized_exact_metadata,141
+Ireland,IE,Ireland,normalized_exact_metadata,6
+Israel and the Occupied Territories,,,ambiguous_composite_or_subnational,2
+Isreal,IL,Israel,explicit_alias,2
+Italy,IT,Italy,normalized_exact_metadata,38
+Ivory Coast (Cote d'Ivoire),CI,Cote D Ivoire,explicit_alias,13
+Jamaica,JM,Jamaica,normalized_exact_metadata,6
+Japan,JP,Japan,normalized_exact_metadata,23
+Jersey,JE,Jersey,normalized_exact_metadata,1
+Jordan,JO,Jordan,normalized_exact_metadata,6
+Kazakhstan,KZ,Kazakhstan,normalized_exact_metadata,37
+Kenya,KE,Kenya,normalized_exact_metadata,12
+Kherson,,,ambiguous_composite_or_subnational,1
+Kiribati,KI,Kiribati,normalized_exact_metadata,1
+Korea,,,ambiguous_composite_or_subnational,2
+"Korea, Republic of (South Korea)",KR,South Korea,explicit_alias,3
+Kosovo,XK,Kosovo,normalized_exact_metadata,1
+Kuwait,KW,Kuwait,normalized_exact_metadata,4
+Kyrgyz Republic (Kyrgyzstan),KG,Kyrgyzstan,explicit_alias,9
+Laos,LA,Lao Peoples Democratic Republic,explicit_alias,2
+Latvia,LV,Latvia,normalized_exact_metadata,11
+Lebanon,LB,Lebanon,normalized_exact_metadata,20
+Lesotho,LS,Lesotho,normalized_exact_metadata,4
+Liberia,LR,Liberia,normalized_exact_metadata,34
+Libya,LY,Libyan Arab Jamahiriya,explicit_alias,2
+Lithuania,LT,Lithuania,normalized_exact_metadata,19
+MEXICO,MX,Mexico,normalized_exact_metadata,1
+Macedonia,MK,Macedonia,normalized_exact_metadata,30
+"Macedonia, Republic of",MK,Macedonia,explicit_alias,5
+Madagascar,MG,Madagascar,normalized_exact_metadata,8
+Malawi,MW,Malawi,normalized_exact_metadata,76
+Malaysia,MY,Malaysia,normalized_exact_metadata,6
+Maldives,MV,Maldives,normalized_exact_metadata,5
+Mali,ML,Mali,normalized_exact_metadata,6
+Malta,MT,Malta,normalized_exact_metadata,3
+Marshall Islands,MH,Marshall Islands,normalized_exact_metadata,7
+Martinique,MQ,Martinique,normalized_exact_metadata,4
+Mauritania,MR,Mauritania,normalized_exact_metadata,10
+Mauritius,MU,Mauritius,normalized_exact_metadata,2
+Mayotte,YT,Mayotte,normalized_exact_metadata,1
+Mexico,MX,Mexico,normalized_exact_metadata,127
+Micronesia,FM,Federated States Of Micronesia,explicit_alias,1
+Moldova,MD,Moldova,normalized_exact_metadata,12
+"Moldova, Republic of",MD,Moldova,explicit_alias,4
+Monaco,MC,Monaco,normalized_exact_metadata,1
+Mongolia,MN,Mongolia,normalized_exact_metadata,4
+Montenegro,ME,Montenegro,normalized_exact_metadata,6
+Montserrat,MS,Montserrat,normalized_exact_metadata,1
+Morocco,MA,Morocco,normalized_exact_metadata,6
+Mozambique,MZ,Mozambique,normalized_exact_metadata,23
+Myanmar,MM,Myanmar,normalized_exact_metadata,4
+Myanmar/Burma,MM,Myanmar,explicit_alias,76
+Namibia,NA,Namibia,normalized_exact_metadata,11
+Nauru,NR,Nauru,normalized_exact_metadata,1
+Nepal,NP,Nepal,normalized_exact_metadata,24
+Netherlands,NL,Netherlands,normalized_exact_metadata,13
+New Caledonia,NC,New Caledonia,normalized_exact_metadata,9
+New Zealand,NZ,New Zealand,normalized_exact_metadata,7
+Nicaragua,NI,Nicaragua,normalized_exact_metadata,5
+Niger,NE,Niger,normalized_exact_metadata,67
+Nigeria,NG,Nigeria,normalized_exact_metadata,100
+Northern Mariana Islands,MP,Northern Mariana Islands,normalized_exact_metadata,1
+Norway,NO,Norway,normalized_exact_metadata,5
+Oman,OM,Oman,normalized_exact_metadata,6
+POLAND,PL,Poland,normalized_exact_metadata,1
+Pakistan,PK,Pakistan,normalized_exact_metadata,68
+Palau,PW,Palau,normalized_exact_metadata,21
+Palenstine,PS,Palestinian Territories,explicit_alias,8
+Palestine,PS,Palestinian Territories,explicit_alias,6
+Palestinian Territories,PS,Palestinian Territories,normalized_exact_metadata,7
+Panama,PA,Panama,normalized_exact_metadata,7
+Papua New Guinea,PG,Papua New Guinea,normalized_exact_metadata,21
+Paraguay,PY,Paraguay,normalized_exact_metadata,16
+Peru,PE,Peru,normalized_exact_metadata,1
+Philippines,PH,Philippines,normalized_exact_metadata,23
+Phillipines,PH,Philippines,explicit_alias,1
+Poland,PL,Poland,normalized_exact_metadata,73
+Portugal,PT,Portugal,normalized_exact_metadata,2
+Puerto Rico,PR,Puerto Rico,normalized_exact_metadata,6
+Qatar,QA,Qatar,normalized_exact_metadata,1
+Republic of (South Korea),KR,South Korea,explicit_alias,6
+Reunion,RE,Reunion,normalized_exact_metadata,32
+Romania,RO,Romania,normalized_exact_metadata,67
+Russian Federation,RU,Russian Federation,normalized_exact_metadata,438
+Russian federation,RU,Russian Federation,normalized_exact_metadata,12
+Russinan federation,RU,Russian Federation,explicit_alias,1
+Rwanda,RW,Rwanda,normalized_exact_metadata,18
+Saint Kitts And Nevis,KN,Saint Kitts And Nevis,normalized_exact_metadata,1
+Saint Kitts and Nevis,KN,Saint Kitts And Nevis,normalized_exact_metadata,3
+Saint Luca,LC,Saint Lucia,explicit_alias,1
+Saint Lucia,LC,Saint Lucia,normalized_exact_metadata,2
+Saint Martin,MF,Saint Martin,normalized_exact_metadata,23
+Samoa,WS,Samoa,normalized_exact_metadata,6
+Sao Tome And Principe,ST,Sao Tome And Principe,normalized_exact_metadata,1
+Saudi Arabia,SA,Saudi Arabia,normalized_exact_metadata,12
+Senegal,SN,Senegal,normalized_exact_metadata,3
+Serbia,RS,Serbia,normalized_exact_metadata,25
+Seychelles,SC,Seychelles,normalized_exact_metadata,8
+Sierra Leone,SL,Sierra Leone,normalized_exact_metadata,23
+Singapore,SG,Singapore,normalized_exact_metadata,11
+Sint Maarten,SX,Sint Maarten,normalized_exact_metadata,2
+Slovak Republic (Slovakia),SK,Slovakia (Slovak Republic),explicit_alias,2
+Slovakia,SK,Slovakia (Slovak Republic),explicit_alias,1
+Slovenia,SI,Slovenia,normalized_exact_metadata,16
+Solomon Islands,SB,Solomon Islands,normalized_exact_metadata,4
+Somalia,SO,Somalia,normalized_exact_metadata,26
+South Africa,ZA,South Africa,normalized_exact_metadata,42
+South Korea,KR,South Korea,normalized_exact_metadata,1
+South Sudan,SS,South Sudan,normalized_exact_metadata,18
+Spain,ES,Spain,normalized_exact_metadata,56
+Sudan,SD,Sudan,normalized_exact_metadata,54
+Suriname,SR,Suriname,normalized_exact_metadata,8
+Swaziland,SZ,Swaziland,normalized_exact_metadata,33
+Sweden,SE,Sweden,normalized_exact_metadata,6
+Switzerland,CH,Switzerland,normalized_exact_metadata,9
+Syria,SY,Syrian Arab Republic,explicit_alias,104
+Syrian Arab Republic,SY,Syrian Arab Republic,normalized_exact_metadata,7
+Syrian arab republic,SY,Syrian Arab Republic,normalized_exact_metadata,1
+TAIWAN,TW,Taiwan Province Of China,explicit_alias,2
+Taiwan,TW,Taiwan Province Of China,explicit_alias,23
+Tajikistan,TJ,Tajikistan,normalized_exact_metadata,21
+Tanzania,TZ,Tanzania,normalized_exact_metadata,32
+Thailand,TH,Thailand,normalized_exact_metadata,12
+The Netherlands,NL,Netherlands,explicit_alias,4
+Timor Leste,TL,Timor-Leste,normalized_exact_metadata,10
+Timor-Leste,TL,Timor-Leste,normalized_exact_metadata,7
+Timor-leste,TL,Timor-Leste,normalized_exact_metadata,1
+Togo,TG,Togo,normalized_exact_metadata,56
+Tonga,TO,Tonga,normalized_exact_metadata,5
+Trinidad & Tobago,TT,Trinidad And Tobago,explicit_alias,2
+Tunisia,TN,Tunisia,normalized_exact_metadata,21
+Turkey,TR,Turkey,normalized_exact_metadata,53
+Turkmenistan,TM,Turkmenistan,normalized_exact_metadata,3
+Turks And Caicos Islands,TC,Turks And Caicos Islands,normalized_exact_metadata,10
+Uganda,UG,Uganda,normalized_exact_metadata,15
+Ukraine,UA,Ukraine,normalized_exact_metadata,228
+Ukriane,UA,Ukraine,explicit_alias,1
+United Arab Emirates,AE,United Arab Emirates,normalized_exact_metadata,21
+United Kingdom,GB,United Kingdom,normalized_exact_metadata,15
+United Kingdom (UK),GB,United Kingdom,explicit_alias,18
+United States,US,United States,normalized_exact_metadata,27
+United States of America (USA),US,United States,explicit_alias,392
+United kingdom,GB,United Kingdom,normalized_exact_metadata,1
+United states,US,United States,normalized_exact_metadata,15
+Uruguay,UY,Uruguay,normalized_exact_metadata,4
+Uzbekistan,UZ,Uzbekistan,normalized_exact_metadata,8
+Vanuatu,VU,Vanuatu,normalized_exact_metadata,8
+Venezuela,VE,Venezuela,normalized_exact_metadata,547
+Vietnam,VN,Viet Nam,explicit_alias,19
+Yemen,YE,Yemen,normalized_exact_metadata,13
+Zambia,ZM,Zambia,normalized_exact_metadata,13
+Zimbabwe,ZW,Zimbabwe,normalized_exact_metadata,25
+bonsnia and herzegovina,BA,Bosnia And Herzegovina,explicit_alias,1
+unkown,,,unresolved,1
+venezuela,VE,Venezuela,normalized_exact_metadata,2

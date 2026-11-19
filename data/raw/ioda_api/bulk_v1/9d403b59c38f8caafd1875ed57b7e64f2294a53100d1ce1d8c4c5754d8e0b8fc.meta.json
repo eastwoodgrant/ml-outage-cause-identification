@@ -1,0 +1,24 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/24783?datasource=ping-slash24&from=1729123200&maxPoints=10000&until=1729728000",
+  "retrieved_at_utc": "2026-11-05T20:13:21.323685+00:00",
+  "http_status": 200,
+  "sha256": "1690ae68dd78013da6a7d0ae2f2ed41a169b843cd5aac003b4f543a191932147",
+  "bytes": 3724,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 05 Nov 2026 20:13:21 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 2,
+  "previous_failures": [
+    {
+      "attempt": 1,
+      "at_utc": "2026-11-05T20:13:17.641262+00:00",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/region/4497?datasource=ping-slash24&from=1576713600&maxPoints=10000&until=1577923200",
+  "retrieved_at_utc": "2026-11-12T03:10:04.425712+00:00",
+  "http_status": 200,
+  "sha256": "cf993f5bb797a87a698eb2673efdb17fd2c73fcdac9d36fd04ac72c55e8add4d",
+  "bytes": 463,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 12 Nov 2026 03:10:06 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

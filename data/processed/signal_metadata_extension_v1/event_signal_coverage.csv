@@ -1,0 +1,97 @@
+event_id,year,country,entity_type,entity_code,datasource,status,request_count,requested_hours,numeric_samples,expected_native_samples,numeric_coverage_fraction,request_failures
+612072a4abaf-r1069,2024,United States,asn,40281,bgp,covered,1,72.01361111111112,865,865,1.0,0
+612072a4abaf-r1069,2024,United States,asn,40281,ping-slash24,covered,1,72.01361111111112,433,433,1.0,0
+612072a4abaf-r1069,2024,United States,asn,40281,merit-nt,empty_response,1,72.01361111111112,0,865,0.0,0
+612072a4abaf-r1072,2024,Mexico,asn,28378,bgp,covered,1,72.01361111111112,865,865,1.0,0
+612072a4abaf-r1072,2024,Mexico,asn,28378,ping-slash24,covered,1,72.01361111111112,433,433,1.0,0
+612072a4abaf-r1072,2024,Mexico,asn,28378,merit-nt,empty_response,1,72.01361111111112,0,865,0.0,0
+612072a4abaf-r1073,2024,Russian Federation,asn,41268,bgp,covered,1,72.01361111111112,865,865,1.0,0
+612072a4abaf-r1073,2024,Russian Federation,asn,41268,ping-slash24,covered,1,72.01361111111112,433,433,1.0,0
+612072a4abaf-r1073,2024,Russian Federation,asn,41268,merit-nt,partial,1,72.01361111111112,775,865,0.895954,0
+612072a4abaf-r1268,2024,Cameroon,asn,30992,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r1268,2024,Cameroon,asn,30992,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r1268,2024,Cameroon,asn,30992,merit-nt,partial,1,72.0,625,864,0.72338,0
+612072a4abaf-r1355,2024,Romania,asn,33977,bgp,covered,1,72.0,861,864,0.996528,0
+612072a4abaf-r1355,2024,Romania,asn,33977,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r1355,2024,Romania,asn,33977,merit-nt,partial,1,72.0,805,864,0.931713,0
+612072a4abaf-r1480,2024,Poland,asn,197226,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r1480,2024,Poland,asn,197226,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r1480,2024,Poland,asn,197226,merit-nt,empty_response,1,72.0,0,864,0.0,0
+612072a4abaf-r1485,2024,Argentina,asn,28066,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r1485,2024,Argentina,asn,28066,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r1485,2024,Argentina,asn,28066,merit-nt,empty_response,1,72.0,0,864,0.0,0
+612072a4abaf-r2643,2024,Rwanda,asn,36890,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r2643,2024,Rwanda,asn,36890,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r2643,2024,Rwanda,asn,36890,merit-nt,partial,1,72.0,399,864,0.461806,0
+612072a4abaf-r2707,2024,Burundi,asn,37545,bgp,covered,1,71.98416666666667,863,864,0.998843,0
+612072a4abaf-r2707,2024,Burundi,asn,37545,ping-slash24,covered,1,71.98416666666667,431,432,0.997685,0
+612072a4abaf-r2707,2024,Burundi,asn,37545,merit-nt,partial,1,71.98416666666667,159,864,0.184028,0
+612072a4abaf-r3113,2023,Iran (Islamic Republic Of),region,1825,bgp,covered,1,95.98333333333333,1151,1152,0.999132,0
+612072a4abaf-r3113,2023,Iran (Islamic Republic Of),region,1825,ping-slash24,covered,1,95.98333333333333,575,576,0.998264,0
+612072a4abaf-r3113,2023,Iran (Islamic Republic Of),region,1825,merit-nt,covered,1,95.98333333333333,1145,1152,0.993924,0
+612072a4abaf-r3114,2023,Iran (Islamic Republic Of),region,1822,bgp,covered,1,95.98333333333333,1151,1152,0.999132,0
+612072a4abaf-r3114,2023,Iran (Islamic Republic Of),region,1822,ping-slash24,covered,1,95.98333333333333,575,576,0.998264,0
+612072a4abaf-r3114,2023,Iran (Islamic Republic Of),region,1822,merit-nt,partial,1,95.98333333333333,805,1152,0.698785,0
+612072a4abaf-r3388,2023,Malawi,asn,37187,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r3388,2023,Malawi,asn,37187,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r3388,2023,Malawi,asn,37187,merit-nt,partial,1,72.0,86,864,0.099537,0
+612072a4abaf-r3747,2023,Venezuela,region,4492,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r3747,2023,Venezuela,region,4492,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r3747,2023,Venezuela,region,4492,merit-nt,covered,1,72.0,863,864,0.998843,0
+612072a4abaf-r3840,2023,Equatorial Guinea,country,GQ,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r3840,2023,Equatorial Guinea,country,GQ,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r3840,2023,Equatorial Guinea,country,GQ,merit-nt,covered,1,72.0,858,864,0.993056,0
+612072a4abaf-r5056,2022,Indonesia,asn,4761,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5056,2022,Indonesia,asn,4761,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5056,2022,Indonesia,asn,4761,merit-nt,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5286,2022,India,asn,131111,bgp,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5286,2022,India,asn,131111,ping-slash24,covered,1,96.0,576,576,1.0,0
+612072a4abaf-r5286,2022,India,asn,131111,merit-nt,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5287,2022,India,asn,17625,bgp,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5287,2022,India,asn,17625,ping-slash24,covered,1,96.0,576,576,1.0,0
+612072a4abaf-r5287,2022,India,asn,17625,merit-nt,covered,1,96.0,1134,1152,0.984375,0
+612072a4abaf-r5288,2022,United States,asn,16495,bgp,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5288,2022,United States,asn,16495,ping-slash24,covered,1,96.0,576,576,1.0,0
+612072a4abaf-r5288,2022,United States,asn,16495,merit-nt,partial,1,96.0,255,1152,0.221354,0
+612072a4abaf-r5291,2022,Iran (Islamic Republic Of),asn,25124,bgp,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5291,2022,Iran (Islamic Republic Of),asn,25124,ping-slash24,covered,1,96.0,576,576,1.0,0
+612072a4abaf-r5291,2022,Iran (Islamic Republic Of),asn,25124,merit-nt,partial,1,96.0,1040,1152,0.902778,0
+612072a4abaf-r5292,2022,Brazil,asn,28287,bgp,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5292,2022,Brazil,asn,28287,ping-slash24,covered,1,96.0,576,576,1.0,0
+612072a4abaf-r5292,2022,Brazil,asn,28287,merit-nt,partial,1,96.0,854,1152,0.741319,0
+612072a4abaf-r5293,2022,Brazil,asn,28287,bgp,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5293,2022,Brazil,asn,28287,ping-slash24,covered,1,96.0,576,576,1.0,0
+612072a4abaf-r5293,2022,Brazil,asn,28287,merit-nt,partial,1,96.0,854,1152,0.741319,0
+612072a4abaf-r5294,2022,Argentina,asn,262159,bgp,covered,1,96.0,1152,1152,1.0,0
+612072a4abaf-r5294,2022,Argentina,asn,262159,ping-slash24,covered,1,96.0,576,576,1.0,0
+612072a4abaf-r5294,2022,Argentina,asn,262159,merit-nt,partial,1,96.0,1089,1152,0.945312,0
+612072a4abaf-r5295,2022,Cameroon,asn,36905,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5295,2022,Cameroon,asn,36905,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5295,2022,Cameroon,asn,36905,merit-nt,partial,1,72.0,160,864,0.185185,0
+612072a4abaf-r5296,2022,Ukraine,region,4374,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5296,2022,Ukraine,region,4374,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5296,2022,Ukraine,region,4374,merit-nt,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5299,2022,Bulgaria,asn,34295,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5299,2022,Bulgaria,asn,34295,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5299,2022,Bulgaria,asn,34295,merit-nt,covered,1,72.0,833,864,0.96412,0
+612072a4abaf-r5300,2022,Bulgaria,asn,34577,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5300,2022,Bulgaria,asn,34577,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5300,2022,Bulgaria,asn,34577,merit-nt,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5301,2022,Russian Federation,asn,28917,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5301,2022,Russian Federation,asn,28917,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5301,2022,Russian Federation,asn,28917,merit-nt,covered,1,72.0,843,864,0.975694,0
+612072a4abaf-r5302,2022,China,asn,17775,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5302,2022,China,asn,17775,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5302,2022,China,asn,17775,merit-nt,partial,1,72.0,262,864,0.303241,0
+612072a4abaf-r5305,2022,Colombia,asn,26619,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5305,2022,Colombia,asn,26619,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5305,2022,Colombia,asn,26619,merit-nt,covered,1,72.0,844,864,0.976852,0
+612072a4abaf-r5306,2022,Bangladesh,asn,38067,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5306,2022,Bangladesh,asn,38067,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5306,2022,Bangladesh,asn,38067,merit-nt,partial,1,72.0,713,864,0.825231,0
+612072a4abaf-r5307,2022,Papua New Guinea,country,PG,bgp,covered,1,119.99972222222222,1440,1440,1.0,0
+612072a4abaf-r5307,2022,Papua New Guinea,country,PG,ping-slash24,covered,1,119.99972222222222,720,720,1.0,0
+612072a4abaf-r5307,2022,Papua New Guinea,country,PG,merit-nt,covered,1,119.99972222222222,1440,1440,1.0,0
+612072a4abaf-r5442,2022,South Sudan,country,SS,bgp,covered,1,72.0,864,864,1.0,0
+612072a4abaf-r5442,2022,South Sudan,country,SS,ping-slash24,covered,1,72.0,432,432,1.0,0
+612072a4abaf-r5442,2022,South Sudan,country,SS,merit-nt,covered,1,72.0,864,864,1.0,0

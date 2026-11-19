@@ -1,0 +1,79 @@
+{
+  "cohort_records": 68,
+  "scope_policy": {
+    "gtr": [
+      "country"
+    ],
+    "mozilla": [
+      "country",
+      "region"
+    ],
+    "upstream-delay-penult-asns": [
+      "asn"
+    ],
+    "upstream-delay-penult-e2e-latency": [
+      "asn"
+    ]
+  },
+  "scheduled_request_records": 121,
+  "request_status_counts": {
+    "empty_response": 105,
+    "covered": 13,
+    "needs_schema_review": 3
+  },
+  "export_sample_rows": 2328,
+  "per_source": {
+    "gtr": {
+      "event_status_counts": {
+        "not_requested_scope_policy": 53,
+        "covered": 13,
+        "empty_response": 2
+      },
+      "numeric_scalar_samples": 2112,
+      "null_samples": 0,
+      "structured_samples": 0,
+      "returned_subtypes": [
+        "WEB_SEARCH"
+      ]
+    },
+    "mozilla": {
+      "event_status_counts": {
+        "not_requested_scope_policy": 37,
+        "empty_response": 28,
+        "needs_schema_review": 3
+      },
+      "numeric_scalar_samples": 0,
+      "null_samples": 0,
+      "structured_samples": 216,
+      "returned_subtypes": [
+        ""
+      ]
+    },
+    "upstream-delay-penult-asns": {
+      "event_status_counts": {
+        "empty_response": 37,
+        "not_requested_scope_policy": 31
+      },
+      "numeric_scalar_samples": 0,
+      "null_samples": 0,
+      "structured_samples": 0,
+      "returned_subtypes": []
+    },
+    "upstream-delay-penult-e2e-latency": {
+      "event_status_counts": {
+        "empty_response": 37,
+        "not_requested_scope_policy": 31
+      },
+      "numeric_scalar_samples": 0,
+      "null_samples": 0,
+      "structured_samples": 0,
+      "returned_subtypes": []
+    }
+  },
+  "limitations": [
+    "Empty responses establish only results for these particular entities/windows.",
+    "Skipped scopes are not missing measurements or proof of unsupported API combinations.",
+    "Coverage is tracked separately for each returned subtype; structured samples require review.",
+    "Existing BGP/AP/IBR exports unchanged. No interpolation, resampling, or outage feature extraction."
+  ]
+}

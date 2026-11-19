@@ -1,0 +1,32 @@
+{
+  "stage": "completed",
+  "updated_at_utc": "2026-11-12T05:11:15.860957+00:00",
+  "worker_pid": 18356,
+  "requests_planned": 15642,
+  "requests_finished": 15642,
+  "requests_remaining": 0,
+  "request_status_counts": {
+    "covered": 9207,
+    "partial": 3161,
+    "empty_response": 3274
+  },
+  "by_source": {
+    "bgp": {
+      "planned": 5214,
+      "finished": 5214
+    },
+    "ping-slash24": {
+      "planned": 5214,
+      "finished": 5214
+    },
+    "merit-nt": {
+      "planned": 5214,
+      "finished": 5214
+    }
+  },
+  "completed_this_run": 7203,
+  "elapsed_seconds_this_run": 9582.7,
+  "error": "",
+  "feature_engineering": false,
+  "note": "Request completion is not evidence of event alignment or complete measurements."
+}

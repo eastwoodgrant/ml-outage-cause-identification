@@ -1,0 +1,10 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/24783?datasource=ping-slash24&from=1729123200&maxPoints=10000&until=1729728000",
+  "failures": [
+    {
+      "attempt": 1,
+      "at_utc": "2026-11-05T20:13:17.641262+00:00",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ]
+}

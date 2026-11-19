@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/SL?datasource=gtr&from=1710288054&maxPoints=10000&until=1710547254",
+  "retrieved_at_utc": "2026-11-05T04:53:03.662710+00:00",
+  "http_status": 200,
+  "sha256": "3971a88a88862f83a382d4c46cc613e3281326011aff88220284e705201744cc",
+  "bytes": 2239,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 05 Nov 2026 04:53:02 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

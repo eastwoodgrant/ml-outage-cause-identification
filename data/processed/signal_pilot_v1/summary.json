@@ -1,0 +1,57 @@
+{
+  "input_sha256": "612072a4abaf0252d83f0f906efd412e43d6d8d0c683eca56bb20af23ebd494c",
+  "manifest_rows": 7183,
+  "manifest_states": {
+    "ready_url_window": 4753,
+    "needs_metadata_review": 2430
+  },
+  "manifest_year_counts": {
+    "2024": 2788,
+    "2023": 1664,
+    "2022": 997,
+    "": 44,
+    "2020": 599,
+    "2019": 551,
+    "2021": 437,
+    "2018": 103
+  },
+  "pilot_events": 36,
+  "pilot_country_label_count": 36,
+  "pilot_year_scope_counts": {
+    "2022/asn": 4,
+    "2022/country": 4,
+    "2022/region": 4,
+    "2023/asn": 4,
+    "2023/country": 4,
+    "2023/region": 4,
+    "2024/asn": 4,
+    "2024/country": 4,
+    "2024/region": 4
+  },
+  "historical_requests": 48,
+  "historical_status_counts": {
+    "empty_response": 26,
+    "partial": 4,
+    "covered": 18
+  },
+  "pilot_requests": 111,
+  "pilot_status_counts": {
+    "covered": 84,
+    "partial": 21,
+    "empty_response": 6
+  },
+  "event_signal_status_counts": {
+    "covered": 82,
+    "partial": 20,
+    "empty_response": 6
+  },
+  "events_with_numeric_samples_all_three": 30,
+  "events_all_windows_95pct_covered": 13,
+  "limitations": [
+    "Coverage describes these entities and dates only; empty responses do not establish universal unavailability.",
+    "Event wall-time timezone is unverified. Collections use linked graph epochs plus padding.",
+    "No outage boundaries, baselines, recoveries, or clustering features are established by coverage alone.",
+    "Pilot selection excludes unresolved/invalid metadata and is not a representative population estimate.",
+    "No raw CSV records were changed or removed."
+  ]
+}

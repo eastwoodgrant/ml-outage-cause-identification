@@ -1,0 +1,29 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/region/4485?datasource=bgp&from=1684972800&maxPoints=10000&until=1685577600",
+  "retrieved_at_utc": "2026-11-05T19:01:29.433802+00:00",
+  "http_status": 200,
+  "sha256": "afa78cf1d0b43ed7641dbb0fc4bd2b19e22055c2c4bb2479152969deebb5ae0f",
+  "bytes": 8727,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 05 Nov 2026 19:01:29 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 3,
+  "previous_failures": [
+    {
+      "attempt": 1,
+      "at_utc": "2026-11-05T19:01:20.410651+00:00",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "attempt": 2,
+      "at_utc": "2026-11-05T19:01:23.663458+00:00",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ]
+}

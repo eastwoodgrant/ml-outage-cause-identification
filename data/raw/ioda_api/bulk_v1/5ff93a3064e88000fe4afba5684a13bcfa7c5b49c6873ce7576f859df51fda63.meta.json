@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/DZ?datasource=merit-nt&from=1550102400&maxPoints=10000&until=1551916800",
+  "retrieved_at_utc": "2026-11-12T04:53:10.087604+00:00",
+  "http_status": 200,
+  "sha256": "339d919ad1fef6d031f145f9dc5c5ed6c9f25d3ea433d1822a786f26ed551ca0",
+  "bytes": 456,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 12 Nov 2026 04:53:11 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

@@ -1,0 +1,69 @@
+collection,event_id,source_record,source_id,country,year,entity_type,entity_code,documented_begin,documented_end,documented_timezone_status,exported_sample_rows
+signal_pilot_v1,612072a4abaf-r4943,4943,2323B754,India,2022,asn,9830,"Monday, August 1, 2022, 6:50:00 AM","Monday, August 1, 2022, 11:25:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r5155,5155,5AA159AA,Iran,2022,country,IR,"Sunday, May 22, 2022, 10:00:00 AM","Sunday, May 22, 2022, 10:30:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r5409,5409,73BBCE3F,Ukraine,2022,region,4370,"Thursday, March 3, 2022, 4:35:00 PM","Friday, March 4, 2022, 3:05:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r2932,2932,,Brazil,2023,asn,11844,"Thursday, November 23, 2023, 10:00:00 PM","Friday, November 24, 2023, 12:55:00 AM",unverified,2157
+signal_pilot_v1,612072a4abaf-r2864,2864,,Congo,2023,country,CG,"Wednesday, December 6, 2023, 5:20:00 AM","Wednesday, December 6, 2023, 5:50:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r3307,3307,,Venezuela,2023,region,4486,"Monday, August 28, 2023, 8:20:00 PM","Tuesday, August 29, 2023, 11:50:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r358,358,Bri,Russian Federation,2024,asn,34771,"Wednesday, September 25, 2024, 9:40:00 PM","Wednesday, September 25, 2024, 10:40:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r1228,1228,Asher,Syrian Arab Republic,2024,country,SY,"Thursday, July 25, 2024, 4:00:00 AM","Thursday, July 25, 2024, 7:30:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r1302,1302,Asher,Myanmar,2024,region,2760,"Friday, July 19, 2024, 4:05:00 AM","Saturday, July 20, 2024, 6:50:00 AM",unverified,3024
+signal_pilot_v1,612072a4abaf-r4656,4656,A56D04FA,Italy,2022,asn,31319,"Thursday, October 13, 2022, 9:00:00 AM","Thursday, October 13, 2022, 10:00:00 AM",unverified,1296
+signal_pilot_v1,612072a4abaf-r4601,4601,335C2087,Sudan,2022,country,SD,"Tuesday, October 25, 2022, 7:10:00 AM","Tuesday, October 25, 2022, 4:10:00 PM",unverified,4320
+signal_pilot_v1,612072a4abaf-r5165,5165,6FBDC475,Ghana,2022,region,1476,"Thursday, May 19, 2022, 12:30:00 AM","Friday, May 20, 2022, 9:20:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r4017,4017,,Israel and the Occupied Territories,2023,asn,378,"Tuesday, April 4, 2023, 8:30:00 AM","Tuesday, April 4, 2023, 12:00:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r3792,3792,,Chad,2023,country,TD,"Wednesday, May 24, 2023, 12:30:00 PM","Wednesday, May 24, 2023, 1:15:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r4208,4208,,Argentina,2023,region,123,"Wednesday, March 1, 2023, 7:20:00 PM","Thursday, March 2, 2023, 10:40:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r2015,2015,Josh,Mexico,2024,asn,16596,"Monday, April 15, 2024, 9:10:00 PM","Tuesday, April 16, 2024, 4:30:00 AM",unverified,2592
+signal_pilot_v1,612072a4abaf-r219,219,Josh,Djibouti,2024,country,DJ,"Saturday, October 5, 2024, 9:30:00 PM","Saturday, October 5, 2024, 10:05:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r1177,1177,Bri,Afghanistan,2024,region,27,"Wednesday, July 31, 2024, 8:40:00 AM","Thursday, August 1, 2024, 4:30:00 AM",unverified,1296
+signal_pilot_v1,612072a4abaf-r5284,5284,66CF49E4,Burkina Faso,2022,asn,37721,"Monday, April 25, 2022, 9:10:00 AM","Monday, April 25, 2022, 11:10:00 AM",unverified,1296
+signal_pilot_v1,612072a4abaf-r5243,5243,DF4EB233,Somalia,2022,country,SO,"Tuesday, May 3, 2022, 4:40:00 AM","Tuesday, May 3, 2022, 5:20:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r5021,5021,ED281ABF,Angola,2022,region,47,"Sunday, July 3, 2022, 4:50:00 AM","Sunday, July 3, 2022, 5:50:00 PM",unverified,3600
+signal_pilot_v1,612072a4abaf-r4256,4256,,United States of America (USA),2023,asn,63956,"Monday, February 20, 2023, 3:10:00 PM","Monday, February 20, 2023, 4:00:00 PM",unverified,2160
+signal_pilot_v1,612072a4abaf-r3936,3936,,Saint Martin,2023,country,MF,"Wednesday, April 19, 2023, 4:50:00 PM","Thursday, April 20, 2023, 1:00:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r3015,3015,,Bosnia & Herzegovina,2023,region,433,"Friday, November 3, 2023, 12:30:00 AM","Friday, November 3, 2023, 1:10:00 AM",unverified,2157
+signal_pilot_v1,612072a4abaf-r1036,1036,Josh,Nigeria,2024,asn,16284,"Saturday, August 10, 2024, 8:00:00 PM","Sunday, August 11, 2024, 11:25:00 AM",unverified,2490
+signal_pilot_v1,612072a4abaf-r1806,1806,Shay,Syria,2024,country,SY,"Saturday, June 1, 2024, 2:50:00 AM","Saturday, June 1, 2024, 6:15:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r854,854,Asher,Central African Republic,2024,region,555,"Thursday, August 22, 2024, 12:40:00 AM","Friday, August 23, 2024, 2:10:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r5210,5210,5BC6FEC0,Spain,2022,asn,57970,"Wednesday, May 4, 2022, 2:00:00 AM","Wednesday, May 4, 2022, 4:40:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r4742,4742,90B837B4,Yemen,2022,country,YE,"Tuesday, September 20, 2022, 8:40:00 AM","Tuesday, September 20, 2022, 9:20:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r5233,5233,2CD91FD5,Philippines,2022,region,3201,"Monday, May 2, 2022, 1:50:00 AM","Monday, May 2, 2022, 3:30:00 PM",unverified,3600
+signal_pilot_v1,612072a4abaf-r3944,3944,,Great Britain,2023,asn,201106,"Tuesday, April 18, 2023, 6:30:00 AM","Tuesday, April 18, 2023, 8:00:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r2979,2979,,Namibia,2023,country,NA,"Monday, November 13, 2023, 4:10:00 PM","Tuesday, November 14, 2023, 6:20:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r4253,4253,,Macedonia,2023,region,2654,"Wednesday, February 22, 2023, 1:40:00 AM","Wednesday, February 22, 2023, 2:20:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r905,905,Shay,Myanmar/Burma,2024,asn,133385,"Sunday, August 18, 2024, 3:15:00 PM","Sunday, August 18, 2024, 4:30:00 PM",unverified,2163
+signal_pilot_v1,612072a4abaf-r2254,2254,Asher,Sierra Leone,2024,country,SL,"Thursday, March 14, 2024, 5:05:00 AM","Thursday, March 14, 2024, 5:55:00 AM",unverified,2160
+signal_pilot_v1,612072a4abaf-r1026,1026,,Botswana,2024,region,550,"Sunday, August 11, 2024, 5:00:00 PM","Tuesday, August 13, 2024, 4:00:00 PM",unverified,6120
+signal_metadata_extension_v1,612072a4abaf-r1069,1069,Asher,United States,2024,asn,40281,"Thursday, August 8, 2024, 8:55:00 PM","Thursday, Aug 8, 2024, 9:25:00 PM",unverified_for_combined_export,1298
+signal_metadata_extension_v1,612072a4abaf-r1072,1072,Asher,Mexico,2024,asn,28378,"Thursday, August 8, 2024, 12:25:00 PM","Thursday, Aug 8, 2024, 3:50:00 PM",unverified_for_combined_export,1298
+signal_metadata_extension_v1,612072a4abaf-r1073,1073,Asher,Russian Federation,2024,asn,41268,"Thursday, August 8, 2024, 8:10:00 AM","Thursday, Aug 8, 2024, 9:10:00 AM",unverified_for_combined_export,2163
+signal_metadata_extension_v1,612072a4abaf-r1268,1268,Josh,Cameroon,2024,asn,30992,"Monday, July 22, 2024, 10:35:00 AM","Monday, July 22, 2024, 1:55:00 PM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r1355,1355,Shay,Romania,2024,asn,33977,"Saturday, July 13, 2024, 5:35:00 AM","7/13/24, 2024, 7:50:00 AM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r1480,1480,Taraca,Poland,2024,asn,197226,"Thursday, July 4, 2024, 7:10:00 AM","Thursday, July 4, 2024, 7:25:00 AM",unverified_for_combined_export,1296
+signal_metadata_extension_v1,612072a4abaf-r1485,1485,Taraca,Argentina,2024,asn,28066,"Thursday, July 4, 2024, 5:15:00 AM","Thursday, July 4, 2024, 6:45:00 AM",unverified_for_combined_export,1296
+signal_metadata_extension_v1,612072a4abaf-r2643,2643,,Rwanda,2024,asn,36890,"Monday, February 5, 2024, 8:00:00 AM","Monday, February 5, 2024, 8:45:00 AM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r2707,2707,,Burundi,2024,asn,37545,"Monday, January 22, 2024, 6:20:00 PM","Monday, January 22, 2024, 6:40:00 PM",unverified_for_combined_export,2157
+signal_metadata_extension_v1,612072a4abaf-r3113,3113,,Iran (Islamic Republic Of),2023,region,1825,"Saturday, September 30, 2023, 10:00:00 PM","Saturday, September 30, 2023, 11:50:00 PM",unverified_for_combined_export,2877
+signal_metadata_extension_v1,612072a4abaf-r3114,3114,,Iran (Islamic Republic Of),2023,region,1822,"Saturday, September 30, 2023, 10:00:00 PM","Saturday, September 30, 2023, 11:55:00 PM",unverified_for_combined_export,2877
+signal_metadata_extension_v1,612072a4abaf-r3388,3388,,Malawi,2023,asn,37187,"Sunday, August 20, 2023, 2:30:00 PM","Sunday, August 20, 2023, 3:40:00 PM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r3747,3747,,Venezuela,2023,region,4492,"Tuesday, June 6, 2023, 4:40:00 AM","Tuesday, June 6, 2023, 5:10:00 AM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r3840,3840,,Equatorial Guinea,2023,country,GQ,"Tuesday, May 16, 2023, 7:45:00 AM",5/16/2023 9:10-:00,unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5056,5056,050A3410,Indonesia,2022,asn,4761,"Wednesday, June 22, 2022, 5:30:00 PM","Wednesday, June 22, 2022, 9:40:00 PM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5286,5286,1ACCA484,India,2022,asn,131111,"Thursday, April 21, 2022, 5:35:00 PM",4/21/22 19:00,unverified_for_combined_export,2880
+signal_metadata_extension_v1,612072a4abaf-r5287,5287,026079A6,India,2022,asn,17625,"Wednesday, April 20, 2022, 10:15:00 PM",4/20/22 22:55,unverified_for_combined_export,2880
+signal_metadata_extension_v1,612072a4abaf-r5288,5288,B3B01D5D,United States,2022,asn,16495,"Thursday, April 21, 2022, 9:50:00 PM",4/22/22 0:00,unverified_for_combined_export,2880
+signal_metadata_extension_v1,612072a4abaf-r5291,5291,8E1E33D1,Iran (Islamic Republic Of),2022,asn,25124,4/22/22 7:15,"Friday, April 22, 2022, 8:00:00 AM",unverified_for_combined_export,2880
+signal_metadata_extension_v1,612072a4abaf-r5292,5292,11FF4E73,Brazil,2022,asn,28287,4/21/22 21:40,"Thursday, April 21, 2022, 10:50:00 PM",unverified_for_combined_export,2880
+signal_metadata_extension_v1,612072a4abaf-r5293,5293,FBF69EB8,Brazil,2022,asn,28287,4/21/22 13:40,"Thursday, April 21, 2022, 4:00:00 PM",unverified_for_combined_export,2880
+signal_metadata_extension_v1,612072a4abaf-r5294,5294,DFD6EA6B,Argentina,2022,asn,262159,4/21/22 14:30,"Thursday, April 21, 2022, 7:20:00 PM",unverified_for_combined_export,2880
+signal_metadata_extension_v1,612072a4abaf-r5295,5295,68B6CD68,Cameroon,2022,asn,36905,4/21/22 11:35,"Thursday, April 21, 2022, 7:40:00 PM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5296,5296,54AF83CE,Ukraine,2022,region,4374,4/21/22 9:25,"Thursday, April 21, 2022, 9:51:00 AM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5299,5299,9EED84B3,Bulgaria,2022,asn,34295,4/20/22 0:33,"Wednesday, April 20, 2022, 1:30:00 PM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5300,5300,DC02BA62,Bulgaria,2022,asn,34577,4/20/22 5:50,"Wednesday, April 20, 2022, 6:41:00 AM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5301,5301,2490CE19,Russian Federation,2022,asn,28917,4/19/22 18:33,"Tuesday, April 19, 2022, 10:29:00 PM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5302,5302,3C74F6F1,China,2022,asn,17775,4/20/22 0:10,"Wednesday, April 20, 2022, 3:20:00 PM",unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5305,5305,0DDF0205,Colombia,2022,asn,26619,4/20/22 7:30,4/20/22 9:40,unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5306,5306,3385B9A5,Bangladesh,2022,asn,38067,4/20/22 0:30,4/20/22 6:10,unverified_for_combined_export,2160
+signal_metadata_extension_v1,612072a4abaf-r5307,5307,1E90DEB0,Papua New Guinea,2022,country,PG,4/20/22 10:50,4/20/22 15:00,unverified_for_combined_export,3600
+signal_metadata_extension_v1,612072a4abaf-r5442,5442,94CB6C61,South Sudan,2022,country,SS,"Tuesday, February 22, 2022, 3:00:00 PM",2/22/22 15:25,unverified_for_combined_export,2160

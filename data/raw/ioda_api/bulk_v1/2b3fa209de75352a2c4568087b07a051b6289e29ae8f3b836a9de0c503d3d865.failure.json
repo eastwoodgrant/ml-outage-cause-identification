@@ -1,0 +1,20 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/AF?datasource=ping-slash24&from=1550707200&maxPoints=10000&until=1552521600",
+  "failures": [
+    {
+      "attempt": 1,
+      "at_utc": "2026-11-11T22:20:37.891557+00:00",
+      "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+    },
+    {
+      "attempt": 2,
+      "at_utc": "2026-11-11T22:20:40.919097+00:00",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    },
+    {
+      "attempt": 3,
+      "at_utc": "2026-11-11T22:20:45.922085+00:00",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+    }
+  ]
+}

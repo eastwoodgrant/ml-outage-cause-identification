@@ -1,0 +1,171 @@
+{
+  "old_rows_preserved_on_shared_columns_multiset": 1248,
+  "lossless_superset_on_shared_columns": false,
+  "match_status_counts": {
+    "matched": 1702,
+    "ambiguous": 2
+  },
+  "field_difference_counts": {
+    "notes": 436,
+    "begin time": 2,
+    "end time": 2,
+    "cause": 8,
+    "confirmation status": 8,
+    "id": 19,
+    "ioda bgp visible by human": 1,
+    "grafana urls": 1
+  },
+  "legacy_notes_blank_in_new": 435,
+  "old": {
+    "rows": 1704,
+    "begin_min": "2018-01-21T00:00:00",
+    "begin_max": "2022-06-01T04:00:00",
+    "begin_status": {
+      "parsed": 1691,
+      "unrecognized": 13
+    },
+    "end_status": {
+      "parsed": 1651,
+      "unrecognized": 19,
+      "missing_marker": 8,
+      "blank": 26
+    },
+    "quality_flag_counts": {
+      "end_unrecognized": 19,
+      "begin_unrecognized": 13,
+      "end_before_begin": 76,
+      "begin_time_weekday_mismatch": 2,
+      "end_time_weekday_mismatch": 2,
+      "end_missing_marker": 8,
+      "end_blank": 26,
+      "zero_duration": 2
+    },
+    "duplicate_id_values": 1,
+    "cause_counts": {
+      "Unknown": 463,
+      "(blank)": 997,
+      "Exams": 64,
+      "Earthquake": 1,
+      "Government-Ordered": 102,
+      "Cable-Cut": 40,
+      "Misc-Routing-Problem": 4,
+      "Other-Natural-Disaster": 1,
+      "Maintenance": 1,
+      "Power-Outage": 15,
+      "Generic-Technical": 3,
+      "Equipment-Failure": 5,
+      "Weather": 5,
+      "Route-Leak": 2,
+      "DDoS": 1
+    }
+  },
+  "new": {
+    "rows": 7183,
+    "begin_min": "2018-01-21T00:00:00",
+    "begin_max": "2024-10-27T12:45:00",
+    "begin_status": {
+      "parsed": 7139,
+      "unrecognized": 42,
+      "blank": 1,
+      "open_ended": 1
+    },
+    "end_status": {
+      "parsed": 6707,
+      "open_ended": 39,
+      "missing_marker": 34,
+      "blank": 358,
+      "unrecognized": 45
+    },
+    "quality_flag_counts": {
+      "end_before_begin": 194,
+      "end_open_ended": 39,
+      "end_missing_marker": 34,
+      "end_blank": 358,
+      "zero_duration": 12,
+      "end_unrecognized": 45,
+      "begin_unrecognized": 42,
+      "end_time_weekday_mismatch": 10,
+      "begin_time_weekday_mismatch": 6,
+      "begin_blank": 1,
+      "begin_open_ended": 1
+    },
+    "duplicate_id_values": 6,
+    "cause_counts": {
+      "(blank)": 6163,
+      "Flooding broke fiber cables": 1,
+      "Hurricane": 15,
+      "Cable-Cut": 64,
+      "Unknown": 537,
+      "Possibly conflict with Isreal": 1,
+      "Government Shutdown due to protests": 1,
+      "New national firewall system failure": 1,
+      "Equipment-Failure": 7,
+      "Exams": 115,
+      "Government, protest": 1,
+      "Conflict": 3,
+      "unable to find": 3,
+      "Government-Ordered": 161,
+      "Generic-Technical": 14,
+      "Maintenance": 12,
+      "Power-Outage": 25,
+      "Fire": 1,
+      "cyber attack": 1,
+      "War": 27,
+      "Disconnected": 1,
+      "Cyberattack": 1,
+      "DDoS": 5,
+      "Airstrike": 2,
+      "Unconfirmed": 8,
+      "Other-Natural-Disaster": 1,
+      "Weather": 5,
+      "Earthquake": 1,
+      "Route-Leak": 2,
+      "Misc-Routing-Problem": 4
+    }
+  },
+  "shared_columns": [
+    "as",
+    "begin time",
+    "cause",
+    "confirmation status",
+    "country",
+    "end time",
+    "grafana urls",
+    "id",
+    "ioda ap visible by human",
+    "ioda bgp visible by human",
+    "ioda ibr visible by human",
+    "manually verified",
+    "notes",
+    "region",
+    "scope"
+  ],
+  "old_only_columns": [],
+  "new_only_columns": [
+    "auto detected",
+    "data sources",
+    "ioda ap auto alert",
+    "ioda bgp auto alert",
+    "ioda ibr auto alert",
+    "ioda url",
+    "more info",
+    "outage score",
+    "visible in ioda?"
+  ],
+  "inputs": {
+    "old": {
+      "path": "data\\raw\\destination_unreachable\\ioda_investigated_outages_cleaned_phase1+2.csv",
+      "sha256": "489acd6c295f6609d8a492720e4f59882d0ae91d0b8a993bc42d4e7d4fff6704"
+    },
+    "new": {
+      "path": "data\\raw\\investigated_ioda\\Investigated IODA outages - Combined.csv",
+      "sha256": "612072a4abaf0252d83f0f906efd412e43d6d8d0c683eca56bb20af23ebd494c"
+    }
+  },
+  "limitations": [
+    "Candidate event matches require review; no causal or geographic equivalence is inferred.",
+    "Times are local wall times with unverified timezone; no UTC conversion.",
+    "Notes and Notes - DataWorks are compared but may have different provenance.",
+    "No source records repaired, removed, or merged. No IODA API requests made."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/57970?datasource=upstream-delay-penult-e2e-latency&from=1651322551&maxPoints=10000&until=1651754551",
+  "retrieved_at_utc": "2026-11-05T04:52:49.933097+00:00",
+  "http_status": 200,
+  "sha256": "815ba96063aa24f6a87fdc0a626ca26a403fc82b2298c34e5c2b004e3b1aa1ec",
+  "bytes": 506,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 05 Nov 2026 04:52:48 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

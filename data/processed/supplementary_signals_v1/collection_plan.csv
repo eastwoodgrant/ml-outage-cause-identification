@@ -1,0 +1,274 @@
+event_id,country,entity_type,entity_code,datasource,request_from,request_until,plan_status,scope_relation
+612072a4abaf-r4943,India,asn,9830,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4943,India,asn,9830,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4943,India,asn,9830,upstream-delay-penult-asns,1659185094,1659444294,scheduled,same_entity
+612072a4abaf-r4943,India,asn,9830,upstream-delay-penult-e2e-latency,1659185094,1659444294,scheduled,same_entity
+612072a4abaf-r5155,Iran,country,IR,gtr,1653091200,1653350399,scheduled,same_entity
+612072a4abaf-r5155,Iran,country,IR,mozilla,1653091200,1653350399,scheduled,same_entity
+612072a4abaf-r5155,Iran,country,IR,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5155,Iran,country,IR,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5409,Ukraine,region,4370,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5409,Ukraine,region,4370,mozilla,1646227653,1646486853,scheduled,same_entity
+612072a4abaf-r5409,Ukraine,region,4370,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5409,Ukraine,region,4370,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2932,Brazil,asn,11844,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2932,Brazil,asn,11844,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2932,Brazil,asn,11844,upstream-delay-penult-asns,1700697635,1700956775,scheduled,same_entity
+612072a4abaf-r2932,Brazil,asn,11844,upstream-delay-penult-e2e-latency,1700697635,1700956775,scheduled,same_entity
+612072a4abaf-r2864,Congo,country,CG,gtr,1701700475,1701959675,scheduled,same_entity
+612072a4abaf-r2864,Congo,country,CG,mozilla,1701700475,1701959675,scheduled,same_entity
+612072a4abaf-r2864,Congo,country,CG,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2864,Congo,country,CG,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3307,Venezuela,region,4486,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3307,Venezuela,region,4486,mozilla,1693137889,1693397089,scheduled,same_entity
+612072a4abaf-r3307,Venezuela,region,4486,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3307,Venezuela,region,4486,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r358,Russian Federation,asn,34771,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r358,Russian Federation,asn,34771,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r358,Russian Federation,asn,34771,upstream-delay-penult-asns,1727136039,1727395239,scheduled,same_entity
+612072a4abaf-r358,Russian Federation,asn,34771,upstream-delay-penult-e2e-latency,1727136039,1727395239,scheduled,same_entity
+612072a4abaf-r1228,Syrian Arab Republic,country,SY,gtr,1721779200,1722038400,scheduled,same_entity
+612072a4abaf-r1228,Syrian Arab Republic,country,SY,mozilla,1721779200,1722038400,scheduled,same_entity
+612072a4abaf-r1228,Syrian Arab Republic,country,SY,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1228,Syrian Arab Republic,country,SY,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1302,Myanmar,region,2760,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1302,Myanmar,region,2760,mozilla,1721088054,1721692854,scheduled,same_entity
+612072a4abaf-r1302,Myanmar,region,2760,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1302,Myanmar,region,2760,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4656,Italy,asn,31319,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4656,Italy,asn,31319,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4656,Italy,asn,31319,upstream-delay-penult-asns,1665565100,1665824300,scheduled,same_entity
+612072a4abaf-r4656,Italy,asn,31319,upstream-delay-penult-e2e-latency,1665565100,1665824300,scheduled,same_entity
+612072a4abaf-r4601,Sudan,country,SD,gtr,1666375407,1666893807,scheduled,same_entity
+612072a4abaf-r4601,Sudan,country,SD,mozilla,1666375407,1666893807,scheduled,same_entity
+612072a4abaf-r4601,Sudan,country,SD,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4601,Sudan,country,SD,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5165,Ghana,region,1476,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5165,Ghana,region,1476,mozilla,1652790284,1653049484,scheduled,same_entity
+612072a4abaf-r5165,Ghana,region,1476,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5165,Ghana,region,1476,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4017,Israel and the Occupied Territories,asn,378,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4017,Israel and the Occupied Territories,asn,378,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4017,Israel and the Occupied Territories,asn,378,upstream-delay-penult-asns,1680442444,1680701644,scheduled,same_entity
+612072a4abaf-r4017,Israel and the Occupied Territories,asn,378,upstream-delay-penult-e2e-latency,1680442444,1680701644,scheduled,same_entity
+612072a4abaf-r3792,Chad,country,TD,gtr,1684766640,1685025840,scheduled,same_entity
+612072a4abaf-r3792,Chad,country,TD,mozilla,1684766640,1685025840,scheduled,same_entity
+612072a4abaf-r3792,Chad,country,TD,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3792,Chad,country,TD,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4208,Argentina,region,123,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4208,Argentina,region,123,mozilla,1677591057,1677850257,scheduled,same_entity
+612072a4abaf-r4208,Argentina,region,123,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4208,Argentina,region,123,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2015,Mexico,asn,16596,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2015,Mexico,asn,16596,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2015,Mexico,asn,16596,upstream-delay-penult-asns,1712793654,1713312054,scheduled,same_entity
+612072a4abaf-r2015,Mexico,asn,16596,upstream-delay-penult-e2e-latency,1712793654,1713312054,scheduled,same_entity
+612072a4abaf-r219,Djibouti,country,DJ,gtr,1728000012,1728259212,scheduled,same_entity
+612072a4abaf-r219,Djibouti,country,DJ,mozilla,1728000012,1728259212,scheduled,same_entity
+612072a4abaf-r219,Djibouti,country,DJ,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r219,Djibouti,country,DJ,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1177,Afghanistan,region,27,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1177,Afghanistan,region,27,mozilla,1722297600,1722556800,scheduled,same_entity
+612072a4abaf-r1177,Afghanistan,region,27,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1177,Afghanistan,region,27,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5284,Burkina Faso,asn,37721,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5284,Burkina Faso,asn,37721,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5284,Burkina Faso,asn,37721,upstream-delay-penult-asns,1650715494,1650974694,scheduled,same_entity
+612072a4abaf-r5284,Burkina Faso,asn,37721,upstream-delay-penult-e2e-latency,1650715494,1650974694,scheduled,same_entity
+612072a4abaf-r5243,Somalia,country,SO,gtr,1651407653,1651666853,scheduled,same_entity
+612072a4abaf-r5243,Somalia,country,SO,mozilla,1651407653,1651666853,scheduled,same_entity
+612072a4abaf-r5243,Somalia,country,SO,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5243,Somalia,country,SO,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5021,Angola,region,47,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5021,Angola,region,47,mozilla,1656561600,1656993599,scheduled,same_entity
+612072a4abaf-r5021,Angola,region,47,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5021,Angola,region,47,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4256,United States of America (USA),asn,63956,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4256,United States of America (USA),asn,63956,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4256,United States of America (USA),asn,63956,upstream-delay-penult-asns,1676814190,1677073390,scheduled,same_entity
+612072a4abaf-r4256,United States of America (USA),asn,63956,upstream-delay-penult-e2e-latency,1676814190,1677073390,scheduled,same_entity
+612072a4abaf-r3936,Saint Martin,country,MF,gtr,1681823918,1682083118,scheduled,same_entity
+612072a4abaf-r3936,Saint Martin,country,MF,mozilla,1681823918,1682083118,scheduled,same_entity
+612072a4abaf-r3936,Saint Martin,country,MF,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3936,Saint Martin,country,MF,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3015,Bosnia & Herzegovina,region,433,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3015,Bosnia & Herzegovina,region,433,mozilla,1698883227,1699142367,scheduled,same_entity
+612072a4abaf-r3015,Bosnia & Herzegovina,region,433,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3015,Bosnia & Herzegovina,region,433,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1036,Nigeria,asn,16284,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1036,Nigeria,asn,16284,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1036,Nigeria,asn,16284,upstream-delay-penult-asns,1723161600,1723460400,scheduled,same_entity
+612072a4abaf-r1036,Nigeria,asn,16284,upstream-delay-penult-e2e-latency,1723161600,1723460400,scheduled,same_entity
+612072a4abaf-r1806,Syria,country,SY,gtr,1717113654,1717372854,scheduled,same_entity
+612072a4abaf-r1806,Syria,country,SY,mozilla,1717113654,1717372854,scheduled,same_entity
+612072a4abaf-r1806,Syria,country,SY,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1806,Syria,country,SY,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r854,Central African Republic,region,555,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r854,Central African Republic,region,555,mozilla,1724198417,1724457617,scheduled,same_entity
+612072a4abaf-r854,Central African Republic,region,555,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r854,Central African Republic,region,555,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5210,Spain,asn,57970,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5210,Spain,asn,57970,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5210,Spain,asn,57970,upstream-delay-penult-asns,1651322551,1651754551,scheduled,same_entity
+612072a4abaf-r5210,Spain,asn,57970,upstream-delay-penult-e2e-latency,1651322551,1651754551,scheduled,same_entity
+612072a4abaf-r4742,Yemen,country,YE,gtr,1663515266,1663774466,scheduled,same_entity
+612072a4abaf-r4742,Yemen,country,YE,mozilla,1663515266,1663774466,scheduled,same_entity
+612072a4abaf-r4742,Yemen,country,YE,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4742,Yemen,country,YE,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5233,Philippines,region,3201,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5233,Philippines,region,3201,mozilla,1651322551,1651754551,scheduled,same_entity
+612072a4abaf-r5233,Philippines,region,3201,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5233,Philippines,region,3201,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3944,Great Britain,asn,201106,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3944,Great Britain,asn,201106,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3944,Great Britain,asn,201106,upstream-delay-penult-asns,1681651064,1681910264,scheduled,same_entity
+612072a4abaf-r3944,Great Britain,asn,201106,upstream-delay-penult-e2e-latency,1681651064,1681910264,scheduled,same_entity
+612072a4abaf-r2979,Namibia,country,NA,gtr,1699807943,1700067143,scheduled,same_entity
+612072a4abaf-r2979,Namibia,country,NA,mozilla,1699807943,1700067143,scheduled,same_entity
+612072a4abaf-r2979,Namibia,country,NA,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2979,Namibia,country,NA,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4253,Macedonia,region,2654,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4253,Macedonia,region,2654,mozilla,1676905585,1677164785,scheduled,same_entity
+612072a4abaf-r4253,Macedonia,region,2654,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r4253,Macedonia,region,2654,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r905,Myanmar/Burma,asn,133385,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r905,Myanmar/Burma,asn,133385,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r905,Myanmar/Burma,asn,133385,upstream-delay-penult-asns,1723852800,1724112040,scheduled,same_entity
+612072a4abaf-r905,Myanmar/Burma,asn,133385,upstream-delay-penult-e2e-latency,1723852800,1724112040,scheduled,same_entity
+612072a4abaf-r2254,Sierra Leone,country,SL,gtr,1710288054,1710547254,scheduled,same_entity
+612072a4abaf-r2254,Sierra Leone,country,SL,mozilla,1710288054,1710547254,scheduled,same_entity
+612072a4abaf-r2254,Sierra Leone,country,SL,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2254,Sierra Leone,country,SL,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1026,Botswana,region,550,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1026,Botswana,region,550,mozilla,1723248000,1723852800,scheduled,same_entity
+612072a4abaf-r1026,Botswana,region,550,mozilla,1723852800,1723982400,scheduled,same_entity
+612072a4abaf-r1026,Botswana,region,550,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1026,Botswana,region,550,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1069,United States,asn,40281,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1069,United States,asn,40281,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1069,United States,asn,40281,upstream-delay-penult-asns,1722988800,1723248049,scheduled,same_entity
+612072a4abaf-r1069,United States,asn,40281,upstream-delay-penult-e2e-latency,1722988800,1723248049,scheduled,same_entity
+612072a4abaf-r1072,Mexico,asn,28378,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1072,Mexico,asn,28378,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1072,Mexico,asn,28378,upstream-delay-penult-asns,1722988800,1723248049,scheduled,same_entity
+612072a4abaf-r1072,Mexico,asn,28378,upstream-delay-penult-e2e-latency,1722988800,1723248049,scheduled,same_entity
+612072a4abaf-r1073,Russian Federation,asn,41268,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1073,Russian Federation,asn,41268,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1073,Russian Federation,asn,41268,upstream-delay-penult-asns,1722988800,1723248049,scheduled,same_entity
+612072a4abaf-r1073,Russian Federation,asn,41268,upstream-delay-penult-e2e-latency,1722988800,1723248049,scheduled,same_entity
+612072a4abaf-r1268,Cameroon,asn,30992,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1268,Cameroon,asn,30992,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1268,Cameroon,asn,30992,upstream-delay-penult-asns,1721520000,1721779200,scheduled,same_entity
+612072a4abaf-r1268,Cameroon,asn,30992,upstream-delay-penult-e2e-latency,1721520000,1721779200,scheduled,same_entity
+612072a4abaf-r1355,Romania,asn,33977,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1355,Romania,asn,33977,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1355,Romania,asn,33977,upstream-delay-penult-asns,1720698714,1720957914,scheduled,same_entity
+612072a4abaf-r1355,Romania,asn,33977,upstream-delay-penult-e2e-latency,1720698714,1720957914,scheduled,same_entity
+612072a4abaf-r1480,Poland,asn,197226,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1480,Poland,asn,197226,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1480,Poland,asn,197226,upstream-delay-penult-asns,1719923576,1720182776,scheduled,same_entity
+612072a4abaf-r1480,Poland,asn,197226,upstream-delay-penult-e2e-latency,1719923576,1720182776,scheduled,same_entity
+612072a4abaf-r1485,Argentina,asn,28066,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1485,Argentina,asn,28066,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r1485,Argentina,asn,28066,upstream-delay-penult-asns,1719923576,1720182776,scheduled,same_entity
+612072a4abaf-r1485,Argentina,asn,28066,upstream-delay-penult-e2e-latency,1719923576,1720182776,scheduled,same_entity
+612072a4abaf-r2643,Rwanda,asn,36890,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2643,Rwanda,asn,36890,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2643,Rwanda,asn,36890,upstream-delay-penult-asns,1706963670,1707222870,scheduled,same_entity
+612072a4abaf-r2643,Rwanda,asn,36890,upstream-delay-penult-e2e-latency,1706963670,1707222870,scheduled,same_entity
+612072a4abaf-r2707,Burundi,asn,37545,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2707,Burundi,asn,37545,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r2707,Burundi,asn,37545,upstream-delay-penult-asns,1705795226,1706054369,scheduled,same_entity
+612072a4abaf-r2707,Burundi,asn,37545,upstream-delay-penult-e2e-latency,1705795226,1706054369,scheduled,same_entity
+612072a4abaf-r3113,Iran (Islamic Republic Of),region,1825,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3113,Iran (Islamic Republic Of),region,1825,mozilla,1695945639,1696291179,scheduled,same_entity
+612072a4abaf-r3113,Iran (Islamic Republic Of),region,1825,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3113,Iran (Islamic Republic Of),region,1825,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3114,Iran (Islamic Republic Of),region,1822,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3114,Iran (Islamic Republic Of),region,1822,mozilla,1695945639,1696291179,scheduled,same_entity
+612072a4abaf-r3114,Iran (Islamic Republic Of),region,1822,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3114,Iran (Islamic Republic Of),region,1822,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3388,Malawi,asn,37187,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3388,Malawi,asn,37187,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3388,Malawi,asn,37187,upstream-delay-penult-asns,1692446239,1692705439,scheduled,same_entity
+612072a4abaf-r3388,Malawi,asn,37187,upstream-delay-penult-e2e-latency,1692446239,1692705439,scheduled,same_entity
+612072a4abaf-r3747,Venezuela,region,4492,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3747,Venezuela,region,4492,mozilla,1685887100,1686146300,scheduled,same_entity
+612072a4abaf-r3747,Venezuela,region,4492,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3747,Venezuela,region,4492,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3840,Equatorial Guinea,country,GQ,gtr,1684071651,1684330851,scheduled,same_entity
+612072a4abaf-r3840,Equatorial Guinea,country,GQ,mozilla,1684071651,1684330851,scheduled,same_entity
+612072a4abaf-r3840,Equatorial Guinea,country,GQ,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r3840,Equatorial Guinea,country,GQ,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5056,Indonesia,asn,4761,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5056,Indonesia,asn,4761,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5056,Indonesia,asn,4761,upstream-delay-penult-asns,1655812583,1656071783,scheduled,same_entity
+612072a4abaf-r5056,Indonesia,asn,4761,upstream-delay-penult-e2e-latency,1655812583,1656071783,scheduled,same_entity
+612072a4abaf-r5286,India,asn,131111,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5286,India,asn,131111,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5286,India,asn,131111,upstream-delay-penult-asns,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5286,India,asn,131111,upstream-delay-penult-e2e-latency,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5287,India,asn,17625,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5287,India,asn,17625,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5287,India,asn,17625,upstream-delay-penult-asns,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5287,India,asn,17625,upstream-delay-penult-e2e-latency,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5288,United States,asn,16495,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5288,United States,asn,16495,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5288,United States,asn,16495,upstream-delay-penult-asns,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5288,United States,asn,16495,upstream-delay-penult-e2e-latency,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5291,Iran (Islamic Republic Of),asn,25124,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5291,Iran (Islamic Republic Of),asn,25124,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5291,Iran (Islamic Republic Of),asn,25124,upstream-delay-penult-asns,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5291,Iran (Islamic Republic Of),asn,25124,upstream-delay-penult-e2e-latency,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5292,Brazil,asn,28287,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5292,Brazil,asn,28287,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5292,Brazil,asn,28287,upstream-delay-penult-asns,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5292,Brazil,asn,28287,upstream-delay-penult-e2e-latency,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5293,Brazil,asn,28287,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5293,Brazil,asn,28287,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5293,Brazil,asn,28287,upstream-delay-penult-asns,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5293,Brazil,asn,28287,upstream-delay-penult-e2e-latency,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5294,Argentina,asn,262159,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5294,Argentina,asn,262159,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5294,Argentina,asn,262159,upstream-delay-penult-asns,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5294,Argentina,asn,262159,upstream-delay-penult-e2e-latency,1650368520,1650714120,scheduled,same_entity
+612072a4abaf-r5295,Cameroon,asn,36905,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5295,Cameroon,asn,36905,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5295,Cameroon,asn,36905,upstream-delay-penult-asns,1650405030,1650664230,scheduled,same_entity
+612072a4abaf-r5295,Cameroon,asn,36905,upstream-delay-penult-e2e-latency,1650405030,1650664230,scheduled,same_entity
+612072a4abaf-r5296,Ukraine,region,4374,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5296,Ukraine,region,4374,mozilla,1650377288,1650636488,scheduled,same_entity
+612072a4abaf-r5296,Ukraine,region,4374,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5296,Ukraine,region,4374,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5299,Bulgaria,asn,34295,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5299,Bulgaria,asn,34295,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5299,Bulgaria,asn,34295,upstream-delay-penult-asns,1650288359,1650547559,scheduled,same_entity
+612072a4abaf-r5299,Bulgaria,asn,34295,upstream-delay-penult-e2e-latency,1650288359,1650547559,scheduled,same_entity
+612072a4abaf-r5300,Bulgaria,asn,34577,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5300,Bulgaria,asn,34577,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5300,Bulgaria,asn,34577,upstream-delay-penult-asns,1650288359,1650547559,scheduled,same_entity
+612072a4abaf-r5300,Bulgaria,asn,34577,upstream-delay-penult-e2e-latency,1650288359,1650547559,scheduled,same_entity
+612072a4abaf-r5301,Russian Federation,asn,28917,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5301,Russian Federation,asn,28917,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5301,Russian Federation,asn,28917,upstream-delay-penult-asns,1650288359,1650547559,scheduled,same_entity
+612072a4abaf-r5301,Russian Federation,asn,28917,upstream-delay-penult-e2e-latency,1650288359,1650547559,scheduled,same_entity
+612072a4abaf-r5302,China,asn,17775,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5302,China,asn,17775,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5302,China,asn,17775,upstream-delay-penult-asns,1650288254,1650547454,scheduled,same_entity
+612072a4abaf-r5302,China,asn,17775,upstream-delay-penult-e2e-latency,1650288254,1650547454,scheduled,same_entity
+612072a4abaf-r5305,Colombia,asn,26619,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5305,Colombia,asn,26619,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5305,Colombia,asn,26619,upstream-delay-penult-asns,1650287766,1650546966,scheduled,same_entity
+612072a4abaf-r5305,Colombia,asn,26619,upstream-delay-penult-e2e-latency,1650287766,1650546966,scheduled,same_entity
+612072a4abaf-r5306,Bangladesh,asn,38067,gtr,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5306,Bangladesh,asn,38067,mozilla,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5306,Bangladesh,asn,38067,upstream-delay-penult-asns,1650287766,1650546966,scheduled,same_entity
+612072a4abaf-r5306,Bangladesh,asn,38067,upstream-delay-penult-e2e-latency,1650287766,1650546966,scheduled,same_entity
+612072a4abaf-r5307,Papua New Guinea,country,PG,gtr,1650240000,1650671999,scheduled,same_entity
+612072a4abaf-r5307,Papua New Guinea,country,PG,mozilla,1650240000,1650671999,scheduled,same_entity
+612072a4abaf-r5307,Papua New Guinea,country,PG,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5307,Papua New Guinea,country,PG,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5442,South Sudan,country,SS,gtr,1645449199,1645708399,scheduled,same_entity
+612072a4abaf-r5442,South Sudan,country,SS,mozilla,1645449199,1645708399,scheduled,same_entity
+612072a4abaf-r5442,South Sudan,country,SS,upstream-delay-penult-asns,,,not_requested_scope_policy,not_applicable_to_documented_scope
+612072a4abaf-r5442,South Sudan,country,SS,upstream-delay-penult-e2e-latency,,,not_requested_scope_policy,not_applicable_to_documented_scope

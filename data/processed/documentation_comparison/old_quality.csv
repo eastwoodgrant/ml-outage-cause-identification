@@ -1,0 +1,149 @@
+record,id,flag,begin,end
+7,B652B11F,end_unrecognized,"Tuesday, July 28, 2020, 11:10:00 AM",7/28/2020  17:00:00 PM
+8,AC160D81,end_unrecognized,"Tuesday, July 28, 2020, 11:10:00 AM",7/28/2020  16:1:00 PM
+9,E49E6835,end_unrecognized,"Tuesday, July 28, 2020, 11:10:00 AM",7/28/2020  17:20:00 PM
+12,886879C8,end_unrecognized,"Thursday, June 4, 2020, 6:40:00 PM",6/4/2020  20:50:00 PM
+14,97AEDE24,end_unrecognized,"Tuesday, April 14, 2020, 7:10:00 PM",4/14/2020  22:0:00 PM
+16,5C299382,begin_unrecognized,4/3/2020  15:15:00 PM,4/3/2020  21:3:00 PM
+16,5C299382,end_unrecognized,4/3/2020  15:15:00 PM,4/3/2020  21:3:00 PM
+18,48F594FD,end_unrecognized,"Sunday, March 29, 2020, 2:45:00 PM",3/29/2020  20:50:00 PM
+20,B2522F43,end_unrecognized,"Monday, March 2, 2020, 12:40:00 PM",3/2/2020  16:20:00 PM
+21,4351E6E4,begin_unrecognized,1/31/2020  21:0:00 PM,"Saturday, February 1, 2020, 12:00:00 PM"
+36,CD96C086,end_before_begin,"Monday, May 29, 2018, 11:00 PM","Tuesday, May 29, 2018, 9:00 AM"
+36,CD96C086,begin_time_weekday_mismatch,"Monday, May 29, 2018, 11:00 PM","Tuesday, May 29, 2018, 9:00 AM"
+41,932CADD7,begin_time_weekday_mismatch,"Sunday, June 9, 2018, 11:00 PM","Monday, June 10, 2018, 9:00 AM"
+41,932CADD7,end_time_weekday_mismatch,"Sunday, June 9, 2018, 11:00 PM","Monday, June 10, 2018, 9:00 AM"
+45,72F465F4,end_missing_marker,"Saturday, February 20, 2021, 10:00:00 PM",N/A
+47,C6E9964F,end_missing_marker,"Tuesday, January 19, 2021, 12:30:00 AM",N/A
+48,5BE879F6,end_missing_marker,"Tuesday, January 19, 2021, 12:30:00 AM",N/A
+49,C6C59E5D,end_missing_marker,"Tuesday, January 19, 2021, 12:30:00 AM",N/A
+50,B3416BA0,end_missing_marker,"Tuesday, January 19, 2021, 12:30:00 AM",N/A
+51,4030B71A,end_missing_marker,"Monday, December 21, 2020, 7:30:00 AM",N/A
+52,00F5DDBF,end_missing_marker,"Saturday, October 3, 2020, 1:30:00 PM",N/A
+53,8B721C05,end_missing_marker,"Thursday, July 30, 2020, 5:30:00 AM",N/A
+55,81C94B8E,end_blank,"Wednesday, June 24, 2020, 1:30:00 PM",
+56,D3D18E19,end_blank,"Monday, June 22, 2020, 1:40:00 PM",
+58,96E66B82,end_blank,"Friday, May 29, 2020, 9:40:00 PM",
+59,B49AAA8B,end_blank,"Thursday, May 28, 2020, 1:10:00 AM",
+60,4631A4C2,end_blank,"Saturday, May 23, 2020, 10:20:00 AM",
+61,741C8B7C,end_blank,"Friday, May 22, 2020, 1:20:00 AM",
+62,6D6024AA,end_blank,"Tuesday, May 19, 2020, 1:50:00 AM",
+63,1DDFAC8B,end_blank,"Friday, May 8, 2020, 1:40:00 PM",
+64,C85701AA,end_blank,"Sunday, May 3, 2020, 8:10:00 AM",
+65,A287E05A,end_blank,"Sunday, April 19, 2020, 8:10:00 PM",
+66,1C99A20F,begin_unrecognized,4/15/2020  23:40:00 AM,"Thursday, April 16, 2020, 1:00:00 AM"
+67,6B9579B9,end_blank,"Sunday, April 12, 2020, 4:00:00 PM",
+68,9891B8BD,end_blank,"Wednesday, April 8, 2020, 8:10:00 PM",
+70,F7BA6AD0,end_blank,"Sunday, March 29, 2020, 4:20:00 AM",
+71,37DFAF90,end_blank,"Saturday, March 28, 2020, 12:10:00 AM",
+72,623067EE,end_blank,"Saturday, March 28, 2020, 12:10:00 AM",
+73,BA7F0281,end_blank,"Monday, March 23, 2020, 12:30:00 AM",
+74,1D198B5C,end_blank,"Thursday, March 5, 2020, 6:30:00 AM",
+75,ECF9E082,end_blank,"Wednesday, March 4, 2020, 11:00:00 AM",
+76,C0AA9260,end_blank,"Monday, March 2, 2020, 10:20:00 AM",
+77,1CC88435,end_blank,"Saturday, February 29, 2020, 10:20:00 PM",
+78,8B847A00,end_blank,"Wednesday, February 12, 2020, 2:50:00 PM",
+79,2EBB2BF7,end_blank,"Wednesday, January 29, 2020, 9:00:00 AM",
+80,0A49E2AB,end_blank,"Monday, January 27, 2020, 10:30:00 AM",
+81,3FBE4441,end_blank,"Friday, January 24, 2020, 10:40:00 AM",
+82,78D05D02,end_blank,"Monday, December 30, 2019, 4:10:00 AM",
+88,596527CF,begin_unrecognized,"Monday, October 25, 2021, 2:30: AM","Monday, October 25, 2021, 6:30: AM"
+88,596527CF,end_unrecognized,"Monday, October 25, 2021, 2:30: AM","Monday, October 25, 2021, 6:30: AM"
+89,36EA67C3,begin_unrecognized,"Monday, September 13, 2021, 3:20: AM","Monday, September 13, 2021, 7:10: AM"
+89,36EA67C3,end_unrecognized,"Monday, September 13, 2021, 3:20: AM","Monday, September 13, 2021, 7:10: AM"
+90,3DEDAA7C,begin_unrecognized,"Sunday, September 12, 2021, 3:10: AM","Sunday, September 12, 2021, 7:30: AM"
+90,3DEDAA7C,end_unrecognized,"Sunday, September 12, 2021, 3:10: AM","Sunday, September 12, 2021, 7:30: AM"
+91,8FDC7B8D,begin_unrecognized,"Saturday, September 11, 2021, 3:40: AM","Saturday, September 11, 2021, 7:10: AM"
+91,8FDC7B8D,end_unrecognized,"Saturday, September 11, 2021, 3:40: AM","Saturday, September 11, 2021, 7:10: AM"
+92,19815D0E,begin_unrecognized,"Thursday, September 9, 2021, 2:50: AM","Thursday, September 9, 2021, 8:20: AM"
+92,19815D0E,end_unrecognized,"Thursday, September 9, 2021, 2:50: AM","Thursday, September 9, 2021, 8:20: AM"
+93,26BB1D69,begin_unrecognized,"Wednesday, September 8, 2021, 3:00: AM","Wednesday, September 8, 2021, 8:20: AM"
+93,26BB1D69,end_unrecognized,"Wednesday, September 8, 2021, 3:00: AM","Wednesday, September 8, 2021, 8:20: AM"
+94,36F6DA88,begin_unrecognized,"Tuesday, September 7, 2021, 1:50: AM","Tuesday, September 7, 2021, 8:10: AM"
+94,36F6DA88,end_unrecognized,"Tuesday, September 7, 2021, 1:50: AM","Tuesday, September 7, 2021, 8:10: AM"
+95,461E6E8E,begin_unrecognized,"Tuesday, September 7, 2021, 12:30: AM","Tuesday, September 7, 2021, 2:10: AM"
+95,461E6E8E,end_unrecognized,"Tuesday, September 7, 2021, 12:30: AM","Tuesday, September 7, 2021, 2:10: AM"
+96,4387CC43,begin_unrecognized,"Monday, September 6, 2021, 3:00: AM","Monday, September 6, 2021, 8:10: AM"
+96,4387CC43,end_unrecognized,"Monday, September 6, 2021, 3:00: AM","Monday, September 6, 2021, 8:10: AM"
+97,45B7A32D,begin_unrecognized,"Sunday, August 29, 2021, 5:00: PM","Tuesday, September 7, 2021, 7:40: PM"
+97,45B7A32D,end_unrecognized,"Sunday, August 29, 2021, 5:00: PM","Tuesday, September 7, 2021, 7:40: PM"
+162,4C9F8167,end_before_begin,"Monday, July 15, 2019, 2:30:00 AM","Saturday, July 13, 2019, 5:00:00 AM"
+191,67AA7B35,end_before_begin,"Saturday, April 3, 2021, 6:30:00 PM","Saturday, April 3, 2021, 2:30:00 AM"
+248,814C5ACF,zero_duration,"Wednesday, March 10, 2021, 3:00:00 PM","Wednesday, March 10, 2021, 3:00:00 PM"
+249,4DA9913C,zero_duration,"Wednesday, March 10, 2021, 8:20:00 AM","Wednesday, March 10, 2021, 8:20:00 AM"
+464,C5F8B6BB,end_before_begin,"Wednesday, January 6, 2021, 11:20:00 AM","Wednesday, January 6, 2021, 12:10:00 AM"
+581,A4A76D0A,end_before_begin,"Tuesday, June 30, 2020, 9:30:00 PM","Tuesday, June 30, 2020, 12:20:00 AM"
+582,D26CE390,end_before_begin,"Tuesday, June 30, 2020, 9:30:00 PM","Tuesday, June 30, 2020, 12:20:00 AM"
+584,C5FF3F02,end_before_begin,"Tuesday, June 30, 2020, 9:20:00 PM","Tuesday, June 30, 2020, 12:30:00 AM"
+585,9423A341,end_before_begin,"Tuesday, June 30, 2020, 9:10:00 PM","Tuesday, June 30, 2020, 12:20:00 AM"
+586,5BA8FDC5,end_before_begin,"Tuesday, June 30, 2020, 9:20:00 PM","Tuesday, June 30, 2020, 12:30:00 AM"
+605,75636FC1,end_before_begin,"Wednesday, June 24, 2020, 11:50:00 AM","Wednesday, June 24, 2020, 12:20:00 AM"
+611,FA4FAB06,end_before_begin,"Saturday, June 20, 2020, 11:30:00 PM","Saturday, June 20, 2020, 2:10:00 PM"
+614,E325B80A,end_before_begin,"Friday, June 19, 2020, 7:10:00 PM","Friday, June 19, 2020, 12:12:00 AM"
+632,9B822174,end_before_begin,"Tuesday, June 9, 2020, 10:00:00 PM","Tuesday, June 9, 2020, 12:36:00 AM"
+640,8B00CBB0,end_before_begin,"Saturday, June 6, 2020, 11:40:00 AM","Saturday, June 6, 2020, 12:30:00 AM"
+641,B967EF03,end_before_begin,"Saturday, June 6, 2020, 9:30:00 AM","Saturday, June 6, 2020, 12:50:00 AM"
+647,61CAF9A1,end_before_begin,"Tuesday, June 2, 2020, 10:30:00 PM","Tuesday, June 2, 2020, 12:00:00 AM"
+657,1FB2F7EE,end_before_begin,"Friday, May 29, 2020, 11:10:00 PM","Friday, May 29, 2020, 2:20:00 PM"
+658,40CD2E17,end_before_begin,"Friday, May 29, 2020, 4:00:00 PM","Friday, May 29, 2020, 3:00:00 AM"
+659,08D64120,end_before_begin,"Friday, May 29, 2020, 4:00:00 PM","Friday, May 29, 2020, 3:00:00 AM"
+663,834BCC7A,end_before_begin,"Wednesday, May 27, 2020, 10:50:00 PM","Wednesday, May 27, 2020, 1:00:00 PM"
+664,1714F2B2,end_before_begin,"Wednesday, May 27, 2020, 10:50:00 PM","Wednesday, May 27, 2020, 1:20:00 PM"
+665,DD41933F,end_before_begin,"Wednesday, May 27, 2020, 10:30:00 PM","Wednesday, May 27, 2020, 1:20:00 PM"
+671,6E7CAAB4,end_before_begin,"Monday, May 25, 2020, 10:50:00 AM","Monday, May 25, 2020, 12:30:00 AM"
+684,CE42FFEB,end_before_begin,"Wednesday, May 20, 2020, 9:20:00 PM","Wednesday, May 20, 2020, 12:20:00 PM"
+699,26E8B88C,end_before_begin,"Tuesday, May 5, 2020, 7:30:00 PM","Tuesday, May 5, 2020, 12:00:00 AM"
+704,5B7D5E12,end_before_begin,"Thursday, April 30, 2020, 9:00:00 AM","Thursday, April 30, 2020, 12:50:00 AM"
+705,078749AB,end_before_begin,"Thursday, April 30, 2020, 9:00:00 AM","Thursday, April 30, 2020, 12:10:00 AM"
+710,217102D5,end_before_begin,"Sunday, April 26, 2020, 9:30:00 PM","Sunday, April 26, 2020, 3:00:00 AM"
+712,0B681A7B,end_before_begin,"Saturday, April 25, 2020, 9:10:00 AM","Saturday, April 25, 2020, 12:10:00 AM"
+713,16C51564,end_before_begin,"Saturday, April 25, 2020, 9:10:00 AM","Saturday, April 25, 2020, 12:10:00 AM"
+721,F4387412,end_before_begin,"Wednesday, April 15, 2020, 11:20:00 AM","Wednesday, April 15, 2020, 2:30:00 AM"
+747,2886B74B,end_before_begin,"Sunday, April 5, 2020, 4:00:00 AM","Sunday, April 5, 2020, 12:10:00 AM"
+752,C10EFFB4,end_time_weekday_mismatch,"Thursday, April 2, 2020, 9:05:00 PM","Thursday, April 3, 2020, 7:35:00 AM"
+761,F4E87A60,end_before_begin,"Monday, March 30, 2020, 5:10:00 PM","Monday, March 30, 2020, 7:10:00 AM"
+775,17601083,end_before_begin,"Wednesday, March 25, 2020, 8:00:00 PM","Wednesday, March 25, 2020, 12:30:00 AM"
+794,F587635F,end_before_begin,"Saturday, March 14, 2020, 11:55:00 PM","Saturday, March 14, 2020, 10:15:00 PM"
+829,5E3024CC,end_before_begin,"Sunday, March 1, 2020, 9:30:00 PM","Sunday, March 1, 2020, 12:30:00 AM"
+836,9B4D5CFD,end_before_begin,"Thursday, February 27, 2020, 11:40:00 AM","Thursday, February 27, 2020, 1:30:00 AM"
+839,9C39AA18,end_before_begin,"Wednesday, February 26, 2020, 10:40:00 PM","Wednesday, February 26, 2020, 1:00:00 AM"
+845,242EE923,end_before_begin,"Saturday, February 22, 2020, 10:40:00 PM","Saturday, February 22, 2020, 12:40:00 AM"
+893,75F63F4C,end_before_begin,"Tuesday, January 28, 2020, 8:50:00 AM","Tuesday, January 28, 2020, 12:10:00 AM"
+894,DEB85825,end_before_begin,"Monday, January 27, 2020, 11:40:00 PM","Monday, January 27, 2020, 12:10:00 PM"
+905,37AF07B0,end_before_begin,"Wednesday, January 22, 2020, 5:20:00 PM","Wednesday, January 22, 2020, 4:20:00 PM"
+914,D124A9E9,end_before_begin,"Friday, January 17, 2020, 9:10:00 PM","Friday, January 17, 2020, 12:30:00 PM"
+934,4A9C54C4,end_before_begin,"Tuesday, January 7, 2020, 11:00:00 PM","Tuesday, January 7, 2020, 12:30:00 AM"
+941,608C671F,end_before_begin,"Monday, January 6, 2020, 11:40:00 AM","Monday, January 6, 2020, 2:30:00 AM"
+943,99CA9BE0,end_before_begin,"Sunday, January 5, 2020, 8:10:00 AM","Sunday, January 5, 2020, 12:40:00 AM"
+960,7B4340A6,end_before_begin,"Tuesday, December 17, 2019, 9:00:00 PM","Tuesday, December 17, 2019, 12:00:00 AM"
+971,249EDD03,end_before_begin,"Friday, December 13, 2019, 10:50:00 PM","Friday, December 13, 2019, 1:30:00 AM"
+972,CB474A35,end_before_begin,"Friday, December 13, 2019, 1:55:00 PM","Friday, December 13, 2019, 11:50:00 AM"
+982,296235AF,end_before_begin,"Monday, December 9, 2019, 5:38:00 PM","Monday, December 9, 2019, 12:30:00 AM"
+1026,75262D2B,end_before_begin,"Sunday, November 17, 2019, 10:46:00 AM","Sunday, November 17, 2019, 12:20:00 AM"
+1037,B464A1F9,end_before_begin,"Tuesday, November 12, 2019, 11:10:00 PM","Tuesday, November 12, 2019, 12:10:00 AM"
+1055,37F0E948,end_before_begin,"Thursday, November 7, 2019, 9:50:00 AM","Thursday, November 7, 2019, 12:00:00 AM"
+1152,57478DD2,end_before_begin,"Wednesday, September 18, 2019, 11:10:00 PM","Wednesday, September 18, 2019, 12:10:00 PM"
+1153,3E666770,end_before_begin,"Wednesday, September 18, 2019, 11:10:00 PM","Wednesday, September 18, 2019, 12:10:00 PM"
+1154,55C12C51,end_before_begin,"Wednesday, September 18, 2019, 11:10:00 PM","Wednesday, September 18, 2019, 12:10:00 PM"
+1228,ECB09176,end_before_begin,"Tuesday, August 20, 2019, 11:10:00 AM","Tuesday, August 20, 2019, 12:26:00 AM"
+1245,61494B14,end_before_begin,"Saturday, August 10, 2019, 4:20:00 PM","Friday, August 9, 2019, 5:40:00 PM"
+1246,8F973C7E,end_before_begin,"Sunday, August 11, 2019, 4:20:00 PM","Friday, August 9, 2019, 5:40:00 PM"
+1327,31CE2985,end_before_begin,"Saturday, May 4, 2019, 11:50:00 PM","Saturday, May 4, 2019, 2:00:00 AM"
+1357,205EB863,end_before_begin,"Wednesday, April 3, 2019, 7:50:00 AM","Wednesday, April 3, 2019, 12:00:00 AM"
+1358,9A6C027C,end_before_begin,"Wednesday, April 3, 2019, 7:50:00 AM","Wednesday, April 3, 2019, 12:00:00 AM"
+1359,3B0FCC27,end_before_begin,"Wednesday, April 3, 2019, 7:50:00 AM","Wednesday, April 3, 2019, 12:00:00 AM"
+1360,262D2AF1,end_before_begin,"Wednesday, April 3, 2019, 7:50:00 AM","Wednesday, April 3, 2019, 12:00:00 AM"
+1361,A2419DA1,end_before_begin,"Wednesday, April 3, 2019, 7:00:00 AM","Wednesday, April 3, 2019, 12:00:00 AM"
+1362,A2909928,end_before_begin,"Wednesday, April 3, 2019, 7:00:00 AM","Wednesday, April 3, 2019, 12:00:00 AM"
+1375,EB08F2CB,end_before_begin,"Sunday, March 10, 2019, 10:50:00 PM","Sunday, March 10, 2019, 12:05:00 PM"
+1511,2FCB9E17,end_unrecognized,"Saturday, June 2, 2018, 3:30 AM","Saturday June 2, 2018, 8:00 AM"
+1514,088D0B64,end_before_begin,"Saturday, June 9, 2018, 3:00 AM","Wednesday, June 6, 2018, 8:00 AM"
+1569,161,end_before_begin,"Friday, July 26, 2019, 11:00:00 PM","Tuesday, July 2, 2019, 12:00:00 AM"
+1594,816,end_before_begin,"Wednesday, March 4, 2020, 11:30:00 PM","Wednesday, March 4, 2020, 1:30:00 AM"
+1595,163,end_before_begin,"Thursday, March 5, 2020, 8:45:00 PM","Thursday, March 5, 2020, 12:45:00 AM"
+1609,2610,end_before_begin,"Tuesday, June 23, 2020, 10:15:00 PM","Tuesday, June 23, 2020, 12:45:00 AM"
+1618,1047,end_before_begin,"Monday, August 17, 2020, 11:30:00 PM","Monday, August 17, 2020, 1:45:00 AM"
+1659,1427,end_before_begin,"Thursday, February 11, 2021, 11:15:00 AM","Thursday, February 11, 2021, 12:45:00 AM"
+1671,2110,end_before_begin,"Friday, March 12, 2021, 10:40:00 AM","Friday, March 12, 2021, 12:40:00 AM"
+1699,2004,end_before_begin,"Tuesday, June 15, 2021, 11:23:00 AM","Tuesday, June 15, 2021, 1:15:00 AM"
+1703,1345,end_blank,"Thursday, May 21, 2020, 7:00:00 AM",

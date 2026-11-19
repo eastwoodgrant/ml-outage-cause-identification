@@ -1,0 +1,29 @@
+{
+  "canonical_sha256": "fc36de567f6f4592a5411ef3c4a88730b11eeb35f4b07050e50338536fa8a275",
+  "collector_sha256": "d175c07c40ebccc8d92533199a9640c9a7149e6b8a8faadcb91fa2744a262fd7",
+  "all_documentation_records": 7183,
+  "scheduled_records": 6916,
+  "blocked_records": 267,
+  "block_reasons": {
+    "unsupported_absolute_time_window": 170,
+    "unresolved_entity": 97
+  },
+  "window_basis_counts": {
+    "linked_ioda_absolute_window": 5429,
+    "legacy_study_utc_convention": 1487
+  },
+  "planned_unique_requests": 15642,
+  "sources": [
+    "bgp",
+    "ping-slash24",
+    "merit-nt"
+  ],
+  "time_policy": "Absolute linked context or legacy-supported UTC only; 7 days before and 2 days after.",
+  "chunk_policy": "Required UTC weeks coalesced into at most 28 days; context edges may have extra measurements.",
+  "maxPoints": 10000,
+  "minimum_request_pause_seconds": 1,
+  "maximum_attempts_per_request": 3,
+  "feature_engineering": false,
+  "event_alignment_verified": false,
+  "legacy_policy": "Attempt supported historical windows; empty pilot responses do not exclude individual records."
+}

@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/entities/query?entityType=region&limit=500&page=2",
+  "retrieved_at_utc": "2026-11-05T04:03:51.179725+00:00",
+  "http_status": 200,
+  "sha256": "61f8aa1f635f1184904b26a8c7a9d261a01d06ef9b9342f4426c6234e13815b9",
+  "bytes": 90460,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 05 Nov 2026 04:03:49 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

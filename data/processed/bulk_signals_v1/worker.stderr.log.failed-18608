@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\micha\OneDrive - Georgia Institute of Technology\Fall 2026\VIP 3602\Fall 2026\ml-outage-cause-identification\tools\bulk_collect_signals.py", line 278, in <module>
+    if args.run:run(args.repo.resolve(),args.max_requests,args.retry_failed)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\micha\OneDrive - Georgia Institute of Technology\Fall 2026\VIP 3602\Fall 2026\ml-outage-cause-identification\tools\bulk_collect_signals.py", line 258, in run
+    write_progress(output,ledger,requests,links,results,'running',started,completed)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\micha\OneDrive - Georgia Institute of Technology\Fall 2026\VIP 3602\Fall 2026\ml-outage-cause-identification\tools\bulk_collect_signals.py", line 176, in write_progress
+    atomic_json(output/'progress.json',progress)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\micha\OneDrive - Georgia Institute of Technology\Fall 2026\VIP 3602\Fall 2026\ml-outage-cause-identification\tools\bulk_collect_signals.py", line 163, in atomic_json
+    os.replace(temporary,path)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\micha\\OneDrive - Georgia Institute of Technology\\Fall 2026\\VIP 3602\\Fall 2026\\ml-outage-cause-identification\\data\\processed\\bulk_signals_v1\\progress.tmp' -> 'C:\\Users\\micha\\OneDrive - Georgia Institute of Technology\\Fall 2026\\VIP 3602\\Fall 2026\\ml-outage-cause-identification\\data\\processed\\bulk_signals_v1\\progress.json'

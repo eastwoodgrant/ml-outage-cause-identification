@@ -1,0 +1,273 @@
+event_id,source_record,country,entity_type,entity_code,datasource,status,requests,numeric_scalar_samples,structured_samples
+612072a4abaf-r4943,4943,India,asn,9830,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r4943,4943,India,asn,9830,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r4943,4943,India,asn,9830,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r4943,4943,India,asn,9830,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5155,5155,Iran,country,IR,gtr,covered,1,144,0
+612072a4abaf-r5155,5155,Iran,country,IR,mozilla,empty_response,1,0,0
+612072a4abaf-r5155,5155,Iran,country,IR,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5155,5155,Iran,country,IR,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5409,5409,Ukraine,region,4370,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5409,5409,Ukraine,region,4370,mozilla,empty_response,1,0,0
+612072a4abaf-r5409,5409,Ukraine,region,4370,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5409,5409,Ukraine,region,4370,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r2932,2932,Brazil,asn,11844,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r2932,2932,Brazil,asn,11844,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r2932,2932,Brazil,asn,11844,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r2932,2932,Brazil,asn,11844,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r2864,2864,Congo,country,CG,gtr,covered,1,144,0
+612072a4abaf-r2864,2864,Congo,country,CG,mozilla,empty_response,1,0,0
+612072a4abaf-r2864,2864,Congo,country,CG,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r2864,2864,Congo,country,CG,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r3307,3307,Venezuela,region,4486,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r3307,3307,Venezuela,region,4486,mozilla,empty_response,1,0,0
+612072a4abaf-r3307,3307,Venezuela,region,4486,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3307,3307,Venezuela,region,4486,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r358,358,Russian Federation,asn,34771,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r358,358,Russian Federation,asn,34771,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r358,358,Russian Federation,asn,34771,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r358,358,Russian Federation,asn,34771,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1228,1228,Syrian Arab Republic,country,SY,gtr,covered,1,144,0
+612072a4abaf-r1228,1228,Syrian Arab Republic,country,SY,mozilla,needs_schema_review,1,0,72
+612072a4abaf-r1228,1228,Syrian Arab Republic,country,SY,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r1228,1228,Syrian Arab Republic,country,SY,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r1302,1302,Myanmar,region,2760,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1302,1302,Myanmar,region,2760,mozilla,empty_response,1,0,0
+612072a4abaf-r1302,1302,Myanmar,region,2760,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r1302,1302,Myanmar,region,2760,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r4656,4656,Italy,asn,31319,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r4656,4656,Italy,asn,31319,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r4656,4656,Italy,asn,31319,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r4656,4656,Italy,asn,31319,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r4601,4601,Sudan,country,SD,gtr,covered,1,288,0
+612072a4abaf-r4601,4601,Sudan,country,SD,mozilla,empty_response,1,0,0
+612072a4abaf-r4601,4601,Sudan,country,SD,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r4601,4601,Sudan,country,SD,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5165,5165,Ghana,region,1476,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5165,5165,Ghana,region,1476,mozilla,empty_response,1,0,0
+612072a4abaf-r5165,5165,Ghana,region,1476,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5165,5165,Ghana,region,1476,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r4017,4017,Israel and the Occupied Territories,asn,378,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r4017,4017,Israel and the Occupied Territories,asn,378,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r4017,4017,Israel and the Occupied Territories,asn,378,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r4017,4017,Israel and the Occupied Territories,asn,378,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r3792,3792,Chad,country,TD,gtr,covered,1,144,0
+612072a4abaf-r3792,3792,Chad,country,TD,mozilla,empty_response,1,0,0
+612072a4abaf-r3792,3792,Chad,country,TD,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3792,3792,Chad,country,TD,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r4208,4208,Argentina,region,123,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r4208,4208,Argentina,region,123,mozilla,empty_response,1,0,0
+612072a4abaf-r4208,4208,Argentina,region,123,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r4208,4208,Argentina,region,123,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r2015,2015,Mexico,asn,16596,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r2015,2015,Mexico,asn,16596,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r2015,2015,Mexico,asn,16596,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r2015,2015,Mexico,asn,16596,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r219,219,Djibouti,country,DJ,gtr,covered,1,144,0
+612072a4abaf-r219,219,Djibouti,country,DJ,mozilla,needs_schema_review,1,0,72
+612072a4abaf-r219,219,Djibouti,country,DJ,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r219,219,Djibouti,country,DJ,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r1177,1177,Afghanistan,region,27,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1177,1177,Afghanistan,region,27,mozilla,needs_schema_review,1,0,72
+612072a4abaf-r1177,1177,Afghanistan,region,27,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r1177,1177,Afghanistan,region,27,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5284,5284,Burkina Faso,asn,37721,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5284,5284,Burkina Faso,asn,37721,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5284,5284,Burkina Faso,asn,37721,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5284,5284,Burkina Faso,asn,37721,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5243,5243,Somalia,country,SO,gtr,covered,1,144,0
+612072a4abaf-r5243,5243,Somalia,country,SO,mozilla,empty_response,1,0,0
+612072a4abaf-r5243,5243,Somalia,country,SO,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5243,5243,Somalia,country,SO,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5021,5021,Angola,region,47,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5021,5021,Angola,region,47,mozilla,empty_response,1,0,0
+612072a4abaf-r5021,5021,Angola,region,47,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5021,5021,Angola,region,47,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r4256,4256,United States of America (USA),asn,63956,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r4256,4256,United States of America (USA),asn,63956,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r4256,4256,United States of America (USA),asn,63956,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r4256,4256,United States of America (USA),asn,63956,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r3936,3936,Saint Martin,country,MF,gtr,empty_response,1,0,0
+612072a4abaf-r3936,3936,Saint Martin,country,MF,mozilla,empty_response,1,0,0
+612072a4abaf-r3936,3936,Saint Martin,country,MF,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3936,3936,Saint Martin,country,MF,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r3015,3015,Bosnia & Herzegovina,region,433,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r3015,3015,Bosnia & Herzegovina,region,433,mozilla,empty_response,1,0,0
+612072a4abaf-r3015,3015,Bosnia & Herzegovina,region,433,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3015,3015,Bosnia & Herzegovina,region,433,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r1036,1036,Nigeria,asn,16284,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1036,1036,Nigeria,asn,16284,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1036,1036,Nigeria,asn,16284,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1036,1036,Nigeria,asn,16284,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1806,1806,Syria,country,SY,gtr,covered,1,144,0
+612072a4abaf-r1806,1806,Syria,country,SY,mozilla,empty_response,1,0,0
+612072a4abaf-r1806,1806,Syria,country,SY,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r1806,1806,Syria,country,SY,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r854,854,Central African Republic,region,555,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r854,854,Central African Republic,region,555,mozilla,empty_response,1,0,0
+612072a4abaf-r854,854,Central African Republic,region,555,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r854,854,Central African Republic,region,555,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5210,5210,Spain,asn,57970,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5210,5210,Spain,asn,57970,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5210,5210,Spain,asn,57970,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5210,5210,Spain,asn,57970,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r4742,4742,Yemen,country,YE,gtr,covered,1,144,0
+612072a4abaf-r4742,4742,Yemen,country,YE,mozilla,empty_response,1,0,0
+612072a4abaf-r4742,4742,Yemen,country,YE,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r4742,4742,Yemen,country,YE,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5233,5233,Philippines,region,3201,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5233,5233,Philippines,region,3201,mozilla,empty_response,1,0,0
+612072a4abaf-r5233,5233,Philippines,region,3201,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5233,5233,Philippines,region,3201,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r3944,3944,Great Britain,asn,201106,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r3944,3944,Great Britain,asn,201106,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r3944,3944,Great Britain,asn,201106,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r3944,3944,Great Britain,asn,201106,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r2979,2979,Namibia,country,NA,gtr,covered,1,144,0
+612072a4abaf-r2979,2979,Namibia,country,NA,mozilla,empty_response,1,0,0
+612072a4abaf-r2979,2979,Namibia,country,NA,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r2979,2979,Namibia,country,NA,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r4253,4253,Macedonia,region,2654,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r4253,4253,Macedonia,region,2654,mozilla,empty_response,1,0,0
+612072a4abaf-r4253,4253,Macedonia,region,2654,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r4253,4253,Macedonia,region,2654,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r905,905,Myanmar/Burma,asn,133385,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r905,905,Myanmar/Burma,asn,133385,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r905,905,Myanmar/Burma,asn,133385,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r905,905,Myanmar/Burma,asn,133385,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r2254,2254,Sierra Leone,country,SL,gtr,covered,1,144,0
+612072a4abaf-r2254,2254,Sierra Leone,country,SL,mozilla,empty_response,1,0,0
+612072a4abaf-r2254,2254,Sierra Leone,country,SL,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r2254,2254,Sierra Leone,country,SL,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r1026,1026,Botswana,region,550,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1026,1026,Botswana,region,550,mozilla,empty_response,2,0,0
+612072a4abaf-r1026,1026,Botswana,region,550,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r1026,1026,Botswana,region,550,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r1069,1069,United States,asn,40281,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1069,1069,United States,asn,40281,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1069,1069,United States,asn,40281,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1069,1069,United States,asn,40281,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1072,1072,Mexico,asn,28378,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1072,1072,Mexico,asn,28378,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1072,1072,Mexico,asn,28378,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1072,1072,Mexico,asn,28378,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1073,1073,Russian Federation,asn,41268,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1073,1073,Russian Federation,asn,41268,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1073,1073,Russian Federation,asn,41268,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1073,1073,Russian Federation,asn,41268,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1268,1268,Cameroon,asn,30992,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1268,1268,Cameroon,asn,30992,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1268,1268,Cameroon,asn,30992,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1268,1268,Cameroon,asn,30992,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1355,1355,Romania,asn,33977,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1355,1355,Romania,asn,33977,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1355,1355,Romania,asn,33977,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1355,1355,Romania,asn,33977,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1480,1480,Poland,asn,197226,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1480,1480,Poland,asn,197226,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1480,1480,Poland,asn,197226,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1480,1480,Poland,asn,197226,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r1485,1485,Argentina,asn,28066,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r1485,1485,Argentina,asn,28066,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r1485,1485,Argentina,asn,28066,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r1485,1485,Argentina,asn,28066,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r2643,2643,Rwanda,asn,36890,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r2643,2643,Rwanda,asn,36890,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r2643,2643,Rwanda,asn,36890,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r2643,2643,Rwanda,asn,36890,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r2707,2707,Burundi,asn,37545,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r2707,2707,Burundi,asn,37545,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r2707,2707,Burundi,asn,37545,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r2707,2707,Burundi,asn,37545,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r3113,3113,Iran (Islamic Republic Of),region,1825,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r3113,3113,Iran (Islamic Republic Of),region,1825,mozilla,empty_response,1,0,0
+612072a4abaf-r3113,3113,Iran (Islamic Republic Of),region,1825,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3113,3113,Iran (Islamic Republic Of),region,1825,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r3114,3114,Iran (Islamic Republic Of),region,1822,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r3114,3114,Iran (Islamic Republic Of),region,1822,mozilla,empty_response,1,0,0
+612072a4abaf-r3114,3114,Iran (Islamic Republic Of),region,1822,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3114,3114,Iran (Islamic Republic Of),region,1822,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r3388,3388,Malawi,asn,37187,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r3388,3388,Malawi,asn,37187,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r3388,3388,Malawi,asn,37187,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r3388,3388,Malawi,asn,37187,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r3747,3747,Venezuela,region,4492,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r3747,3747,Venezuela,region,4492,mozilla,empty_response,1,0,0
+612072a4abaf-r3747,3747,Venezuela,region,4492,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3747,3747,Venezuela,region,4492,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r3840,3840,Equatorial Guinea,country,GQ,gtr,covered,1,144,0
+612072a4abaf-r3840,3840,Equatorial Guinea,country,GQ,mozilla,empty_response,1,0,0
+612072a4abaf-r3840,3840,Equatorial Guinea,country,GQ,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r3840,3840,Equatorial Guinea,country,GQ,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5056,5056,Indonesia,asn,4761,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5056,5056,Indonesia,asn,4761,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5056,5056,Indonesia,asn,4761,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5056,5056,Indonesia,asn,4761,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5286,5286,India,asn,131111,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5286,5286,India,asn,131111,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5286,5286,India,asn,131111,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5286,5286,India,asn,131111,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5287,5287,India,asn,17625,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5287,5287,India,asn,17625,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5287,5287,India,asn,17625,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5287,5287,India,asn,17625,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5288,5288,United States,asn,16495,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5288,5288,United States,asn,16495,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5288,5288,United States,asn,16495,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5288,5288,United States,asn,16495,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5291,5291,Iran (Islamic Republic Of),asn,25124,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5291,5291,Iran (Islamic Republic Of),asn,25124,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5291,5291,Iran (Islamic Republic Of),asn,25124,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5291,5291,Iran (Islamic Republic Of),asn,25124,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5292,5292,Brazil,asn,28287,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5292,5292,Brazil,asn,28287,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5292,5292,Brazil,asn,28287,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5292,5292,Brazil,asn,28287,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5293,5293,Brazil,asn,28287,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5293,5293,Brazil,asn,28287,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5293,5293,Brazil,asn,28287,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5293,5293,Brazil,asn,28287,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5294,5294,Argentina,asn,262159,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5294,5294,Argentina,asn,262159,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5294,5294,Argentina,asn,262159,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5294,5294,Argentina,asn,262159,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5295,5295,Cameroon,asn,36905,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5295,5295,Cameroon,asn,36905,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5295,5295,Cameroon,asn,36905,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5295,5295,Cameroon,asn,36905,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5296,5296,Ukraine,region,4374,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5296,5296,Ukraine,region,4374,mozilla,empty_response,1,0,0
+612072a4abaf-r5296,5296,Ukraine,region,4374,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5296,5296,Ukraine,region,4374,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5299,5299,Bulgaria,asn,34295,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5299,5299,Bulgaria,asn,34295,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5299,5299,Bulgaria,asn,34295,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5299,5299,Bulgaria,asn,34295,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5300,5300,Bulgaria,asn,34577,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5300,5300,Bulgaria,asn,34577,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5300,5300,Bulgaria,asn,34577,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5300,5300,Bulgaria,asn,34577,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5301,5301,Russian Federation,asn,28917,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5301,5301,Russian Federation,asn,28917,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5301,5301,Russian Federation,asn,28917,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5301,5301,Russian Federation,asn,28917,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5302,5302,China,asn,17775,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5302,5302,China,asn,17775,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5302,5302,China,asn,17775,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5302,5302,China,asn,17775,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5305,5305,Colombia,asn,26619,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5305,5305,Colombia,asn,26619,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5305,5305,Colombia,asn,26619,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5305,5305,Colombia,asn,26619,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5306,5306,Bangladesh,asn,38067,gtr,not_requested_scope_policy,0,0,0
+612072a4abaf-r5306,5306,Bangladesh,asn,38067,mozilla,not_requested_scope_policy,0,0,0
+612072a4abaf-r5306,5306,Bangladesh,asn,38067,upstream-delay-penult-asns,empty_response,1,0,0
+612072a4abaf-r5306,5306,Bangladesh,asn,38067,upstream-delay-penult-e2e-latency,empty_response,1,0,0
+612072a4abaf-r5307,5307,Papua New Guinea,country,PG,gtr,covered,1,240,0
+612072a4abaf-r5307,5307,Papua New Guinea,country,PG,mozilla,empty_response,1,0,0
+612072a4abaf-r5307,5307,Papua New Guinea,country,PG,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5307,5307,Papua New Guinea,country,PG,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0
+612072a4abaf-r5442,5442,South Sudan,country,SS,gtr,empty_response,1,0,0
+612072a4abaf-r5442,5442,South Sudan,country,SS,mozilla,empty_response,1,0,0
+612072a4abaf-r5442,5442,South Sudan,country,SS,upstream-delay-penult-asns,not_requested_scope_policy,0,0,0
+612072a4abaf-r5442,5442,South Sudan,country,SS,upstream-delay-penult-e2e-latency,not_requested_scope_policy,0,0,0

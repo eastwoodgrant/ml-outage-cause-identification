@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/datasources/",
+  "retrieved_at_utc": "2026-11-05T04:51:55.017346+00:00",
+  "http_status": 200,
+  "sha256": "3f9f359b7e6be278c26a30adee6514f71ffb577f15ff520752124cda29df765c",
+  "bytes": 1280,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 05 Nov 2026 04:51:53 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

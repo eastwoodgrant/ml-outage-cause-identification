@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/197226?datasource=upstream-delay-penult-asns&from=1719923576&maxPoints=10000&until=1720182776",
+  "retrieved_at_utc": "2026-11-05T04:53:18.933340+00:00",
+  "http_status": 200,
+  "sha256": "7b96fb2a8381d89942dbbd88a9a7c218869eb4224eb3bba032ce3c323435d546",
+  "bytes": 492,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 05 Nov 2026 04:53:17 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}

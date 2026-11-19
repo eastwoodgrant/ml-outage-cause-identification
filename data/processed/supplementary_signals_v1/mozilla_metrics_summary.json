@@ -1,0 +1,20 @@
+{
+  "city_count_sample_rows": 216,
+  "city_count_states": {
+    "null": 48,
+    "numeric": 168
+  },
+  "events_with_numeric_city_count": 3,
+  "all_metric_rows": 648,
+  "fields_exported": [
+    "city_count",
+    "proportion_timeout",
+    "proportion_unreachable"
+  ],
+  "proportion_scaling_verified": false,
+  "notes": [
+    "City counts are scalar extractions; values and nulls are not imputed or rescaled.",
+    "API datasource unit label Percentage is generic; city_count is not a percentage.",
+    "Proportion fields remain raw audit data, not clustering features."
+  ]
+}

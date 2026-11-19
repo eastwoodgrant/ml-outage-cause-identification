@@ -1,0 +1,7 @@
+{
+  "python": "C:\\Users\\micha\\anaconda3\\python.exe",
+  "stderr": "C:\\Users\\micha\\OneDrive - Georgia Institute of Technology\\Fall 2026\\VIP 3602\\Fall 2026\\ml-outage-cause-identification\\data\\processed\\bulk_signals_v1\\worker.stderr.log",
+  "stdout": "C:\\Users\\micha\\OneDrive - Georgia Institute of Technology\\Fall 2026\\VIP 3602\\Fall 2026\\ml-outage-cause-identification\\data\\processed\\bulk_signals_v1\\worker.stdout.log",
+  "purpose": "BGP/AP/IBR bulk measurements only; no features",
+  "worker_pid": 18608
+}

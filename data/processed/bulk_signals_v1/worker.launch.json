@@ -1,0 +1,7 @@
+{
+  "purpose": "Resume BGP/AP/IBR measurements with nonfatal status-file updates",
+  "stdout": "C:\\Users\\micha\\OneDrive - Georgia Institute of Technology\\Fall 2026\\VIP 3602\\Fall 2026\\ml-outage-cause-identification\\data\\processed\\bulk_signals_v1\\worker.stdout.log",
+  "resumed_from_requests": 276,
+  "stderr": "C:\\Users\\micha\\OneDrive - Georgia Institute of Technology\\Fall 2026\\VIP 3602\\Fall 2026\\ml-outage-cause-identification\\data\\processed\\bulk_signals_v1\\worker.stderr.log",
+  "worker_pid": 12308
+}

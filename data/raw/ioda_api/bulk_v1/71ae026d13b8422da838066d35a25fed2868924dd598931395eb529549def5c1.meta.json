@@ -1,0 +1,18 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/MN?datasource=bgp&from=1582761600&maxPoints=10000&until=1584576000",
+  "retrieved_at_utc": "2026-11-12T02:44:17.275701+00:00",
+  "http_status": 200,
+  "sha256": "67f5bb2e0b876790fbfa9604eae018c104a372d8b2877a6efc21a6eff5658bce",
+  "bytes": 446,
+  "headers": {
+    "Server": "nginx/1.18.0 (Ubuntu)",
+    "Date": "Thu, 12 Nov 2026 02:44:19 GMT",
+    "Content-Type": "application/json",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, private",
+    "Vary": "Accept-Encoding"
+  },
+  "attempts": 1,
+  "previous_failures": []
+}
