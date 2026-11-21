@@ -5,3 +5,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 data/cache/
+
+# Run artifacts from the bulk collector (lock files, logs of failed runs)
+*.lock
+*.failed-*

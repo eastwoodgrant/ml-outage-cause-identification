@@ -626,6 +626,22 @@ produced a "daily-recurring cluster" that was a **scaling artifact**, so don't p
     k = 2 country split is essentially "big drop vs. small drop" (245 / 237).
   - Michael's k rule is label-free, so it's fine. Only his exploratory high-k AMI table in the
     cause-validation notebook is optimistic.
+  - **Michael's follow-up notebooks (2026-11-19)** reach the same conclusion independently:
+    - `notebooks/IODA-linkage-feature-and-cause-comparison.ipynb`: Ward vs. complete × 7 vs.
+      11 features on the same 3,980 rows as 09. Stricter label-free cut rule: highest
+      silhouette among cuts with stability ≥ 0.5 and every cluster ≥ 2%. **Ward is
+      consistently more stable** (country 0.88–0.92 vs. 0.14–0.60 for complete). Exams and
+      cable cuts each concentrate in distinct clusters across configurations (reported with
+      distinct countries and country-days as independence checks).
+    - Same notebook, signals beyond timing (logistic, LOCO, 111 country-level outages, 29
+      countries): timing 0.890, timing + 7 signal features 0.852, **timing + cluster
+      indicator 0.928** (paired-difference CI includes 0). This **independently reproduces**
+      our ablation; the cluster indicator is a hint that clusters add signal, not a finding.
+    - `notebooks/IODA-seven-feature-Ward-complete-confirmed-causes.ipynb`: validates against
+      the 165 causes explicitly marked *Confirmed* (54 government-ordered, 42 exams, 20
+      cable-cut, 17 war, …), a stricter label than ours.
+  - **Method decision (pending team confirmation):** Ward as the main method, complete linkage
+    as a robustness check. Both analyses point there.
 - **Candidate unlabeled shutdowns:** the typical members of the partial-cut cluster include
   TD 2024-05-13 (03:00 local), NE 2023-05-16 and 2023-05-19 (03:00–04:00 local, same shape
   3 days apart) and SD 2023-06-20. **None has a KIO record within ±30 days**, and SD falls
@@ -670,8 +686,9 @@ the test country. 95% CIs resample countries.
 
 ### Open items
 
-- Michael: commit `outputs/build_ioda_features.py`. The raw bulk payloads can go on Drive if
-  they're too big for git. Without them the feature CSV can't be rebuilt.
+- Michael: commit `outputs/build_ioda_features.py`. The raw bulk payloads are committed as
+  of 2026-11-19 (`data/raw/ioda_api/bulk_v1/`, 216 MB), but without the script the feature
+  CSV still can't be rebuilt.
 - Agree on a validation protocol across both clustering approaches. `09_compare_protocols.py`
   implements one (label-free k, same rows, country-grouped CI), so start from its numbers.
 - More non-shutdown labels (2022+ IODA reports, Cloudflare Radar, which needs an API token).

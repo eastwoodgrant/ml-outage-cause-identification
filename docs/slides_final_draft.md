@@ -97,9 +97,10 @@ small ISP are comparable. Shape features were computed by Michael's collection p
 **Speaker notes:** The country-bootstrap CI is the important addition. Without it, a few
 countries with many labeled events make weak results look significant.
 
-**[TBD]** Present Ward only, or both methods? `results/protocol_comparison.md` puts them on the
-same rows and protocol: they agree on the main finding, and Ward is more stable (0.60–0.81 vs.
-0.42–0.49). Suggestion: Ward as the main method, complete linkage as a robustness check.
+**[TBD: confirm]** Ward as the main method, complete linkage as a robustness check. Both
+`results/protocol_comparison.md` and Michael's linkage-comparison notebook (stricter
+label-free cut rule, same 3,980 rows) find Ward more stable (country 0.88–0.92 vs. 0.14–0.60)
+with the same main finding.
 
 ---
 
@@ -166,6 +167,10 @@ SO 2024-08-19 cable cut, MW 2022-04-18 technical) next to the Syria and Iraq row
 
 **Visual (from repo):** `results/figures/slides/ablation_auc.png` (random forest, with
 country-resampled CIs). Use the chart *or* the table, not both.
+
+Optional extra line (Michael's notebook, same LOCO setup): timing + a *cluster indicator*
+reaches AUC 0.93 vs. 0.89 for timing alone. The difference's CI includes 0, so present it as
+"clusters may add a little", not as a result.
 
 **Speaker notes:** Best of logistic regression and random forest per cell (full table in
 `results/supervised_report.md`). The country-scope timing CI is [0.75, 0.98] from resampling
