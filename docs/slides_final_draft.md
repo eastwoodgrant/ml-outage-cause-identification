@@ -1,4 +1,9 @@
-# Slide content: final presentation (Dec 3), DRAFT for the Nov 19 session
+# Slide content: final presentation (Dec 3), DRAFT (superseded)
+
+> **Superseded on 2026-11-21 by `results/final_presentation.pptx`**, built by
+> `scripts/12_build_deck.py` (edit slide text and speaker notes there, then rebuild).
+> This file is kept for its history.
+
 
 **Status:** draft from the 2026-11-17 results (`NOTES.md` → "Results on documented outages").
 Michael and Grant should review it together on Nov 19. Plan to **freeze the numbers by
