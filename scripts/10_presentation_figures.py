@@ -162,14 +162,108 @@ def fig_eras(cl, pop):
     save(fig, "timing_by_era.png")
 
 
+def fig_pipeline(df, pop):
+    """System diagram: how the two workstreams and the scripts connect."""
+    from matplotlib.patches import FancyBboxPatch
+    lab = pop["label_shutdown"].dropna().astype(bool)
+    fig, ax = plt.subplots(figsize=(13, 5.6))
+    ax.set_xlim(0, 13)
+    ax.set_ylim(0, 5.6)
+    ax.axis("off")
+    ax.grid(False)
+
+    def box(x, y, w, h, title, body, edge):
+        ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.08",
+                                    fc=SURFACE, ec=edge, lw=1.6))
+        ax.text(x + 0.14, y + h - 0.2, title, fontsize=10, fontweight="bold", color=INK, va="top")
+        ax.text(x + 0.14, y + h - 0.52, body, fontsize=8.5, color=INK_2, va="top", linespacing=1.35)
+
+    def arrow(x0, y0, x1, y1):
+        ax.annotate("", xy=(x1, y1), xytext=(x0, y0),
+                    arrowprops=dict(arrowstyle="-|>", color=INK_2, lw=1.3, shrinkA=2, shrinkB=2))
+
+    ax.text(0.1, 5.35, "Measurements (Michael)", fontsize=11, fontweight="bold", color=BLUE)
+    ax.text(0.1, 2.0, "Labels and analysis (Grant)", fontsize=11, fontweight="bold", color=ORANGE)
+
+    src = pd.read_csv(ROOT / "data" / "raw" / "investigated_ioda" / "Investigated IODA outages - Combined.csv")
+    w, h = 2.35, 1.2
+    box(0.1, 3.9, w, h, "Documented outages", f"{len(src):,} investigated IODA\nrecords, 2018–2024", BLUE)
+    box(2.75, 3.9, w, h, "Metadata resolution", "country / region / ASN\nentities, UTC windows,\nduplicates  (tools/)", BLUE)
+    box(5.4, 3.9, w, h, "IODA API collection", "BGP · Active Probing · IBR\n7 days before, 2 after\n(tools/, cached)", BLUE)
+    box(8.05, 3.9, w, h, "Shape features", f"{len(df):,} observations, 2022+\ndrop · duration · recovery\n· BGP/AP overlap", BLUE)
+    for x in [2.45, 5.1, 7.75]:
+        arrow(x, 4.5, x + 0.3, 4.5)
+
+    box(0.1, 0.55, w, h, "Ground truth", "#KeepItOn 2018–25\nDestination Unreachable\n2018–21  (01–03)", ORANGE)
+    box(2.75, 0.55, w, h, "Labels + timing (04)", f"strict KIO rule, duplicates\n{int(lab.sum())} shutdown / {int((~lab).sum())} outage\nlocal hour · 24 h repeat", ORANGE)
+    box(5.4, 0.55, w, h, "Clustering (05, 09)", "Ward + complete linkage\nper scope; AMI with\ncountry-resampled CI", ORANGE)
+    box(8.05, 0.55, w, h, "Supervised (06, 08)", "timing vs. shape\nleave-one-country-out\n2018–21 → 2022+ transfer", ORANGE)
+    box(10.7, 2.15, 2.2, h, "Outputs", "reports, figures, signal\ntraces, demo\n(07, 10, 11)", INK_2)
+    for x in [2.45, 5.1]:
+        arrow(x, 1.15, x + 0.3, 1.15)
+    arrow(7.75, 1.15, 8.05, 1.15)
+    arrow(9.2, 3.9, 3.9, 1.75)    # features feed the labeling step
+    arrow(10.4, 4.3, 11.6, 3.35)  # features → outputs (traces)
+    arrow(10.4, 1.15, 11.6, 2.15)
+    ax.text(6.55, 3.0, "IODA-outage-features.csv\n(the shared contract)", fontsize=8.5, color=INK_2,
+            ha="right", va="center", style="italic")
+    save(fig, "pipeline.png")
+
+
+STYLE_EXAMPLES = ["612072a4abaf-r2368", "612072a4abaf-r3612", "612072a4abaf-r4699", "612072a4abaf-r895"]
+
+
+def fig_signatures(cl, sup):
+    """One labeled outage per country-scope signature, side by side (slide version of 07)."""
+    demo, plots = _load("demo", "11_demo.py"), _load("plots", "07_plot_cluster_examples.py")
+    obs, country = demo.build(cl, sup)
+    c = country.set_index("event_id")
+    counts = country.groupby("signature").agg(
+        n=("event_id", "size"),
+        shut=("label_shutdown", lambda s: int((s == True).sum())),
+        out=("label_shutdown", lambda s: int((s == False).sum())))
+    short = {"SY": "Syria", "IQ": "Iraq", "IR": "Iran", "SO": "Somalia", "EG": "Egypt"}
+    fig, axes = plt.subplots(1, 4, figsize=(15, 4.3), sharey=True)
+    for ax, e in zip(axes, STYLE_EXAMPLES):
+        row = c.loc[e]
+        sig = plots.series(row["country_code"], row["start_utc"], row["end_utc"])
+        for ds, (name, color) in {"bgp": ("BGP", BLUE), "ping-slash24": ("Active Probing", ORANGE)}.items():
+            s = sig.get(ds)
+            base = s[s.index < row["start_utc"]].median()
+            hours = (s.index - row["start_utc"]).total_seconds() / 3600
+            ax.plot(hours, 100 * s.to_numpy() / base, color=color, lw=2, label=name)
+        ax.axvspan(0, row["duration_h"], color="#ecebe7", zorder=0)
+        ax.set_xlim(-6, max(12, row["duration_h"] + 6))
+        ax.set_ylim(-5, 125)
+        k = counts.loc[row["signature"]]
+        cause = row["doc_cause"] if isinstance(row["doc_cause"], str) else row["kio_actual_cause"]
+        ax.set_title(row["signature"], fontsize=13, pad=22)
+        ax.text(0, 1.03, f"{int(k.n)} outages · labeled {int(k.shut)} / {int(k.out)}",
+                transform=ax.transAxes, fontsize=10, color=INK_2)
+        ax.set_xlabel(f"e.g. {short.get(row['country_code'], row['country_code'])} "
+                      f"{row['start_utc']:%Y-%m-%d} ({cause})", color=INK, fontsize=10)
+        ax.grid(axis="x", visible=False)
+        print(e, row["country_code"], row["signature"])
+    axes[0].set_ylabel("% of pre-event median")
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="upper right", ncols=2, fontsize=10, frameon=False, bbox_to_anchor=(1, 1.02))
+    fig.text(0.01, -0.03, "Grey band = documented outage window; x axis = hours from start. "
+             "\"labeled a / b\" = labeled shutdowns / ordinary outages in that cluster.",
+             fontsize=9.5, color=INK_2)
+    fig.tight_layout(rect=(0, 0, 1, 0.95), w_pad=2)
+    save(fig, "signatures.png")
+
+
 def main():
     cl = _load("cluster", "05_cluster.py")
     sup = _load("supervised", "06_supervised_baseline.py")
     df, pop = population(cl)
+    fig_pipeline(df, pop)
     fig_funnel(df, pop)
     fig_ami_by_k(cl, pop)
     fig_ablation(cl, sup, pop)
     fig_eras(cl, pop)
+    fig_signatures(cl, sup)
 
 
 if __name__ == "__main__":

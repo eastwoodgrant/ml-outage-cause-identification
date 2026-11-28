@@ -35,7 +35,9 @@ Run from the repo root, in order. IODA API responses are cached in `data/cache/`
 | Signal traces per cluster | `.venv/bin/python scripts/07_plot_cluster_examples.py` | `results/figures/cluster_examples_shape_country_*.png` (calls the IODA API; cached) |
 | 2018–21 timing baseline + transfer | `.venv/bin/python scripts/08_du_timing_baseline.py` | `results/timing_baseline_report.md` |
 | Ward vs. complete linkage, one protocol | `.venv/bin/python scripts/09_compare_protocols.py` | `results/protocol_comparison.md` |
-| Slide figures | `.venv/bin/python scripts/10_presentation_figures.py` | `results/figures/slides/*.png` |
+| Slide figures + system diagram | `.venv/bin/python scripts/10_presentation_figures.py` | `results/figures/slides/*.png` |
+| Demo (one outage) | `.venv/bin/python scripts/11_demo.py --country IQ --date 2023-06-21` (or `--slides`) | `results/figures/demo/<event_id>.png` |
+| Final presentation | `.venv/bin/python scripts/12_build_deck.py` | `results/final_presentation.pptx`, previews in `results/figures/deck_preview/` |
 
 Steps 04–06 and 08–10 only need the committed CSVs, so they run offline in a few minutes.
 Run 08 before 10.
