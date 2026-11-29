@@ -1,0 +1,8 @@
+feature,zero,hundred,negative,maximum,minimum
+bgp_relative_drop_pct,43,0,9,96.993904,-13.230769
+ap_relative_drop_pct,2,0,2,98.787062,-4.0
+bgp_deepest_sustained_drop_pct,3,0,4,97.512755,-3.362162
+ap_deepest_sustained_drop_pct,1,0,0,98.989218,0.0
+bgp_longest_drop_minutes,243,0,0,8375.0,0.0
+ap_longest_drop_minutes,4,9,0,8500.0,0.0
+bgp_ap_drop_overlap,253,0,0,1.0,0.0

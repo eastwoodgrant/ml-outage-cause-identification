@@ -1,0 +1,9 @@
+item,value
+rows,512
+countries,80
+start_min_utc,2022-02-16 18:25:00+00:00
+start_max_utc,2024-10-22 12:30:00+00:00
+confirmed,71
+confirmed_countries,30
+unknown,441
+country_day_proxies,463

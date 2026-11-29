@@ -1,0 +1,327 @@
+{
+  "date": "2026-11-29",
+  "method": "Individual inspection of all actual 1600x900 native PowerPoint exports after the final successful build",
+  "limitations": "Classroom projector readability and actual delivery time require team rehearsal.",
+  "slides": [
+    {
+      "index": 1,
+      "slide": "1",
+      "title": "Recurring Signatures in Internet Outages",
+      "file": "Slide1.PNG",
+      "sha256": "4b3964ba8f2a8358dc9c50912726d0d1e7e94d02e4b2739a1e1ecf3fc1117f31",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 2,
+      "slide": "2",
+      "title": "Research motivation and objective",
+      "file": "Slide2.PNG",
+      "sha256": "d944cf397a17d94b4008051b8c21925419f8d2ec072dafcb44e7e13638d35129",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 3,
+      "slide": "3",
+      "title": "Dataset construction",
+      "file": "Slide3.PNG",
+      "sha256": "855b473b7799600144a87dc35e45675493af8ea3766b84f4d9ec60b28cbbf5cb",
+      "status": "reviewed",
+      "same_render_as_preceding_version": false,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 4,
+      "slide": "4",
+      "title": "Historical labels and data quality",
+      "file": "Slide4.PNG",
+      "sha256": "78cb07fe1e16e68cfdad5f5b0c57ae9ff1c47e42015a049d0ee5755656ed5de5",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 5,
+      "slide": "5",
+      "title": "Feature engineering",
+      "file": "Slide5.PNG",
+      "sha256": "e5598bb64199a6269ccd05f8e39208eb85340bdee1e0da84fccc2e4f78b26efe",
+      "status": "reviewed",
+      "same_render_as_preceding_version": false,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 6,
+      "slide": "6",
+      "title": "Comparative clustering methodology",
+      "file": "Slide6.PNG",
+      "sha256": "484479599b300ac91c60761ac2362fd1ee6330684695bdacd2cc1fc779d44501",
+      "status": "reviewed",
+      "same_render_as_preceding_version": false,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 7,
+      "slide": "7",
+      "title": "Discovery of Cause-Associated Outage Groups",
+      "file": "Slide7.PNG",
+      "sha256": "867edd3c839c2647662c74e34c1cbda144e7a0bc0fb29768fcc7352522e6ac4a",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 8,
+      "slide": "8",
+      "title": "Recurring Network Signal Signatures",
+      "file": "Slide8.PNG",
+      "sha256": "b9d7d4541836e6261e1fb8f071aef1657123ff5f53e236dbe70e52205360642c",
+      "status": "reviewed",
+      "same_render_as_preceding_version": false,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 9,
+      "slide": "9",
+      "title": "Geographic Variation in Outage Behavior",
+      "file": "Slide9.PNG",
+      "sha256": "1c00745335c36f4203b80984ee5e42d2feae64ad72eb265f9495e87e334df245",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 10,
+      "slide": "10",
+      "title": "Cross-Algorithm Consistency of Outage Signatures",
+      "file": "Slide10.PNG",
+      "sha256": "eb5166d35c5930d7f5a320690cbcf8871ca2ebd1556737729f935db1ca381d92",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 11,
+      "slide": "11",
+      "title": "Country-held-out cause evaluation",
+      "file": "Slide11.PNG",
+      "sha256": "4ee98d4e78ca7a5b2f5e8e763357f52f2170b32772c486bcbf5644df5b2b3dd9",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 12,
+      "slide": "12",
+      "title": "Temporal Context and the Supervised Comparison",
+      "file": "Slide12.PNG",
+      "sha256": "049ec113f778532cd8c91ed5a67c260337b4dd1bf1b0c011073a406e47c2bcde",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 13,
+      "slide": "13",
+      "title": "Selective Cause Suggestions",
+      "file": "Slide13.PNG",
+      "sha256": "9367cc6174b04f61f942c663404ee3b9cbbfab35fd7698618c6227bc8ad37147",
+      "status": "reviewed",
+      "same_render_as_preceding_version": false,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 14,
+      "slide": "14",
+      "title": "Research limitations",
+      "file": "Slide14.PNG",
+      "sha256": "102586b92d6327b50f2e9cdb034dd82278c6041a6e185c105a85dd9a1116ba28",
+      "status": "reviewed",
+      "same_render_as_preceding_version": false,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 15,
+      "slide": "15",
+      "title": "Conclusions and Future Research",
+      "file": "Slide15.PNG",
+      "sha256": "c66c0646152a826a49ccecc57a03abb04998255bccedf64b3b2271854cf666b7",
+      "status": "reviewed",
+      "same_render_as_preceding_version": false,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 16,
+      "slide": "B1",
+      "title": "Exact cross-algorithm memberships",
+      "file": "Slide16.PNG",
+      "sha256": "d08abe3f307e0374e4fc5faae2dca5a50626b7dd234d2fe96701a3e6e16b8ccf",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 17,
+      "slide": "B2",
+      "title": "Cuts, internal metrics and model selection",
+      "file": "Slide17.PNG",
+      "sha256": "58e99deac63ea99d25d7d654bb5d5df8f6c93c4f118ae82f6dee912cbdcf4a9c",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 18,
+      "slide": "B3",
+      "title": "GMM covariance and membership confidence",
+      "file": "Slide18.PNG",
+      "sha256": "ee5cb2aca4dc38663699e2968ed486035b5d807bdc8e1d82b17a14a088ed093c",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 19,
+      "slide": "B4",
+      "title": "Cause-specific performance and abstentions",
+      "file": "Slide19.PNG",
+      "sha256": "34b23cc98369f572b2b7909e3b7abdabf93bc485fd1cb3816650a545fbb4fc5e",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 20,
+      "slide": "B5",
+      "title": "Detailed temporal ablation",
+      "file": "Slide20.PNG",
+      "sha256": "f33e61dd78c27f83164b8041508e430031323b777fec70c464c6cf442ed77c18",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 21,
+      "slide": "B6",
+      "title": "Complete-linkage neighboring cuts",
+      "file": "Slide21.PNG",
+      "sha256": "ce616fcefe3ae1fea18f912d158891b7d862fb8a35d5065ab95f8780a9809374",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 22,
+      "slide": "B7",
+      "title": "Additional traces and label coverage",
+      "file": "Slide22.PNG",
+      "sha256": "d1a759f3a2b4a0ec64d99ba5e023b20a2634673142ae4f7a3b912d9e9caddf1f",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 23,
+      "slide": "B8",
+      "title": "Complementary supervised shutdown comparison",
+      "file": "Slide23.PNG",
+      "sha256": "9b1ffb262a2cbb278a26b608edc6bf4d76ce13bad7f8f1f3f5922b1c6e3077b3",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 24,
+      "slide": "B9",
+      "title": "Complementary cross-era timing evaluation",
+      "file": "Slide24.PNG",
+      "sha256": "c14ca5aa43df2a61a59fbbc41ec518288a5c3f7deb1e73e24eb196156eb24fbf",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 25,
+      "slide": "B10",
+      "title": "KeepItOn matching audit",
+      "file": "Slide25.PNG",
+      "sha256": "b8080f1d839a4803a47038fe0d452c3f7aba04d6e75eb36106209b6d294fbf53",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 26,
+      "slide": "B11",
+      "title": "Geographic sensitivity and dependence",
+      "file": "Slide26.PNG",
+      "sha256": "a22587cf064c6c12184f176986366fe80087ee6e157082ae7af339e635a56340",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 27,
+      "slide": "B12",
+      "title": "AI use, implementation audit and corrected evaluation",
+      "file": "Slide27.PNG",
+      "sha256": "284f00c0517b1c3c02c476d7e096233f0ae8bf429c0007d6c5a75455925fcd96",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 28,
+      "slide": "B13",
+      "title": "Spring 2027: Independent Historical Validation",
+      "file": "Slide28.PNG",
+      "sha256": "0d87383b5ad4fc59b3c9c1b0d18bdf07d118e09ae754437e8f0aeae233176c54",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 29,
+      "slide": "B14",
+      "title": "Earlier Geographic Scope Comparison",
+      "file": "Slide29.PNG",
+      "sha256": "8487021063afe9003b6eb419b86bffc34c3b60334d653ac63d4cdf57604f980f",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 30,
+      "slide": "B15",
+      "title": "Complete / Timing: Cause Confusion Matrix",
+      "file": "Slide30.PNG",
+      "sha256": "e7b21df56747de89d16536a6253569613abf0c71bf8ced46d4dc33f3c6675f6f",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 31,
+      "slide": "B16",
+      "title": "Signal-Space Cut Diagnostics",
+      "file": "Slide31.PNG",
+      "sha256": "8bf66902c4bafbb73378c3323b729b6362061d5549127778f12c693bc5757035",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    },
+    {
+      "index": 32,
+      "slide": "B17",
+      "title": "Selective Suggestions: All Agreement Thresholds",
+      "file": "Slide32.PNG",
+      "sha256": "b4cde5d4e47678dff4401c80c5e05f74a047dac1baa109e8b4432197a733509b",
+      "status": "reviewed",
+      "same_render_as_preceding_version": true,
+      "findings": "Individually inspected at full resolution. No consequential clipping, overflow, unintended overlap, distortion, missing content or numbering issue observed."
+    }
+  ]
+}

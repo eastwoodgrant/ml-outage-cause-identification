@@ -1,0 +1,8 @@
+,exams,cable-cut,generic-technical,government-ordered,maintenance,power-outage,abstain
+exams,36,3,0,0,0,0,0
+cable-cut,4,9,0,0,0,0,1
+generic-technical,1,0,5,0,0,0,3
+government-ordered,0,0,2,0,0,0,2
+maintenance,2,0,1,0,0,0,0
+power-outage,0,1,0,0,0,0,1
+abstain,0,0,0,0,0,0,0

@@ -1,0 +1,105 @@
+{
+  "commit": "00d845112e357fb7d82c0b8492180a03c4dda35f",
+  "input_hashes": {
+    "data/processed/IODA-outage-features.csv": "57b32ed36326d1e3b14f8628030c2c129891c5a7b12b01824a1efaa7b9acccd2",
+    "data/processed/observations_labeled.csv": "8cfd6f5e9b1a76d0e73f02c7945a6ba7eb496a4d818a2d046e1d80b9611f8043",
+    "data/processed/IODA-seven-signal-timing-model.csv": "77983cc204c2a0ab4f3c580cbf125ff4cfa40d9b77492a22c6bbce701c3783f7",
+    "scripts/04_label_observations.py": "7a0c394102610d77c29f05d0df641f6e80a579b262e0507f428b62fd96290e49",
+    "scripts/05_cluster.py": "a72392eb55ae06e3176be5933bd421a84ba203fd245737b3da6e846576b790a3",
+    "scripts/09_compare_protocols.py": "6eedb233cf1440dc4c12741c25a99892e311f0dc1bc9c51fbd6147f1b8a2bbec"
+  },
+  "dependencies": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.1",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2",
+    "pytz": "2024.1",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.5.0",
+    "ipykernel": "6.30.1"
+  },
+  "python": "3.13.5",
+  "seeds": [
+    17,
+    41
+  ],
+  "n_source": 4915,
+  "n_country": 632,
+  "n_cohort": 512,
+  "excluded_signal": 119,
+  "excluded_time": 1,
+  "excluded_union": 120,
+  "confirmed": 71,
+  "cause_counts": {
+    "exams": 39,
+    "cable-cut": 14,
+    "generic-technical": 9,
+    "government-ordered": 4,
+    "maintenance": 3,
+    "power-outage": 2
+  },
+  "shutdown_counts": {
+    "NaN": 389,
+    "1.0": 92,
+    "0.0": 31
+  },
+  "ambiguous_timezones": 12,
+  "overlaps": 25,
+  "repeated_model_vectors": 8,
+  "local_hour_corrections": 4,
+  "subsamples": 5,
+  "gmm": {
+    "seeds": [
+      17,
+      41
+    ],
+    "n_init": 3,
+    "max_iter": 400,
+    "reg_covar": 1e-05,
+    "covariance_types": [
+      "diag",
+      "tied",
+      "full"
+    ]
+  },
+  "final_base_commit": "00d845112e357fb7d82c0b8492180a03c4dda35f",
+  "reference_hashes": {
+    "results/comparative_clustering/cohort.csv": "f0a994d87d366139eb99c44e766077fc05f587bf42453d8d405a6346f9583125",
+    "results/comparative_clustering/all_assignments.csv": "eafe13676be5539df54151de0f86ab81bff10bd1ee4c16bc2baf37fea3155b95",
+    "results/comparative_clustering/all_scores.csv": "91b0988bfec8c5375d1455870dee456df75dcdbed612c2fb2c1e3c6379cbcbfa",
+    "results/comparative_clustering/model_summary.csv": "8d951be7a027501da86daa529662e15f76cabf416f540ddd42ccf829f7288268",
+    "results/comparative_clustering/heldout_cause_assignments.csv": "c14947373e8f14edd0b025cea72a3d6dd72e760322c0a2e7aed4dc3ae978ce0d"
+  },
+  "reference_code_sha256": "feac195a49f4a0235558aadf4e89e2eb46a3a53d14869d815be770e40e563da2",
+  "final_code_hashes": {
+    "final_study.py": "2ba66610861055adc9957345201ee7eeb98a53deb3562a3f81c574f10e4ab1df",
+    "reproduce.py": "a36345a8f7ff81e91563d546d8fe28d0af46886eee45b206dad79cd7ce9e9815",
+    "supplementary.py": "4f52f7f1203d2485e02a1e779e08de7d7ca012e88e1352ef01bfbbfd162ffdca",
+    "validate_outputs.py": "8f2cf369c245d32b91ed1e66dd3989c1e000c67885688e10437a5f464141f8a2",
+    "write_summary.py": "662fe78aca133fabf15e3793fd1bf9cf8eb678b1bb2748e018c8ce91cabe8461"
+  },
+  "final_protocol": {
+    "k": 8,
+    "majority_ties": "abstain",
+    "selective_min_hits": 3,
+    "selective_min_purity": 0.7,
+    "accuracy_bootstrap_seed": 99,
+    "accuracy_bootstrap_replicates": 500,
+    "precision_bootstrap_seed": 83,
+    "precision_bootstrap_replicates": 300,
+    "heldout_gmm_seed": 17,
+    "heldout_gmm_n_init": 3
+  },
+  "notebook_hashes": {
+    "00_implementation_audit_and_data_verification.ipynb": "6f03e118ca7aebecc698c06f48fe367df3385d1efd9eae29797d06b09d970287",
+    "01_complete_heldout_model_evaluation.ipynb": "e2b472a0e6b2667b743ddc8d03e1bf1892345daed328d620c18d44fb9f878391",
+    "02_temporal_feature_ablation.ipynb": "f37c7f29a3e5d825785252e3d97523f5d8ec1d43939a2ab2435f5a0571656a30",
+    "03_outage_signature_characterization.ipynb": "bfd1e0c734736d2b312d88b35859289569c3247c8dea6fc3c7a925812b1523e1",
+    "04_cross_algorithm_membership_analysis.ipynb": "87782587dc8651338bca20d993e058368ab004c42afd4a2c2e1426972931ada4",
+    "05_selective_cause_inference.ipynb": "a633467aedf1919f3758d3cbd9791d2886216a0f5618c9396f5d76053b1e870d",
+    "06_final_results_and_research_conclusions.ipynb": "653f5065b8f2dda655f77ba5b680960c957da57582b6c6fdf44c45d5d5211782"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "branch": "main",
+  "head": "00d845112e357fb7d82c0b8492180a03c4dda35f",
+  "main_slides": 15,
+  "backup_slides": 17,
+  "estimated_delivery_seconds": 830,
+  "buffer_seconds": 70,
+  "delivery_is_rehearsed": false,
+  "proposed_presenter_seconds": {
+    "Michael": 425,
+    "Grant": 370,
+    "Both": 35
+  },
+  "passed_checks": 830,
+  "claim_records": 58,
+  "reviewed_actual_native_renders": 32,
+  "native_text_overflow_warnings": 0,
+  "pdf_pages": 32,
+  "embedded_notes": 32,
+  "all_research_reference_notes_delivery_focus_sources_roles_and_times_preserved": true,
+  "all_backup_content_preserved": true,
+  "native_evidence": {
+    "cohort_counts": [
+      7183,
+      4915,
+      632,
+      512,
+      71
+    ],
+    "selective_composition": [
+      6,
+      1,
+      66
+    ],
+    "selective_bar_total": 73
+  },
+  "artifacts": {
+    "docs/slides_final_draft.md": {
+      "sha256": "1a3e4203d1d312906d1f12fd3d20861d77aa63323d2674753530fd9f3b3debae",
+      "bytes": 100794
+    },
+    "scripts/12_build_deck.py": {
+      "sha256": "d1ca14eb7fd6ad7872b4e75cf7579c4e883b632aecd4391abedba7b2ce8de8e0",
+      "bytes": 6575
+    },
+    "results/final_presentation.pptx": {
+      "sha256": "9de3748d05df14ca6f1287d805d8211f8e86e52ac9031495424d351155b256e2",
+      "bytes": 2500997
+    },
+    "results/final_presentation_review.pdf": {
+      "sha256": "0d502f986579ac9f816051008e78f162d817f5b3e6e4c3fc771e93bbe7384760",
+      "bytes": 2063390
+    },
+    "results/final_presentation_claim_audit.md": {
+      "sha256": "c294e00f3648815187a42ce59aa7b80d2b67388a24bcea2d7e788dfcc9aa7ad3",
+      "bytes": 23356
+    },
+    "results/final_presentation_build_summary.md": {
+      "sha256": "0175ba984e2a97ddd734b0df1a55476819e577dff84e389b1474e96965cfd566",
+      "bytes": 5824
+    },
+    "results/archive/presentation_before_clarity_2026-11-29.zip": {
+      "sha256": "79cf342f3e898f6f5154e3c76f132da22379744f9911d71d838ba517e940ee34",
+      "bytes": 9086635
+    },
+    "scripts/presentation/audit_rebuild.py": {
+      "sha256": "4505cbf515ead0ee5fa63701c04e8937db7daaab9da698d522c28bed0fe420d3",
+      "bytes": 43793
+    },
+    "scripts/presentation/build_powerpoint.ps1": {
+      "sha256": "c15ebf65be38d053dee830ba927564439bbba3e66a6fc874aec15bc0c08b53fd",
+      "bytes": 19327
+    },
+    "scripts/presentation/clarity_assets.py": {
+      "sha256": "81589a99fc13d47ff9f9f6d185b8edaf69664b0f0507f333ceee59960128eb48",
+      "bytes": 2109
+    },
+    "scripts/presentation/deck_source.py": {
+      "sha256": "3568737b373991dc94401d736141ff708c3dc8728f9fbfb0f1eb7ac28358cebb",
+      "bytes": 2306
+    },
+    "scripts/presentation/polish_assets.py": {
+      "sha256": "8e39bd1a8b2f2f3b3b0ab2ea0f94370323bf5bee672a5d1fe4f30e2b035c2a79",
+      "bytes": 4175
+    },
+    "scripts/presentation/README.md": {
+      "sha256": "2a2b572a68f222c58d1bbbfc3452bb524e15fd8f38b18c2845cba81e41fb4307",
+      "bytes": 2193
+    },
+    "scripts/presentation/rebuild_assets.py": {
+      "sha256": "16cbbd07fa1dda525bcbfa42ed014f680bd842fe3b701c7cf1fe271e33b6910c",
+      "bytes": 18462
+    },
+    "scripts/presentation/refine_markdown.py": {
+      "sha256": "88ba75368299808a9c58868cbecf81942e2838a58d4c9d54e80be512f394c5ff",
+      "bytes": 29670
+    }
+  },
+  "reproduction": [
+    "python -X utf8 scripts/12_build_deck.py --figures",
+    "python -X utf8 scripts/presentation/audit_rebuild.py .",
+    "git diff --check"
+  ],
+  "repository_status": "M docs/slides_final_draft.md\n M results/final_presentation.pptx\n M scripts/12_build_deck.py\n?? docs/archive/\n?? notebooks/comparative_clustering/\n?? notebooks/final_clustering_evaluation/\n?? results/archive/\n?? results/comparative_clustering/\n?? results/figures/deck_preview_final/\n?? results/figures/final_presentation_updated/\n?? results/final_clustering_evaluation/\n?? results/final_presentation_build_summary.md\n?? results/final_presentation_claim_audit.md\n?? results/final_presentation_review.pdf\n?? scripts/archive/\n?? scripts/presentation/",
+  "whitespace_check": {
+    "returncode": 0,
+    "stderr": "warning: in the working copy of 'scripts/12_build_deck.py', LF will be replaced by CRLF the next time Git touches it"
+  },
+  "committed_by_this_task": false,
+  "pushed_by_this_task": false,
+  "scientific_scope": "Formatting and communication only; no fits, retrieval, experimental dataset or label changes",
+  "renderer": "Installed Microsoft PowerPoint, saved PPTX reopened for actual PNG/PDF export",
+  "archival_snapshot_members": 81,
+  "verification_records": [
+    "visual_review.json",
+    "native_layout_checks.json",
+    "presentation_qa_checks.csv",
+    "research_source_hashes.json",
+    "historical_copies.json"
+  ]
+}

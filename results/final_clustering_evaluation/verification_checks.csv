@@ -1,0 +1,142 @@
+check,passed
+"cohort unique, finite, fixed",True
+confirmed labels and Namibia preserved,True
+unchanged data/processed/IODA-outage-features.csv,True
+unchanged data/processed/observations_labeled.csv,True
+unchanged data/processed/IODA-seven-signal-timing-model.csv,True
+unchanged scripts/04_label_observations.py,True
+unchanged scripts/05_cluster.py,True
+unchanged scripts/09_compare_protocols.py,True
+unchanged results/comparative_clustering/cohort.csv,True
+unchanged results/comparative_clustering/all_assignments.csv,True
+unchanged results/comparative_clustering/all_scores.csv,True
+unchanged results/comparative_clustering/model_summary.csv,True
+unchanged results/comparative_clustering/heldout_cause_assignments.csv,True
+nine comparable configurations,True
+confusion denominator ward/signal,True
+cause support ward/signal,True
+confusion denominator ward/temporal,True
+cause support ward/temporal,True
+confusion denominator ward/combined,True
+cause support ward/combined,True
+confusion denominator complete/signal,True
+cause support complete/signal,True
+confusion denominator complete/temporal,True
+cause support complete/temporal,True
+confusion denominator complete/combined,True
+cause support complete/combined,True
+confusion denominator gmm/signal,True
+cause support gmm/signal,True
+confusion denominator gmm/temporal,True
+cause support gmm/temporal,True
+confusion denominator gmm/combined,True
+cause support gmm/combined,True
+36 prespecified selective comparisons,True
+selective counts descriptive/signal/exams/1,True
+selective precision descriptive/signal/exams/1,True
+selective counts descriptive/signal/cable-cut/1,True
+selective precision descriptive/signal/cable-cut/1,True
+selective counts descriptive/signal/exams/2,True
+selective precision descriptive/signal/exams/2,True
+selective counts descriptive/signal/cable-cut/2,True
+selective precision descriptive/signal/cable-cut/2,True
+selective counts descriptive/signal/exams/3,True
+selective precision descriptive/signal/exams/3,True
+selective counts descriptive/signal/cable-cut/3,True
+selective precision descriptive/signal/cable-cut/3,True
+selective counts descriptive/temporal/exams/1,True
+selective precision descriptive/temporal/exams/1,True
+selective counts descriptive/temporal/cable-cut/1,True
+selective precision descriptive/temporal/cable-cut/1,True
+selective counts descriptive/temporal/exams/2,True
+selective precision descriptive/temporal/exams/2,True
+selective counts descriptive/temporal/cable-cut/2,True
+selective precision descriptive/temporal/cable-cut/2,True
+selective counts descriptive/temporal/exams/3,True
+selective precision descriptive/temporal/exams/3,True
+selective counts descriptive/temporal/cable-cut/3,True
+undefined precision descriptive/temporal/cable-cut/3,True
+selective counts descriptive/combined/exams/1,True
+selective precision descriptive/combined/exams/1,True
+selective counts descriptive/combined/cable-cut/1,True
+selective precision descriptive/combined/cable-cut/1,True
+selective counts descriptive/combined/exams/2,True
+selective precision descriptive/combined/exams/2,True
+selective counts descriptive/combined/cable-cut/2,True
+selective precision descriptive/combined/cable-cut/2,True
+selective counts descriptive/combined/exams/3,True
+selective precision descriptive/combined/exams/3,True
+selective counts descriptive/combined/cable-cut/3,True
+undefined precision descriptive/combined/cable-cut/3,True
+selective counts heldout/signal/exams/1,True
+selective precision heldout/signal/exams/1,True
+selective counts heldout/signal/cable-cut/1,True
+selective precision heldout/signal/cable-cut/1,True
+selective counts heldout/signal/exams/2,True
+undefined precision heldout/signal/exams/2,True
+selective counts heldout/signal/cable-cut/2,True
+selective precision heldout/signal/cable-cut/2,True
+selective counts heldout/signal/exams/3,True
+undefined precision heldout/signal/exams/3,True
+selective counts heldout/signal/cable-cut/3,True
+undefined precision heldout/signal/cable-cut/3,True
+selective counts heldout/temporal/exams/1,True
+selective precision heldout/temporal/exams/1,True
+selective counts heldout/temporal/cable-cut/1,True
+selective precision heldout/temporal/cable-cut/1,True
+selective counts heldout/temporal/exams/2,True
+selective precision heldout/temporal/exams/2,True
+selective counts heldout/temporal/cable-cut/2,True
+selective precision heldout/temporal/cable-cut/2,True
+selective counts heldout/temporal/exams/3,True
+selective precision heldout/temporal/exams/3,True
+selective counts heldout/temporal/cable-cut/3,True
+undefined precision heldout/temporal/cable-cut/3,True
+selective counts heldout/combined/exams/1,True
+selective precision heldout/combined/exams/1,True
+selective counts heldout/combined/cable-cut/1,True
+selective precision heldout/combined/cable-cut/1,True
+selective counts heldout/combined/exams/2,True
+selective precision heldout/combined/exams/2,True
+selective counts heldout/combined/cable-cut/2,True
+selective precision heldout/combined/cable-cut/2,True
+selective counts heldout/combined/exams/3,True
+undefined precision heldout/combined/exams/3,True
+selective counts heldout/combined/cable-cut/3,True
+undefined precision heldout/combined/cable-cut/3,True
+candidate labels remain unknown,True
+all-cluster accounting,True
+exact membership overlap signal/exams/ward/complete,True
+exact membership overlap signal/exams/ward/gmm,True
+exact membership overlap signal/exams/complete/gmm,True
+exact membership overlap signal/cable-cut/ward/complete,True
+exact membership overlap signal/cable-cut/ward/gmm,True
+exact membership overlap signal/cable-cut/complete/gmm,True
+exact membership overlap temporal/exams/ward/complete,True
+exact membership overlap temporal/exams/ward/gmm,True
+exact membership overlap temporal/exams/complete/gmm,True
+exact membership overlap temporal/cable-cut/ward/complete,True
+exact membership overlap temporal/cable-cut/ward/gmm,True
+exact membership overlap temporal/cable-cut/complete/gmm,True
+exact membership overlap combined/exams/ward/complete,True
+exact membership overlap combined/exams/ward/gmm,True
+exact membership overlap combined/exams/complete/gmm,True
+exact membership overlap combined/cable-cut/ward/complete,True
+exact membership overlap combined/cable-cut/ward/gmm,True
+exact membership overlap combined/cable-cut/complete/gmm,True
+complete elapsed-time grid,True
+diverse representative dates,True
+code hash final_study.py,True
+code hash reproduce.py,True
+code hash supplementary.py,True
+code hash validate_outputs.py,True
+code hash write_summary.py,True
+seven notebooks,True
+executed 00_implementation_audit_and_data_verification.ipynb,True
+executed 01_complete_heldout_model_evaluation.ipynb,True
+executed 02_temporal_feature_ablation.ipynb,True
+executed 03_outage_signature_characterization.ipynb,True
+executed 04_cross_algorithm_membership_analysis.ipynb,True
+executed 05_selective_cause_inference.ipynb,True
+executed 06_final_results_and_research_conclusions.ipynb,True
+report sections A through M,True

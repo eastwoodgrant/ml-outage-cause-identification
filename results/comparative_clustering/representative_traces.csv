@@ -1,0 +1,13 @@
+algorithm,event_id,cause,country,signal,returned_samples
+complete,612072a4abaf-r2369,exams,SY,bgp,91
+complete,612072a4abaf-r2369,exams,SY,ping-slash24,45
+complete,612072a4abaf-r3856,cable-cut,EG,bgp,93
+complete,612072a4abaf-r3856,cable-cut,EG,ping-slash24,47
+gmm,612072a4abaf-r3648,exams,SY,bgp,92
+gmm,612072a4abaf-r3648,exams,SY,ping-slash24,46
+gmm,612072a4abaf-r3856,cable-cut,EG,bgp,93
+gmm,612072a4abaf-r3856,cable-cut,EG,ping-slash24,47
+ward,612072a4abaf-r2369,exams,SY,bgp,91
+ward,612072a4abaf-r2369,exams,SY,ping-slash24,45
+ward,612072a4abaf-r3856,cable-cut,EG,bgp,93
+ward,612072a4abaf-r3856,cable-cut,EG,ping-slash24,47

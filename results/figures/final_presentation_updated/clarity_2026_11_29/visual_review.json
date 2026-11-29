@@ -1,0 +1,327 @@
+{
+  "date": "2026-11-29",
+  "method": "Individual inspection of all 32 native 1600x900 renders; final table correction re-inspected; all final render hashes unchanged after restoring backup notes",
+  "limitations": "Spoken timing and classroom projection require rehearsal.",
+  "slides": [
+    {
+      "index": 1,
+      "slide": "1",
+      "title": "Recurring Signatures in Internet Outages",
+      "file": "Slide1.PNG",
+      "sha256": "817f6b396a9b17f4568617a77853bd03ea3382c1a88bda474fb5bc3cd7ffca7d",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 2,
+      "slide": "2",
+      "title": "Research question",
+      "file": "Slide2.PNG",
+      "sha256": "9c2afd7a86e293aa856c10e6f863c41972f6edb34571a82227ee9cd3661b5ff5",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 3,
+      "slide": "3",
+      "title": "Constructing the outage dataset",
+      "file": "Slide3.PNG",
+      "sha256": "4f7b3d723299e74c6c68a34b21af2fa43244df992f5457d6ccdc9f99ab69ce11",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 4,
+      "slide": "4",
+      "title": "Named causes and shutdown labels",
+      "file": "Slide4.PNG",
+      "sha256": "cbfdec26490206b527d60a184877e344334e9b01c5c1f9e32049e1e9807792c4",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 5,
+      "slide": "5",
+      "title": "Features that describe outage behavior",
+      "file": "Slide5.PNG",
+      "sha256": "ecc421e40bc1204e3029512efcab72619735e3f44875c4ad5440da3887b24658",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 6,
+      "slide": "6",
+      "title": "Clustering and country-held-out testing",
+      "file": "Slide6.PNG",
+      "sha256": "7adbcf274b8cbd8f686f052aca4a6e732f908bd6fe209218e7318d471e0c86f3",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 7,
+      "slide": "7",
+      "title": "Candidate outage signatures",
+      "file": "Slide7.PNG",
+      "sha256": "3b27b9fa040434a421c62ece5fcc318943eaf2060d3ed7f04ed3516dd5bbf802",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 8,
+      "slide": "8",
+      "title": "Signal patterns associated with known causes",
+      "file": "Slide8.PNG",
+      "sha256": "21ddfa5c445026aa3069a6bdc4209c599e66bf48eaf1daee72a87a8a5e7721dc",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 9,
+      "slide": "9",
+      "title": "Geographic variation in exam shutdowns",
+      "file": "Slide9.PNG",
+      "sha256": "599441da3c882a4d8b109ca3a6746503f52fb146feeec2aa13616f514b211192",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 10,
+      "slide": "10",
+      "title": "Agreement across clustering methods",
+      "file": "Slide10.PNG",
+      "sha256": "62b1c3b7dc77c6387e42898a0bb37f66b400e5d33b66cb9b9ffe7541ab146a26",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 11,
+      "slide": "11",
+      "title": "Cause assignment in unseen countries",
+      "file": "Slide11.PNG",
+      "sha256": "4415911d939152680c8a4cc9b7864a7bbe887645d342b15fbf81c264683b800a",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 12,
+      "slide": "12",
+      "title": "Timing and the earlier supervised study",
+      "file": "Slide12.PNG",
+      "sha256": "b61720f9f0843a7860784c73ebca870d843827b402a7fd00f891c586b080272c",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 13,
+      "slide": "13",
+      "title": "Selective cable-cut suggestions",
+      "file": "Slide13.PNG",
+      "sha256": "2b6456ad3edb91c210f001c6c3fb10d78290d69331f859bc24dc5fdb44ffbee6",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 14,
+      "slide": "14",
+      "title": "Limits of cause attribution",
+      "file": "Slide14.PNG",
+      "sha256": "29d58d469f769bb3f4f9f4335e7c0b421f2326319411e3cbca38cac26e550456",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 15,
+      "slide": "15",
+      "title": "Conclusions and next study",
+      "file": "Slide15.PNG",
+      "sha256": "c42240050829a6d4219833d3c737c0b0d643e306acd1fb6515363677f4622470",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 16,
+      "slide": "B1",
+      "title": "Exact cross-algorithm memberships",
+      "file": "Slide16.PNG",
+      "sha256": "de63ed88b0b2ad046185cb3986aee049a4e3e6db7922c064a639f6b03d4c6330",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 17,
+      "slide": "B2",
+      "title": "Cuts, internal metrics and model selection",
+      "file": "Slide17.PNG",
+      "sha256": "4050c4f5a13fd4eda5d7b470fc8b2b3014e4f0b17d4e23cd7b497216d6fbb502",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 18,
+      "slide": "B3",
+      "title": "GMM covariance and membership confidence",
+      "file": "Slide18.PNG",
+      "sha256": "c06c734228a3698eba09816b7a61400be3a5f15576265503b493a6399a44c959",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 19,
+      "slide": "B4",
+      "title": "Cause-specific performance and abstentions",
+      "file": "Slide19.PNG",
+      "sha256": "2d526cfc3c8d1969c5e443c305bcc4db33126c764a481e32e684be052e5a3d6b",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 20,
+      "slide": "B5",
+      "title": "Detailed temporal ablation",
+      "file": "Slide20.PNG",
+      "sha256": "86cbc26f8c921d908bf1df64f9390354b3e2c52386b9a88ddc820f7a81883225",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 21,
+      "slide": "B6",
+      "title": "Complete-linkage neighboring cuts",
+      "file": "Slide21.PNG",
+      "sha256": "5d4b78459553eff05e066d9eb31a7cf90faf8d496956b18b1ab407c90185ec07",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 22,
+      "slide": "B7",
+      "title": "Additional traces and label coverage",
+      "file": "Slide22.PNG",
+      "sha256": "d358288883112ae38cc113d151b1047e28b49a9b3b4735bf0f57b8e96d447a37",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 23,
+      "slide": "B8",
+      "title": "Complementary supervised shutdown comparison",
+      "file": "Slide23.PNG",
+      "sha256": "6a028919a22dd9d2ed4786c54958764a814b118e37ed9181c443849e19d578ca",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 24,
+      "slide": "B9",
+      "title": "Complementary cross-era timing evaluation",
+      "file": "Slide24.PNG",
+      "sha256": "e46a4fa74d2ecb697b7789bacc5710afa2771e3ec6ae0a11150823a27f14ab51",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 25,
+      "slide": "B10",
+      "title": "KeepItOn matching audit",
+      "file": "Slide25.PNG",
+      "sha256": "115350e8daceb4767939ba4ccdc5ea3ed7c7995201b52f48d8318f5f58a3f64b",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 26,
+      "slide": "B11",
+      "title": "Geographic sensitivity and dependence",
+      "file": "Slide26.PNG",
+      "sha256": "999fda52f2ed68df3025e6af8813ecd1e960096c7171d097ac9e375b61e143a4",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 27,
+      "slide": "B12",
+      "title": "AI use, implementation audit and corrected evaluation",
+      "file": "Slide27.PNG",
+      "sha256": "b55b5b13ba45ca59a7ec67db3e970c243f518ad26978b06d47e4b42cd4be197d",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 28,
+      "slide": "B13",
+      "title": "Spring 2027: Independent Historical Validation",
+      "file": "Slide28.PNG",
+      "sha256": "825d4ca74ae7bcce24adb5dc04d184fb865f3c81b6b218317fc14b84ecb00575",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 29,
+      "slide": "B14",
+      "title": "Earlier Geographic Scope Comparison",
+      "file": "Slide29.PNG",
+      "sha256": "f9d2ab92c17effdf46c5f6512362a4713ee603f00fb34e5c58e1ae978fca1397",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 30,
+      "slide": "B15",
+      "title": "Complete / Timing: Cause Confusion Matrix",
+      "file": "Slide30.PNG",
+      "sha256": "6031ee4be88096c9b477f82b0d0e3967b554f84d657e025354c3df8ca9f3b3c3",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 31,
+      "slide": "B16",
+      "title": "Signal-Space Cut Diagnostics",
+      "file": "Slide31.PNG",
+      "sha256": "7ce804016e32ecbac9ee6ed68015937fc66b921d80306060a3efcd94bab3843a",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    },
+    {
+      "index": 32,
+      "slide": "B17",
+      "title": "Selective Suggestions: All Agreement Thresholds",
+      "file": "Slide32.PNG",
+      "sha256": "3c231eb2dd48d58541c0f0ae5e33fddac999a0d255a87c6f694ed67fcc8a5f34",
+      "status": "reviewed",
+      "review": "Individually inspected final render is byte-identical after the notes-only preservation correction",
+      "findings": "No consequential clipping, overflow, broken words, distortion or unintended overlap observed."
+    }
+  ]
+}

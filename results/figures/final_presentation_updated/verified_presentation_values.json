@@ -1,0 +1,89 @@
+{
+  "funnel": [
+    7183,
+    4915,
+    632,
+    512,
+    71
+  ],
+  "causes": {
+    "exams": 39,
+    "cable-cut": 14,
+    "generic-technical": 9,
+    "government-ordered": 4,
+    "maintenance": 3,
+    "power-outage": 2
+  },
+  "earlier_scope": {
+    "shape_country": [
+      {
+        "k": 3,
+        "ami_strict": 0.146
+      },
+      {
+        "k": 4,
+        "ami_strict": 0.146
+      },
+      {
+        "k": 5,
+        "ami_strict": 0.146
+      },
+      {
+        "k": 6,
+        "ami_strict": 0.138
+      },
+      {
+        "k": 7,
+        "ami_strict": 0.175
+      },
+      {
+        "k": 8,
+        "ami_strict": 0.195
+      }
+    ],
+    "shape_all": [
+      {
+        "k": 3,
+        "ami_strict": 0.037
+      },
+      {
+        "k": 4,
+        "ami_strict": 0.034
+      },
+      {
+        "k": 5,
+        "ami_strict": 0.034
+      },
+      {
+        "k": 6,
+        "ami_strict": 0.041
+      },
+      {
+        "k": 7,
+        "ami_strict": 0.046
+      },
+      {
+        "k": 8,
+        "ami_strict": 0.046
+      }
+    ]
+  },
+  "main_seconds": [
+    20,
+    55,
+    65,
+    60,
+    60,
+    70,
+    45,
+    65,
+    65,
+    70,
+    85,
+    55,
+    80,
+    60,
+    45
+  ],
+  "original_draft_sha256": "118f375b304cce5793ee433fc4e33dfd27bbf488506088518fc4165e0ef1ce9b"
+}

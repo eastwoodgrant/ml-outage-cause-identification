@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-28",
+  "timezone": "America/New_York",
+  "branch": "main",
+  "head": "00d845112e357fb7d82c0b8492180a03c4dda35f",
+  "main_slides": 15,
+  "backup_slides": 17,
+  "estimated_main_seconds": 830,
+  "timing_is_rehearsed": false,
+  "passed_checks": 611,
+  "claim_records": 54,
+  "reviewed_render_count": 32,
+  "native_text_overflow_warnings": 0,
+  "generated_files": {
+    "docs/slides_final_draft.md": {
+      "sha256": "fbefa8108ecff096b4803b438bcb6503182516eb82cbfa4aea3b70c654492719",
+      "bytes": 96643
+    },
+    "results/final_presentation.pptx": {
+      "sha256": "f0894a9d1ff212a32df18772e13e647024d5d38a6c3d7319ef62bd4bd03a5a99",
+      "bytes": 2675436
+    },
+    "results/final_presentation_review.pdf": {
+      "sha256": "8685a818d283462d1836f04b4fb58d2e488b4d486206b671c98b4d962e209e8c",
+      "bytes": 2193668
+    },
+    "results/final_presentation_claim_audit.md": {
+      "sha256": "be3c76bcdc59e1961d01d990236aa2554a4e23b707167adf6936eddab9ff5d4c",
+      "bytes": 21236
+    },
+    "results/final_presentation_build_summary.md": {
+      "sha256": "f15623f348b6233917b9d1c9b2ccc0ee18e9f3e0a070803cdb759c2b0de3caba",
+      "bytes": 8328
+    },
+    "scripts/12_build_deck.py": {
+      "sha256": "60609f022fb6578143ad44d5d9b236221b4fa103d0a0d78cda33aa28f739c6b5",
+      "bytes": 5022
+    },
+    "scripts/presentation/audit_rebuild.py": {
+      "sha256": "4054b61ada0f351e5c9a52fe099d1fee12f77d9a41ad58d9f8fed9b7a3159c26",
+      "bytes": 36663
+    },
+    "scripts/presentation/build_powerpoint.ps1": {
+      "sha256": "89645d700dc14b524cdf975bb70c8c22e88344f926dd8e3ee722915e33ee309f",
+      "bytes": 12911
+    },
+    "scripts/presentation/deck_source.py": {
+      "sha256": "3568737b373991dc94401d736141ff708c3dc8728f9fbfb0f1eb7ac28358cebb",
+      "bytes": 2306
+    },
+    "scripts/presentation/README.md": {
+      "sha256": "469334993dc7e6a564468fae8adb5c16639d016111c60c9c7a2b47595763ab2a",
+      "bytes": 3693
+    },
+    "scripts/presentation/rebuild_assets.py": {
+      "sha256": "16cbbd07fa1dda525bcbfa42ed014f680bd842fe3b701c7cf1fe271e33b6910c",
+      "bytes": 18462
+    },
+    "scripts/presentation/refine_markdown.py": {
+      "sha256": "88ba75368299808a9c58868cbecf81942e2838a58d4c9d54e80be512f394c5ff",
+      "bytes": 29670
+    }
+  },
+  "commands": [
+    "python scripts/12_build_deck.py --figures",
+    "python scripts/presentation/audit_rebuild.py .",
+    "git diff --check",
+    "git status --short --untracked-files=normal",
+    "git rev-parse HEAD"
+  ],
+  "whitespace_check": {
+    "returncode": 0,
+    "stderr": "warning: in the working copy of 'scripts/12_build_deck.py', LF will be replaced by CRLF the next time Git touches it"
+  },
+  "repository_status": "M docs/slides_final_draft.md\n M results/final_presentation.pptx\n M scripts/12_build_deck.py\n?? docs/archive/\n?? notebooks/comparative_clustering/\n?? notebooks/final_clustering_evaluation/\n?? results/archive/\n?? results/comparative_clustering/\n?? results/figures/deck_preview_final/\n?? results/figures/final_presentation_updated/\n?? results/final_clustering_evaluation/\n?? results/final_presentation_build_summary.md\n?? results/final_presentation_claim_audit.md\n?? results/final_presentation_review.pdf\n?? scripts/archive/\n?? scripts/presentation/",
+  "committed_by_this_task": false,
+  "pushed_by_this_task": false,
+  "scientific_scope": "Existing saved research outputs only; no fitting, retrieval, new labels or historical investigations",
+  "renderer": "Installed Microsoft PowerPoint: reopen saved PPTX, native PNG export at 1600x900 and native PDF export",
+  "pdf_pages": 32,
+  "notes_embedded": 32,
+  "editable_evidence_tables": [
+    10,
+    11,
+    17,
+    32
+  ],
+  "preservation": "historical_copies.json and research_source_hashes.json independently checked by audit",
+  "visual_review": "visual_review.json; all 32 reviewed final render hashes verified by audit"
+}

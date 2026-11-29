@@ -1,0 +1,65 @@
+{
+  "commit": "00d845112e357fb7d82c0b8492180a03c4dda35f",
+  "input_hashes": {
+    "data/processed/IODA-outage-features.csv": "57b32ed36326d1e3b14f8628030c2c129891c5a7b12b01824a1efaa7b9acccd2",
+    "data/processed/observations_labeled.csv": "8cfd6f5e9b1a76d0e73f02c7945a6ba7eb496a4d818a2d046e1d80b9611f8043",
+    "data/processed/IODA-seven-signal-timing-model.csv": "77983cc204c2a0ab4f3c580cbf125ff4cfa40d9b77492a22c6bbce701c3783f7",
+    "scripts/04_label_observations.py": "7a0c394102610d77c29f05d0df641f6e80a579b262e0507f428b62fd96290e49",
+    "scripts/05_cluster.py": "a72392eb55ae06e3176be5933bd421a84ba203fd245737b3da6e846576b790a3",
+    "scripts/09_compare_protocols.py": "6eedb233cf1440dc4c12741c25a99892e311f0dc1bc9c51fbd6147f1b8a2bbec"
+  },
+  "dependencies": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.1",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2",
+    "pytz": "2024.1"
+  },
+  "python": "3.13.5",
+  "seeds": [
+    17,
+    41
+  ],
+  "n_source": 4915,
+  "n_country": 632,
+  "n_cohort": 512,
+  "excluded_signal": 119,
+  "excluded_time": 1,
+  "excluded_union": 120,
+  "confirmed": 71,
+  "cause_counts": {
+    "exams": 39,
+    "cable-cut": 14,
+    "generic-technical": 9,
+    "government-ordered": 4,
+    "maintenance": 3,
+    "power-outage": 2
+  },
+  "shutdown_counts": {
+    "NaN": 389,
+    "1.0": 92,
+    "0.0": 31
+  },
+  "ambiguous_timezones": 12,
+  "overlaps": 25,
+  "repeated_model_vectors": 8,
+  "local_hour_corrections": 4,
+  "subsamples": 5,
+  "gmm": {
+    "seeds": [
+      17,
+      41
+    ],
+    "n_init": 3,
+    "max_iter": 400,
+    "reg_covar": 1e-05,
+    "covariance_types": [
+      "diag",
+      "tied",
+      "full"
+    ]
+  }
+}

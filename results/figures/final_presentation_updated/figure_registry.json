@@ -1,0 +1,87 @@
+[
+  {
+    "file": "dataset_funnel.png",
+    "source": "raw documentation; IODA-outage-features.csv; comparative_clustering/cohort.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "label_coverage.png",
+    "source": "comparative_clustering/cohort.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "seven_feature_illustration.png",
+    "source": "docs/outage-feature-dataset.md",
+    "kind": "Conceptual illustration, not observed data"
+  },
+  {
+    "file": "experiment_matrix.png",
+    "source": "final_clustering_evaluation/evaluation.csv; final_study.py",
+    "kind": "Methodological diagram"
+  },
+  {
+    "file": "earlier_scope_comparison.png",
+    "source": "results/clustering_report.md: shape_country and shape_all",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "complete_eight_cluster_tree.png",
+    "source": "comparative_clustering/models/complete_signal_tree.joblib; final_clustering_evaluation/branch_characterization.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "confirmed_aggregate_traces.png",
+    "source": "final_clustering_evaluation/aggregate_traces.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "geographic_examples.png",
+    "source": "final_clustering_evaluation/trace_representatives.csv; aligned_signal_measurements.csv; comparative_clustering/cohort.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "four_country_cable_examples.png",
+    "source": "final_clustering_evaluation/trace_representatives.csv; aligned_signal_measurements.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "signal_membership_overlap.png",
+    "source": "final_clustering_evaluation/membership_overlap.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "corrected_heldout_comparison.png",
+    "source": "final_clustering_evaluation/evaluation.csv; majority_baseline.csv; heldout_predictions.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "complete_temporal_ablation.png",
+    "source": "final_clustering_evaluation/temporal_ablation.csv; evaluation.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "selective_cable_review.png",
+    "source": "final_clustering_evaluation/selective_metrics.csv; selective_observation_decisions.csv",
+    "kind": "Conceptual top workflow; experimental lower charts"
+  },
+  {
+    "file": "country_cause_confounding.png",
+    "source": "final_clustering_evaluation/confirmed_cause_country_counts.csv",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "earlier_supervised_binary_auc.png",
+    "source": "results/supervised_report.md: country random-forest ablation",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "earlier_temporal_transfer.png",
+    "source": "results/timing_baseline_report.md: country logistic row",
+    "kind": "Experimental data"
+  },
+  {
+    "file": "keepiton_match_audit.png",
+    "source": "data/processed/observations_labeled.csv; scripts/03_build_episodes.py; scripts/04_label_observations.py",
+    "kind": "Experimental data"
+  }
+]

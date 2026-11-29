@@ -1,0 +1,11 @@
+area,finding
+cohort,512 unique events and all nine configurations share the same rows
+features,"Signed drops, single log1p durations, continuous z-scores, recurrence binary"
+labels,"71 named confirmed causes, six categories. Unknowns remain unknown"
+geography,No within-country cause diversity; permutations cannot resolve confounding
+mapping,Earlier majority ties used row order; final mappings abstain on ties. A 1/1/1 training tie affected 21 Syrian examples in combined Ward
+selection,All final held-out experiments fix k=8 before examining outcomes
+GMM,"Saved full-cohort GMM models reproduce their stored memberships; held-out covariance selection uses training-country BIC, convergence and size only"
+independence,country-day is a proxy; reliable incident IDs unavailable
+past scope,Earlier held-out results omitted temporal-only; all nine are now evaluated
+recurrence,Uses future records; inference is retrospective

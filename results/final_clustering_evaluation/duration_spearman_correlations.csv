@@ -1,0 +1,4 @@
+feature,duration_h,bgp_longest_drop_minutes,ap_longest_drop_minutes
+duration_h,1.0,0.3027502241764298,0.7196821925987258
+bgp_longest_drop_minutes,0.3027502241764298,1.0,0.5401926030995828
+ap_longest_drop_minutes,0.7196821925987258,0.5401926030995828,1.0
