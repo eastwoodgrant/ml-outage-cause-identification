@@ -63,3 +63,9 @@ artifacts/                         ignored outputs of new local verification/reb
 ```
 
 The primary feature table is [IODA-outage-features.csv](data/processed/IODA-outage-features.csv); the common modeling input is [cohort.csv](results/comparative_clustering/cohort.csv). The [corrected final evaluation](results/final_clustering_evaluation/FINAL_CLUSTERING_EVALUATION_SUMMARY.md) contains the authoritative country-held-out results.
+
+## AI assistance disclosure
+
+OpenAI ChatGPT/Codex and Anthropic Claude Code assisted with code development and debugging, IODA data-processing workflows, feature engineering, clustering experiments, testing, visualization, interpretation of results, and drafting or refining documentation and presentation materials. AI-generated code, analysis suggestions and draft text were incorporated into the project. The authors directed the project and remain responsible for the methods, submitted code and conclusions.
+
+Reported metrics are derived from executed experiments and retained outputs. Outage observations and reference labels come from the documented data sources; AI-generated interpretations do not independently confirm outage causes, and unknown causes remain unlabeled.
