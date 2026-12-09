@@ -1,37 +1,29 @@
-# Comparative unsupervised outage clustering
+# Comparative clustering: three methods and three feature sets
 
-Run the notebooks in order, 00 through 06. Each algorithm notebook evaluates signal-only, temporal-only and combined inputs on the same eligible country observations. Outputs go to results/comparative_clustering/. Original datasets and experiments are preserved.
+This is the main descriptive modeling series on the fixed 512-observation country cohort. It compares Ward, complete linkage and GMM on seven signal, four temporal and eleven combined dimensions. No cause labels enter clustering. [Methods and current findings](../../docs/MODELING.md) gives the project-level interpretation.
 
-## Execution
+| Notebook | Purpose |
+| --- | --- |
+| [00](00_data_preparation_and_feature_analysis.ipynb) | Check frozen feature/label exports, timing reconciliation, missingness and the common cohort |
+| [01](01_ward_clustering.ipynb) | Ward trees and cuts 2–24 on each feature set |
+| [02](02_complete_linkage_clustering.ipynb) | Complete-linkage trees and the same cut sweep |
+| [03](03_gaussian_mixture_clustering.ipynb) | GMM components 2–24, diagonal/tied/full covariance and initialization checks |
+| [04](04_cross_model_and_feature_comparison.ipynb) | Compare metrics, label-independent selections, fixed-eight views and temporal-weight sensitivity |
+| [05](05_cluster_interpretation_and_cause_associations.ipynb) | Profiles, cause composition, cached signal traces, candidate memberships and GMM uncertainty |
+| [06](06_robustness_and_geographic_validation.ipynb) | Country bootstrap/removal, geography/timezone/overlap sensitivity and earlier holdout implementation |
 
-From the repository root, run:
+Shared scientific functions remain in `study.py`; `write_summary.py` synthesizes executed outputs. Results, matrices, models, assignments and diagnostics remain in [results/comparative_clustering](../../results/comparative_clustering/). The [generated comparative report](../../results/comparative_clustering/COMPARATIVE_CLUSTERING_SUMMARY.md) is a preserved experiment record.
 
-    python -B notebooks/comparative_clustering/reproduce.py
+The series reads `data/processed/IODA-outage-features.csv` and `observations_labeled.csv`. The earlier `IODA-seven-signal-timing-model.csv` and original source modules are retained for hashed reconciliation. `scripts/04_label_observations.py` supplies the timing functions. Namibia `NA` remains a string country code.
 
-Resume from a later stage using --start followed by its number, after confirming the earlier outputs exist and match the current inputs. The runner stops on errors and saves the failed notebook output for diagnosis. It regenerates the summary after successful execution.
+Read saved outputs first. To explicitly rerun the complete study from the repository root:
 
-Dependencies are Python, numpy, pandas, scipy, scikit-learn, matplotlib, pytz, joblib, threadpoolctl, nbformat, nbclient and an available Python Jupyter kernel. Actual versions, seeds and input hashes are recorded in the results manifest. No additional installation was performed for this execution.
+```powershell
+python -B notebooks/comparative_clustering/reproduce.py
+```
 
-## Notebooks
+`--start N` resumes later notebooks only when earlier artifacts are valid. This writes executed notebooks and generated outputs, includes substantial fitting and can be slow. Dependencies and recorded versions are described in [Reproducibility](../../docs/REPRODUCIBILITY.md).
 
-- 00 verifies source features and labels, recomputes timing with existing functions, exports the shared cohort and audits distributions.
-- 01 fits Ward trees and evaluates cuts 2–24.
-- 02 fits complete-linkage trees on identical matrices and cuts.
-- 03 fits GMM diagonal, tied and full covariance candidates for 2–24 components using two seeds and three initializations each.
-- 04 compares all models, selects label-independent configurations, records fixed-eight views and runs a limited temporal weighting sensitivity check.
-- 05 characterizes branches, compares actual memberships, plots PCA/profiles, cause composition, cached traces and GMM uncertainty.
-- 06 performs country-bootstrap intervals, country-removal refits, held-out country assignment and geographic/timezone/overlap sensitivity checks.
+Eight groups/components is a common exploratory comparison, not a proven number of causes. Maximum-AMI cuts reuse labels descriptively. GMM probabilities concern component membership, not cause confidence. Unknowns stay unknown, observations may share incidents, and all event-window/timing configurations are retrospective.
 
-## Inputs and provenance
-
-The source tables are data/processed/IODA-outage-features.csv and observations_labeled.csv. The older IODA-seven-signal-timing-model.csv is hashed for reconciliation. Existing functions in scripts/04_label_observations.py compute timezone and recurrence. Literal ISO code NA is preserved as Namibia. Raw signals for representative traces come from the committed bulk cache and request ledger.
-
-The shared cohort requires finite computed signal and temporal inputs. Each model starts from the same rows. Durations are transformed once, signed drops are retained, continuous columns are standardized, and recurrence stays binary. All fitting and preprocessing in subsampling/held-out checks excludes the omitted rows.
-
-## Reading the results
-
-Read results/comparative_clustering/COMPARATIVE_CLUSTERING_SUMMARY.md first. Candidate metrics are in all_scores.csv, selected and fixed-eight configurations in model_summary.csv, and every candidate membership in all_assignments.csv. Models, probabilities, profiles, compositions, robustness tables and figures are retained for audit.
-
-Specific confirmed causes are the primary validation target. Strict shutdown labels are supplementary. Neither target enters clustering. Maximum cause-AMI configurations are exploratory. GMM probabilities describe mixture membership. They are not cause probabilities.
-
-Countries can have only one confirmed category, and independent incident IDs are unavailable. Country-day counts are proxies. Timing is retrospective because documented duration and recurrence can use subsequent events. These limitations prevent causal attribution from cluster membership alone.
+**Use the [final evaluation series](../final_clustering_evaluation/README.md) for authoritative corrected held-out cause assignments and agreement tests.** This earlier series retains the original holdouts for audit; they contain mapping/replay issues reconciled in the later study.

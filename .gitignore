@@ -9,3 +9,9 @@ data/cache/
 # Run artifacts from the bulk collector (lock files, logs of failed runs)
 *.lock
 *.failed-*
+
+# New verification artifacts are separate from frozen research results.
+artifacts/validation/
+*.py[cod]
+.pytest_cache/
+artifacts/feature_rebuild/

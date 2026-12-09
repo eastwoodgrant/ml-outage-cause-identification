@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "landing_page": "README.md",
+  "guide_folder": "docs/project-guide/",
+  "detailed_guide": "docs/project-guide/DETAILED_RESEARCH_GUIDE.md",
+  "root_readme_lines": 65,
+  "numerical_data_and_model_results_modified": false,
+  "generated_report_bodies_preserved": true,
+  "scientific_notebooks_modified": false,
+  "before_sha256": {
+    "README.md": "a3301a9cc96d708965302919e9bf362c77b290b620fafc44d0390752e666b5dd",
+    "docs/REPRODUCIBILITY.md": "d385132bae5f1f7add12b24cfbdfa0887a4f223d723658685baa7134b63c8181",
+    "docs/MODELING.md": "5b3fdb64e6fdc5c251c2d919c53f089e70dc2ebb58afef8a275ce6b603d1a8fb",
+    "notebooks/final_clustering_evaluation/README.md": "1ce76b1c0e30bf4f0ab9d1ee098fc25eb965b28f901457f77d2d277fae95cfad",
+    "docs/DATA_PIPELINE.md": "236dbd81a65ab299e28a1819c04c2c94a0b1ab90331f417537bdaa319e155695",
+    "docs/REORGANIZATION.md": "4512df8f6c1b96c593680f225172082dd56f777f27e7e9154ef0f77f5935a625",
+    "results/README.md": "055c73a002cc3318e92ed6a11dedb5321395c99c02d1af9e5485e53cc1ae8e9b",
+    "results/comparative_clustering/COMPARATIVE_CLUSTERING_SUMMARY.md": "913ccadac74cd85775a0de708faf3252f73d37f972626e544bc0a50e87df0e63",
+    "results/final_clustering_evaluation/FINAL_CLUSTERING_EVALUATION_SUMMARY.md": "f17a64cf8bec3fafbd73c89a205df24bc96d0a6895cf79bbbc7bde11621499b0",
+    "scripts/verify_project.py": "4e3c1c41e32f81dd72f07a49ea5e935bbab2e11086c776fd3fecbfd7007b9d83"
+  },
+  "project_overview_pdf": {
+    "path": "docs/project-guide/ML-Based Outage Cause Project Overview.pdf",
+    "sha256": "bf09e570f72f1df53a222c671985b45ccd43d82d4b1ef4ff89bae0cc0dae0b90",
+    "original_contents_preserved": true
+  }
+}

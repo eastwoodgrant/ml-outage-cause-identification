@@ -1,0 +1,20 @@
+# Keep recorded checksums stable across Windows, macOS and Linux checkouts.
+# Scientific inputs, source files, notebooks and saved results retain their bytes.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Ordinary cache metadata is parsed JSON and does not have its own fingerprint.
+*.meta.json text
+
+# Recovered metadata is individually fingerprinted by the recovery manifest.
+data/raw/ioda_api/utc_v1/** -text
+data/raw/ioda_api/ibr_gap_v1/** -text
+
+# Documents, figures and model objects are binary artifacts.
+*.pdf binary
+*.pptx binary
+*.png binary
+*.joblib binary
+
+# Preserve source evidence exactly, including original quoted whitespace.
+data/** -whitespace
+tools/feature_engineering/recovered/** -whitespace

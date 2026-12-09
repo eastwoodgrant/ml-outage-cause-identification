@@ -1,3 +1,5 @@
+> **Preserved executed research report.** The [current workflow and interpretation](../../docs/MODELING.md) distinguish descriptive clustering from corrected country-held-out cause assignment. Fixed-eight and branch-rule choices followed exploratory development, not an independent preregistered external selection. Historical provenance and numerical report contents below remain unchanged. Superseded standalone notebooks are recoverable from the [cleanup snapshot](../../docs/REORGANIZATION.md). Use the [final evaluation](../final_clustering_evaluation/FINAL_CLUSTERING_EVALUATION_SUMMARY.md) for corrected holdouts and agreement tests. The original feature-builder and UTC/IBR caches have since been recovered; see the [verified feature rebuild](../../docs/REPRODUCIBILITY.md#offline-feature-rebuild).
+
 # Comparative unsupervised outage clustering study
 
 ## A. Executive summary

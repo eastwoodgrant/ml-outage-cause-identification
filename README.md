@@ -1,62 +1,65 @@
-# ML Outage Cause Identification
+# ML-Based Outage Cause Identification
 
-Fall 2026 course research project (Michael Kolby, Grant Eastwood). It uses unsupervised
-clustering of IODA measurements (BGP, Active Probing, telescope) to find recurring Internet
-outage signatures, and checks them against documented causes and #KeepItOn
-government-shutdown records.
+Fall 2026 research by Michael Kolby and Grant Eastwood. We investigate whether patterns in IODA network measurements can group Internet outages by behavior and support comparison with confirmed outage causes.
 
-- **Project context, decisions and results:** [`NOTES.md`](NOTES.md)
-- **Data provenance:** [`data/README.md`](data/README.md)
-- **How our two workflows fit together:** [`docs/handoff.md`](docs/handoff.md)
-- **Latest results:** [`results/clustering_report.md`](results/clustering_report.md),
-  [`results/supervised_report.md`](results/supervised_report.md)
+The final study compares **Ward hierarchical clustering, complete linkage and Gaussian mixture models (GMM)** across **signal-only, temporal-only and combined features**, followed by country-held-out evaluation and cross-algorithm agreement tests.
 
-## Setup
+## Principal findings
 
-```sh
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+- **Recurring signal signatures:** Examination-related and cable-cut observations show distinct candidate patterns in BGP routing visibility and Active Probing reachability.
+- **Stronger retrospective results from timing:** Across the three algorithms, country-held-out accuracy is **70.4–74.6% for timing**, **11.3–35.2% for signals** and **16.9–40.8% for combined features**, against a **54.9% majority baseline**. Timing's balanced accuracy is **35.4–41.4%**; cause imbalance and geography matter when interpreting overall accuracy.
+- **Agreement supports selective review:** Two of three signal algorithms flag 73 held-out cable-cut candidates: **six confirmed cable cuts, one other confirmed cause and 66 unknowns**. Precision among confirmed flags is **85.7%** and recall of confirmed cable cuts is **42.9%**. Unknown candidates remain unlabeled.
+- **Verified feature reproduction:** An offline rebuild of all **4,915 observations** produces a byte-identical feature CSV, with no differences across its 42 columns.
+
+The common modeling cohort contains **512 country-level observations from 80 countries**, including **71 confirmed causes and 441 unknowns**. It uses seven signal features, four temporal features or their eleven-feature combination. The broader dataset retains country, region and ASN observations. This is a retrospective research study; the detailed guides explain the evaluation populations and interpretation.
+
+## Navigation
+
+Use the table below to explore each stage of the project in more detail, from outage documentation and signal collection to feature engineering, clustering and evaluation. Start with the project overview for the complete workflow, then follow the focused guides, notebooks and results for the stage you want to review.
+
+| Resource | Purpose |
+| --- | --- |
+| **[Project guide folder](docs/project-guide/)** | Supporting overview documents and the detailed research guide |
+| [ML-Based Outage Cause Project Overview](docs/project-guide/ML-Based%20Outage%20Cause%20Project%20Overview.pdf) | Project stages, modeling results and handoff overview |
+| [Detailed modeling results and tests](docs/project-guide/DETAILED_RESEARCH_GUIDE.md) | Feature definitions, all nine model configurations, cluster cuts, held-out results, agreement tests and robustness findings |
+| [Data pipeline](docs/DATA_PIPELINE.md) | Outage documentation, metadata, UTC windows, API collection and feature engineering |
+| [Reproducibility](docs/REPRODUCIBILITY.md) | Environment setup, offline checks, feature rebuilding and notebook execution |
+| [Notebooks](notebooks/README.md) | Recommended order for the comparative and final-evaluation notebooks |
+| [Results](results/README.md) | Saved models, prediction tables, metrics, figures and supplementary analyses |
+| [Final presentation](results/final_presentation.pptx) | Project presentation |
+
+## Get started
+
+Use Python 3.13.5 and the environment described in [Reproducibility](docs/REPRODUCIBILITY.md). From the repository root, verify the saved work:
+
+```powershell
+python -B scripts/verify_project.py
+python -B -m unittest discover -s tests
 ```
 
-## Pipeline
+These checks use the saved files and make no API requests or clustering fits. To reproduce signal features from the cached measurements:
 
-Run from the repo root, in order. IODA API responses are cached in `data/cache/`
-(gitignored), so reruns don't hit the API.
-
-| Step | Command | Output |
-| --- | --- | --- |
-| Automated IODA events, 2022+ | `.venv/bin/python scripts/01_pull_events.py` | `data/interim/ioda_events_raw.csv` |
-| Clean #KeepItOn 2022–25 | `.venv/bin/python scripts/02_clean_kio.py` | `data/processed/kio_2022_2025.csv` |
-| Country episodes + KIO match | `.venv/bin/python scripts/03_build_episodes.py` | `data/processed/episodes.csv` |
-| Documented-outage features | Michael's `tools/` pipeline (see `docs/signal-collection.md`, `docs/outage-feature-dataset.md`) | `data/processed/IODA-outage-features.csv` |
-| Labels + timing features | `.venv/bin/python scripts/04_label_observations.py` | `data/processed/observations_labeled.csv` |
-| Clustering + validation | `.venv/bin/python scripts/05_cluster.py` | `results/clustering_report.md`, `results/figures/`, `data/processed/clusters.csv` |
-| Supervised baseline + feature ablation | `.venv/bin/python scripts/06_supervised_baseline.py` | `results/supervised_report.md` |
-| Signal traces per cluster | `.venv/bin/python scripts/07_plot_cluster_examples.py` | `results/figures/cluster_examples_shape_country_*.png` (calls the IODA API; cached) |
-| 2018–21 timing baseline + transfer | `.venv/bin/python scripts/08_du_timing_baseline.py` | `results/timing_baseline_report.md` |
-| Ward vs. complete linkage, one protocol | `.venv/bin/python scripts/09_compare_protocols.py` | `results/protocol_comparison.md` |
-| Slide figures + system diagram | `.venv/bin/python scripts/10_presentation_figures.py` | `results/figures/slides/*.png` |
-| Demo (one outage) | `.venv/bin/python scripts/11_demo.py --country IQ --date 2023-06-21` (or `--slides`) | `results/figures/demo/<event_id>.png` |
-| Final presentation | `.venv/bin/python scripts/12_build_deck.py` | `results/final_presentation.pptx`, previews in `results/figures/deck_preview/` |
-
-Steps 04–06 and 08–10 only need the committed CSVs, so they run offline in a few minutes.
-Run 08 before 10.
-
-## Tests
-
-```sh
-.venv/bin/python -m unittest discover -s tests
+```powershell
+python -B tools/build_outage_features.py
 ```
 
-## Layout
+The rebuilt CSV and comparisons go to `artifacts/feature_rebuild/`. Open the saved notebooks to review the research; follow the [notebook reproduction instructions](docs/REPRODUCIBILITY.md#explicit-model-reproduction) when a new execution is intended.
 
+## Repository structure
+
+```text
+data/                              source documentation, API caches and processed datasets
+tools/                             preparation, signal collection and offline feature builder
+src/                               shared IODA API client
+scripts/                           verification, labels/timing and supporting analyses
+notebooks/pipeline/                API walkthrough
+notebooks/comparative_clustering/   three methods × three feature sets and cut comparisons
+notebooks/final_clustering_evaluation/ country holdouts, signatures and agreement tests
+results/                           models, predictions, metrics, figures and presentation
+docs/project-guide/                project overview and detailed research guide
+docs/                              pipeline, modeling and reproducibility references
+tests/                             collection, metadata, labels and feature-rule checks
+artifacts/                         ignored outputs of new local verification/rebuild runs
 ```
-scripts/    numbered pipeline steps (Grant)
-src/        IODA API client used by scripts/
-tools/      signal collection, metadata resolution, feature tools (Michael)
-tests/      unittest suites for tools/ and scripts/
-notebooks/  API walkthrough and clustering tutorial
-data/       raw (unmodified downloads), interim, processed
-docs/       method notes, coverage write-ups, slide briefs
-results/    generated reports and figures (don't edit by hand)
-```
+
+The primary feature table is [IODA-outage-features.csv](data/processed/IODA-outage-features.csv); the common modeling input is [cohort.csv](results/comparative_clustering/cohort.csv). The [corrected final evaluation](results/final_clustering_evaluation/FINAL_CLUSTERING_EVALUATION_SUMMARY.md) contains the authoritative country-held-out results.

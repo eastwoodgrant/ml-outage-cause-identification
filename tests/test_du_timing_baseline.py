@@ -5,7 +5,7 @@ import unittest
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-spec = importlib.util.spec_from_file_location("du", ROOT / "scripts" / "08_du_timing_baseline.py")
+spec = importlib.util.spec_from_file_location("du", ROOT / "scripts" / "supplementary" / "08_du_timing_baseline.py")
 m = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(m)
 

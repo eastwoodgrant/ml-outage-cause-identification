@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "observations": 4915,
+  "scopes": {
+    "asn": 3335,
+    "region": 948,
+    "country": 632
+  },
+  "columns_compared": 42,
+  "feature_columns": 13,
+  "feature_cells_checked": 63895,
+  "compared_cells": 206430,
+  "differing_cells": 0,
+  "ibr_base_count_mismatches": 0,
+  "source_cohort_reconstructed": true,
+  "documented_utc_bounds_verified": true,
+  "recovered_files_hash_checked": 380,
+  "numeric_raw_payloads_read": 11124,
+  "bulk_requests": 15642,
+  "utc_requests": 135,
+  "shared_timestamp_conflicts_preserved_original": {
+    "bgp": 0,
+    "ping-slash24": 0,
+    "merit-nt": 0
+  },
+  "published_sha256": "57b32ed36326d1e3b14f8628030c2c129891c5a7b12b01824a1efaa7b9acccd2",
+  "rebuilt_sha256": "57b32ed36326d1e3b14f8628030c2c129891c5a7b12b01824a1efaa7b9acccd2",
+  "byte_identical_to_published": true,
+  "numeric_tolerance": 1e-06,
+  "no_api_requests": true,
+  "no_model_fits": true,
+  "published_dataset_modified": false,
+  "rules": {
+    "bgp_baseline_hours": 24,
+    "ap_baseline_days": 7,
+    "coverage": 0.8,
+    "min_event_samples": 3,
+    "trough_minutes": 30,
+    "drop_ratio": 0.8,
+    "recovery_ratio": 0.9,
+    "post_hours": 2
+  },
+  "input_hash_manifest": "input_hashes.json"
+}

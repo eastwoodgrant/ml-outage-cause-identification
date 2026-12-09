@@ -1,43 +1,39 @@
-# Final clustering evaluation
+# Corrected final evaluation and agreement tests
 
-This series extends the completed comparative study on its fixed 512-observation country cohort. It preserves source datasets, earlier notebooks, labels and results.
+This series builds on the comparative study's fixed 512-observation cohort, preserving its inputs, models and provenance. It is authoritative for current country-held-out cause results. All seven notebooks, helper modules and saved results remain unchanged during repository organization.
 
-## Execution
+| Notebook | Purpose |
+| --- | --- |
+| [00](00_implementation_audit_and_data_verification.ipynb) | Audit inputs, implementation and original predictions |
+| [01](01_complete_heldout_model_evaluation.ipynb) | All nine fixed-eight configurations with country holdouts, six-cause metrics, majority baseline and abstention |
+| [02](02_temporal_feature_ablation.ipynb) | Individual duration, local-hour and recurrence additions |
+| [03](03_outage_signature_characterization.ipynb) | Confirmed-cause and branch distributions plus cached representative/aggregate traces |
+| [04](04_cross_algorithm_membership_analysis.ipynb) | Exact intersections/unions, Jaccard and neighboring complete-linkage cuts |
+| [05](05_selective_cause_inference.ipynb) | Descriptive and held-out cause voting across all three agreement thresholds |
+| [06](06_final_results_and_research_conclusions.ipynb) | Consolidated interpretation and limits |
 
-Run notebooks 00 through 06 in order. From the repository root:
+Scientific functions remain in `final_study.py`. `supplementary.py` records all-cluster profiles, country performance, per-observation voting decisions and the legacy GMM replay diagnostic. `write_summary.py` regenerates the comprehensive report and provenance. [The report](../../results/final_clustering_evaluation/FINAL_CLUSTERING_EVALUATION_SUMMARY.md) and [results index](../../results/README.md) identify the saved outputs.
 
-    python -B notebooks/final_clustering_evaluation/reproduce.py
+## Protocol
 
-Dependencies match the comparative study: Python, numpy, pandas, scipy, scikit-learn, matplotlib, pytz, joblib, threadpoolctl, nbformat, nbclient and a Python Jupyter kernel. Actual versions and input hashes are copied into the new manifest. No packages are installed by the notebooks.
+The same 512 country observations and eight clusters/components support all nine comparisons. That fixed-eight point and branch-selection rules followed exploratory development; they are not independently preregistered external choices. Every observation in the omitted country is excluded from scaler/model/mapping fitting. GMM covariance selection uses training data only. Labels interpret training groups after clustering.
 
-- 00 verifies the implementation, inputs and original results.
-- 01 evaluates all nine fixed-eight configurations under country holdouts and reports six-cause metrics, abstentions and majority baselines.
-- 02 tests duration, start hour and recurrence additions individually.
-- 03 characterizes confirmed targets, entire branches and comparison observations, with cached representative and aggregate traces.
-- 04 computes actual membership intersections, unions and Jaccard, including complete-linkage cuts 5, 8 and 14.
-- 05 evaluates descriptive and held-out selective agreement at all three vote thresholds.
-- 06 consolidates the findings. The runner generates the comprehensive report afterward.
+Ordinary mappings abstain on absent or tied training cause majorities. The current cache is `results/final_clustering_evaluation/fold_cache_unique_majority/`. The older `fold_cache/` preserves alphabetical-majority outputs for the correction audit. Do not mix them.
 
-Shared functions live in final_study.py. Results go to results/final_clustering_evaluation/. Read FINAL_CLUSTERING_EVALUATION_SUMMARY.md first.
+Selective voting requires at least three confirmed training examples of the target cause and 70% purity among confirmed labels; select by target count, purity, then smallest cluster ID. At least one/two/three method votes are evaluated, with conflicting target suggestions abstaining. Unknown candidates are not relabeled. The two-vote cable-cut configuration is promising within this experiment, not an independently selected optimum.
 
-supplementary.py creates all-cluster summaries, geographic counts, observation-level selective decisions, country sensitivity checks and a diagnostic replay of a legacy GMM fold. write_summary.py consolidates the actual executed outputs. Final fold outputs are cached in fold_cache_unique_majority/. To force all models to refit, move that cache directory aside before running; caches are valid for the manifest's fixed inputs and protocol only.
+Cause accuracy uses 71 confirmed observations in 30 countries. Held-out selective coverage uses 283 observations in those labeled countries, including 212 unknowns. The full cohort has 80 countries and 441 unknown causes. Macro metrics include six true cause classes; abstention is a prediction, not a seventh cause. Candidate tables are long-form and can repeat an event across configurations/thresholds.
 
-## Evaluation decisions
+## Verification and deliberate reruns
 
-Eight clusters/components is fixed before outcomes. All scaler/model/mapping fits exclude the held-out country. GMM covariance selection uses training-only convergence, hard component size and BIC. Ward assigns by incremental SSE, complete linkage by maximum member distance, and GMM by posterior.
+For routine offline verification from the repository root, run `python scripts/verify_project.py`. It calls the existing saved-artifact validator while writing its validation report outside the frozen result directory. It does not fit models or recollect measurements.
 
-Final majority mappings abstain on tied cause counts or absent training causes. Earlier alphabetical results are retained in fold_cache/ for audit. Current results use fold_cache_unique_majority/. This change addresses a substantial sensitivity to arbitrary label order.
+To deliberately regenerate this series after completing the comparative series:
 
-Selective branches require at least three training-confirmed target cases and 70% purity among confirmed members. Choose greatest matching count, then purity, then smallest cluster ID. If two target causes meet an ensemble threshold, abstain. These rules are prespecified for this exploratory run and are not optimized on test accuracy.
+```powershell
+python -B notebooks/final_clustering_evaluation/reproduce.py
+```
 
-Macro metrics include all six real causes. Abstain is a prediction column, not a seventh true cause. Unknowns remain unknown. Coverage denominators are explicit. Country-day groups are only proxies for independent incidents.
+This executes and rewrites notebooks/output artifacts, uses existing fold caches when applicable, and regenerates the summary and manifests. Preserve the current outputs first. `--start N` requires valid earlier outputs. A changed input/protocol needs a separately versioned output/cache, not silent reuse.
 
-Recurrence and duration make all timing experiments retrospective. Component probabilities are not cause probabilities. Historical verification of unknown candidates is deferred.
-
-## Recovery notes
-
-An initial trace aggregation failed when a NumPy array was used as a Boolean. It was corrected to test array length, then rerun. A later audit identified arbitrary cause-majority ties, prompting the conservative abstention rule and a full rerun of the final evaluation. Neither correction overwrote prior experiments.
-
-A figure-generation variable shadowed the branch table; distinct variable names corrected it and the notebook was rerun. The old saved Iraq signal-GMM holdout predictions do not fully reproduce under the current legacy code/environment, even before changing the tie rule. The diagnostic replay is saved separately, and all final held-out metrics use newly executed predictions. The precise historical run-state difference remains unresolved. Windows Jupyter selector-thread and unavailable WMIC CPU-discovery messages are nonfatal; the final notebook execution audit checks zero cell errors.
-
-The fixed cohort contains 512 observations in 80 countries, 71 confirmed named causes in 30 countries, and 441 unknown causes. Namibia's NA code is a country value, not missing data. Held-out cause assignment evaluates all 71 confirmed observations; selective coverage uses 283 observations (confirmed and unknown) in those 30 labeled countries. Candidate rows are long-form and repeat events across configurations/thresholds. No source labels are changed and no new historical validation is performed.
+Country and cause are geographically associated, features are retrospective, and unknown candidates remain unlabeled. The [detailed research guide](../../docs/project-guide/DETAILED_RESEARCH_GUIDE.md) explains the results and additional tests. [Reproducibility](../../docs/REPRODUCIBILITY.md#offline-feature-rebuild) documents the recovered upstream feature scripts/IBR inputs and verified full feature rebuild.

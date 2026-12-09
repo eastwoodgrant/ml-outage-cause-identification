@@ -1,0 +1,20 @@
+{
+  "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/asn/203709?datasource=bgp&from=1715817600&maxPoints=10000&until=1718236800",
+  "failures": [
+    {
+      "attempt": 1,
+      "at_utc": "2026-11-17T03:20:24.144416+00:00",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>"
+    },
+    {
+      "attempt": 2,
+      "at_utc": "2026-11-17T03:20:27.203521+00:00",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>"
+    },
+    {
+      "attempt": 3,
+      "at_utc": "2026-11-17T03:20:32.291510+00:00",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>"
+    }
+  ]
+}

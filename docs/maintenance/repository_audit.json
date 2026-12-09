@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "status": "passed",
+  "errors": [],
+  "required_pipeline_inputs_checked": 14,
+  "missing_required_pipeline_inputs": [],
+  "cache_requests_checked": 15777,
+  "cache_checks": {
+    "bulk_v1": {
+      "requests": 15642,
+      "statuses": {
+        "covered": 9207,
+        "partial": 3161,
+        "empty_response": 3274
+      }
+    },
+    "utc_v1": {
+      "requests": 135,
+      "statuses": {
+        "covered": 92,
+        "partial": 28,
+        "empty_response": 15
+      }
+    }
+  },
+  "serialized_model_files": 213,
+  "membership_checks": 345,
+  "corrected_fold_cache_files": 15,
+  "heldout_prediction_rows": 2547,
+  "heldout_configurations": 9,
+  "direct_external_imports": [
+    "joblib",
+    "matplotlib",
+    "nbclient",
+    "nbformat",
+    "numpy",
+    "pandas",
+    "pycountry",
+    "pytz",
+    "requests",
+    "scipy",
+    "sklearn",
+    "threadpoolctl"
+  ],
+  "external_imports_without_direct_pin": [],
+  "supporting_provenance_files_checked": 5,
+  "scope": "Current retained pipeline, all bulk/UTC ledger payloads and metadata, all serialized comparative candidates/cuts, corrected fold readability, active imports; not a fresh model fit or clean-environment install",
+  "no_api_requests": true,
+  "no_model_fits": true,
+  "remaining_gaps": [
+    "Historical Iraq signal-GMM fold exact run state unavailable (14/17 replay differences).",
+    "Per-country-fold fitted estimators/scalers are not serialized; corrected caches store predictions, and fresh replay requires refitting.",
+    "Independent incident identifiers and external validation labels are not available.",
+    "Manually revised final deck has no matching automated source-to-deck builder.",
+    "Raw reference material and frozen historical comments may reference superseded notes; the snapshot retains those files."
+  ],
+  "visualization_notes": [
+    "Comparative representative traces use a 24-hour AP baseline, unlike seven-day engineered AP features.",
+    "Final traces use the documented 24-hour BGP/seven-day AP baselines but read original bulk cache only, not recovered UTC backfill."
+  ],
+  "clean_environment_install_tested": false,
+  "models_refitted": false,
+  "branch_at_audit": "main",
+  "core_data_or_model_files_modified": false
+}

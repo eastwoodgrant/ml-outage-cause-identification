@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "branch": "main",
+  "review": "Final submission review from a fresh staged-file checkout",
+  "status": "passed",
+  "unit_tests_passed": 88,
+  "saved_research_checks_passed": 141,
+  "local_documentation_links_valid": 199,
+  "executed_modeling_notebooks_verified": 14,
+  "feature_rebuild": {
+    "observations": 4915,
+    "columns_compared": 42,
+    "differing_cells": 0,
+    "byte_identical": true,
+    "sha256": "57b32ed36326d1e3b14f8628030c2c129891c5a7b12b01824a1efaa7b9acccd2"
+  },
+  "required_pipeline_files_staged": 11423,
+  "scientific_content_changes": [],
+  "line_ending_preservation_changes": 236,
+  "no_api_requests": true,
+  "no_model_refits": true,
+  "overview_pdf": {
+    "path": "docs/project-guide/ML-Based Outage Cause Project Overview.pdf",
+    "sha256": "bf09e570f72f1df53a222c671985b45ccd43d82d4b1ef4ff89bae0cc0dae0b90",
+    "supplied_contents_preserved": true
+  },
+  "git_attributes": "Checksum-covered files retain recorded bytes across checkout platforms"
+}

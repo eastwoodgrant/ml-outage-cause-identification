@@ -1,11 +1,9 @@
-# Signal values for the 68 collected documentation records
+# Original 68-observation measurement export
 
-Open signal_values.csv and filter event_id, source_record, country, or datasource. The value column contains the actual returned measurement. timestamp_utc is its measurement time.
+This folder is the historical pilot plus metadata-extension export. It is not the complete bulk dataset and is not the 512-observation model input.
 
-event_index.csv lists all 68 documentation records and their documented boundaries. These boundaries may have an unverified timezone. Measurement timestamps are UTC.
+Open `signal_values.csv` and filter `event_id`, `source_record`, `country` or `datasource`. `timestamp_utc` is the measurement time and `value` is the returned numeric measurement. Blank values with `value_state=null` preserve API nulls; measured zeros remain numeric. Empty API responses have no sample rows and are recorded in `request_index.csv`.
 
-Blank value cells with value_state=null preserve API nulls. Empty API responses produce no sample rows; consult request_index.csv to see these cases. No missing values were filled with zero.
+`event_index.csv` lists the 68 documentation records. Their original boundary/timezone provenance differs from UTC measurement timestamps; do not substitute historical graph context for verified event boundaries. `raw_file` is relative to the repository root, with timestamps decoded as `from + index * step`.
 
-raw_file identifies the original cached JSON relative to the repository root. The raw API values are in the nested data arrays, with timestamps calculated as from + index * step.
-
-Reproduce offline from the repository root: python -B tools/export_signal_values.py
+To deliberately regenerate this historical export offline, run `python -B tools/export_signal_values.py` from the repository root. The command writes these pilot tables. For final feature/label/cohort locations, use the [data catalog](../../README.md) and [current pipeline](../../../docs/DATA_PIPELINE.md).

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "purpose": "Retain previously external collection/reliability provenance",
+  "files": [
+    {
+      "path": "tools/feature_engineering/recovered/collect_ioda_utc.py",
+      "sha256": "0f581ef66a8f8ce1da01f43b184313737a8b80e6c501a0f1b97c7291003478ac",
+      "bytes": 4417
+    },
+    {
+      "path": "tools/feature_engineering/recovered/ioda-ibr-window-audit.py",
+      "sha256": "bdd4149e3ec857f2a59582814d49678906d97fd3745ac1f5cc1a55f1e61fbb20",
+      "bytes": 9173
+    },
+    {
+      "path": "tools/feature_engineering/recovered/audit_ioda_feature_reliability.py",
+      "sha256": "d59384272724fb0d33a119d2c4b33a9589a3d8ad51e490e4f141165f4b23effc",
+      "bytes": 6654
+    },
+    {
+      "path": "results/supplementary/feature_reliability/summary.csv",
+      "sha256": "e5d28be744a54bbf35d25905fc67f318bee602cd6d1285a55aa7a9f2624ba310",
+      "bytes": 3596
+    },
+    {
+      "path": "results/supplementary/feature_reliability/ratio-outliers.csv",
+      "sha256": "eb25cb4fc03340f3b16cd9d59830afd3a3d93b1577d9419ca4f93961989ab0a5",
+      "bytes": 4546
+    }
+  ],
+  "scripts_executed": false,
+  "api_requests": 0,
+  "model_fits": 0,
+  "historical_scripts_use_original_workspace_layout": true,
+  "canonical_feature_rebuild_command": "python -B tools/build_outage_features.py"
+}
